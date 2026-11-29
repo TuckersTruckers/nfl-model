@@ -18,6 +18,11 @@ week,team,player,pos,status,injury
 12,BUF,Dorian Williams,LB,Questionable,Calf
 12,BUF,Dalton Kincaid,TE,Questionable,Thumb
 12,BUF,T.J. Sanders,DE,Questionable,Shoulder
+12,CAR,Bobby Okereke,LB,Out,Foot
+12,CAR,Feleipe Franks,TE,Questionable,Wrist
+12,CAR,Patrick Jones II,LB,Out,Ankle
+12,CAR,Thomas Incoom,LB,Questionable,Calf
+12,CAR,Jonathon Brooks,RB,Questionable,Groin
 12,CHI,Elijah Hicks,S,Out,Concussion
 12,CHI,D'Marco Jackson,LB,Questionable,Elbow
 12,CHI,Kyler Gordon,CB,Out,Shoulder
@@ -28,7 +33,6 @@ week,team,player,pos,status,injury
 12,CIN,Tee Higgins,WR,Questionable,Hamstring
 12,CIN,Andrei Iosivas,WR,Questionable,Thumb
 12,CLE,Derek Barnett,DE,Out,Hamstring
-12,CLE,Raheim Sanders,RB,Questionable,Hip
 12,CLE,Denzel Boston,WR,Questionable,Quadricep
 12,CLE,Austin Barber,G,Questionable,Knee
 12,DAL,P.J. Locke,S,Out,Concussion
@@ -61,7 +65,6 @@ week,team,player,pos,status,injury
 12,IND,Charvarius Ward,CB,Out,Knee
 12,IND,Jerry Tillery,DT,Out,Calf
 12,IND,Andrew Ogletree,TE,Questionable,Knee
-12,IND,Cam Taylor-Britt,CB,Questionable,Groin
 12,IND,Will Mallory,TE,Out,Hamstring
 12,IND,Jalen Travis,T,Out,Knee
 12,IND,Seth McGowan,RB,Out,Hamstring
@@ -117,7 +120,9 @@ week,team,player,pos,status,injury
 12,NOR,Asim Richards,T,Questionable,Knee
 12,NOR,Taliese Fuaga,T,Questionable,Knee
 12,NYG,Shelby Harris,DT,Out,Illness
-12,NYJ,David Onyemata,DT,Questionable,Abdomen
+12,NYG,Elijah Campbell,S,Out,Hamstring
+12,NYG,Andru Phillips,CB,Questionable,Neck
+12,NYJ,David Onyemata,DT,Out,Abdomen
 12,NYJ,Harrison Phillips,DT,Questionable,Ankle
 12,NYJ,T'Vondre Sweat,DT,Questionable,Knee
 12,NYJ,Omar Cooper Jr.,WR,Out,Ankle
@@ -137,6 +142,13 @@ week,team,player,pos,status,injury
 12,SFO,Brock Purdy,QB,Out,Ankle
 12,SFO,Upton Stout,CB,Questionable,Shoulder
 12,SFO,Jordan Watkins,WR,Out,Groin
+12,TAM,Christian Rozeboom,LB,Questionable,Finger
+12,TAM,Antoine Winfield Jr.,S,Out,Ankle
+12,TAM,SirVocea Dennis,LB,Questionable,Back
+12,TAM,Josh Hayes,CB,Out,Knee
+12,TAM,Jalen McMillan,WR,Questionable,Knee
+12,TAM,Elijah Simmons,DT,Questionable,Concussion
+12,TAM,Benjamin Morrison,CB,Out,Hamstring
 12,TEN,Terrell Burgess,S,Out,Knee
 12,TEN,Dan Moore Jr.,T,Questionable,Knee
 12,TEN,Cordale Flott,CB,Out,Neck
@@ -189,7 +201,6 @@ week,team,player,pos,status,injury
 12,DET,Devin White,LB,Out,Injured reserve
 12,NYG,Brian Burns,LB,Out,Injured reserve
 12,TEN,Tommy Townsend,P,Out,Injured reserve
-12,TAM,Christian Rozeboom,LB,Out,Injured reserve
 12,BAL,Tyler Huntley,QB,Out,Injured reserve
 12,DEN,J.K. Dobbins,RB,Out,Injured reserve
 12,NWE,Mike Onwenu,OL,Out,Injured reserve
@@ -254,6 +265,7 @@ week,team,player,pos,status,injury
 12,SFO,Sam Okuayinonu,DL,Out,Injured reserve
 12,IND,Alec Pierce,WR,Out,Injured reserve
 12,ATL,Brian Robinson,RB,Out,Injured reserve
+12,IND,Cam Taylor-Britt,DB,Out,Injured reserve
 12,ATL,DeAngelo Malone,LB,Out,Injured reserve
 12,GNB,Zach Bako-Bewele,OL,Out,Injured reserve
 12,WAS,Leo Chenal,LB,Out,Injured reserve
@@ -288,7 +300,6 @@ week,team,player,pos,status,injury
 12,DAL,Princeton Fant,TE,Out,Injured reserve
 12,SEA,Jake Bobo,WR,Out,Injured reserve
 12,NOR,Rejzohn Wright,DB,Out,Injured reserve
-12,CAR,Thomas Incoom,LB,Out,Injured reserve
 12,SFO,Andrew Farmer II,LB,Out,Injured reserve
 12,LAR,Blake Grupe,K,Out,Injured reserve
 12,JAX,Anton Harrison,OL,Out,Injured reserve
@@ -298,7 +309,6 @@ week,team,player,pos,status,injury
 12,TEN,Tyjae Spears,RB,Out,Injured reserve
 12,TEN,Peter Skoronski,OL,Out,Injured reserve
 12,MIA,De'Von Achane,RB,Out,Injured reserve
-12,TAM,Josh Hayes,DB,Out,Injured reserve
 12,LAR,Puka Nacua,WR,Out,Injured reserve
 12,GNB,Luke Musgrave,TE,Out,Injured reserve
 12,GNB,Jayden Reed,WR,Out,Injured reserve
@@ -307,7 +317,6 @@ week,team,player,pos,status,injury
 12,PHI,Andre' Sam,DB,Out,Injured reserve
 12,NYJ,Braiden McGregor,LB,Out,Injured reserve
 12,SEA,George Holani,RB,Out,Injured reserve
-12,CAR,Jonathon Brooks,RB,Out,Injured reserve
 12,PIT,Mason McCormick,OL,Out,Injured reserve
 12,DET,Giovanni Manu,OL,Out,Injured reserve
 12,SFO,Isaac Guerendo,RB,Out,Injured reserve
@@ -340,7 +349,6 @@ week,team,player,pos,status,injury
 12,LVR,Brennan Jackson,LB,Out,Injured reserve
 12,ATL,Michael Jerrell,OL,Out,Injured reserve
 12,GNB,Edgerrin Cooper,LB,Out,Injured reserve
-12,TAM,Jalen McMillan,WR,Out,Injured reserve
 12,TAM,Mohamed Kamara,LB,Out,Injured reserve
 12,CLE,Edefuan Ulofoshio,LB,Out,Injured reserve
 12,PIT,Daequan Hardy,DB,Out,Injured reserve
@@ -378,6 +386,7 @@ week,team,player,pos,status,injury
 12,KAN,Ethan Downs,LB,Out,Injured reserve
 12,JAX,Jared Bartlett,LB,Out,Injured reserve
 12,HOU,K.C. Ossai,LB,Out,Injured reserve
+12,CLE,Raheim Sanders,RB,Out,Injured reserve
 12,MIN,Tyler Batty,LB,Out,Injured reserve
 12,ATL,Jalon Walker,LB,Out,Injured reserve
 12,NYJ,Arian Smith,WR,Out,Injured reserve
