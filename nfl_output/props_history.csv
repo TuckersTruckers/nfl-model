@@ -4878,73 +4878,73 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,AJ Dillon,any_td,0.5,2900,,BetOnline.ag,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Anthony Tyus III,any_td,0.5,3300,,FanDuel,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,any_td,0.5,510,,BetRivers,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,pass_td,1.5,124,-137,DraftKings,BetRivers
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,pass_yds,203.5,-113,-113,FanDuel,FanDuel
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,rush_yds,15.5,-113,-110,FanDuel,BetRivers
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,pass_td,1.5,124,-137.0,DraftKings,BetRivers
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,pass_yds,203.5,-113,-113.0,FanDuel,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Baker Mayfield,rush_yds,15.5,-113,-110.0,FanDuel,BetRivers
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bauer Sharp,any_td,0.5,2500,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,any_td,0.5,800,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,pass_td,1.5,120,-138,BetOnline.ag,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,pass_yds,235.5,-113,-111,FanDuel,BetOnline.ag
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,rush_yds,6.5,-104,-120,DraftKings,BetMGM
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,pass_td,1.5,120,-138.0,BetOnline.ag,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,pass_yds,235.5,-113,-111.0,FanDuel,BetOnline.ag
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bryce Young,rush_yds,6.5,-104,-120.0,DraftKings,BetMGM
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Brycen Tremayne,any_td,0.5,1800,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,any_td,0.5,-155,,FanDuel,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rec,2.5,-148,126,BetRivers,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rec_yds,17.5,-110,-114,DraftKings,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rush_yds,84.5,-110,-114,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rec,2.5,-148,126.0,BetRivers,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rec_yds,17.5,-110,-114.0,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Bucky Irving,rush_yds,84.5,-110,-114.0,DraftKings,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Cade Otton,any_td,0.5,380,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Cade Otton,rec,2.5,-124,106,DraftKings,FanDuel
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Cade Otton,rec_yds,23.5,-113,-111,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Cade Otton,rec,2.5,-124,106.0,DraftKings,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Cade Otton,rec_yds,23.5,-113,-111.0,DraftKings,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Carolina Panthers D/ST,any_td,0.5,650,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Carolina Panthers Defense,any_td,0.5,750,,FanDuel,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chris Godwin,any_td,0.5,425,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chris Godwin,rec,2.5,-122,-103,FanDuel,BetOnline.ag
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chris Godwin,rec_yds,23.5,-116,-108,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chris Godwin,rec,2.5,-122,-103.0,FanDuel,BetOnline.ag
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chris Godwin,rec_yds,23.5,-116,-108.0,DraftKings,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,any_td,0.5,105,,Bovada,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rec,2.5,-140,119,FanDuel,BetOnline.ag
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rec_yds,18.5,-113,-111,DraftKings,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rush_yds,65.5,-112,-112,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rec,2.5,-140,119.0,FanDuel,BetOnline.ag
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rec_yds,18.5,-113,-111.0,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Chuba Hubbard,rush_yds,65.5,-112,-112.0,DraftKings,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Darren Waller,any_td,0.5,400,,FanDuel,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Darren Waller,rec,2.5,-105,-120,BetMGM,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Darren Waller,rec_yds,28.5,-113,-110,FanDuel,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Darren Waller,rec,2.5,-105,-120.0,BetMGM,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Darren Waller,rec_yds,28.5,-113,-110.0,FanDuel,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Emeka Egbuka,any_td,0.5,205,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Emeka Egbuka,rec,3.5,-105,-110,DraftKings,BetMGM
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Emeka Egbuka,rec_yds,39.5,-111,-112,BetOnline.ag,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Emeka Egbuka,rec,3.5,-105,-110.0,DraftKings,BetMGM
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Emeka Egbuka,rec_yds,39.5,-111,-112.0,BetOnline.ag,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Feleipe Franks,any_td,0.5,4000,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ja'Tavion Sanders,any_td,0.5,3400,,BetOnline.ag,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jalen Coker,any_td,0.5,310,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jalen Coker,rec,3.5,-114,104,BetRivers,FanDuel
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jalen Coker,rec_yds,46.5,-111,-113,DraftKings,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jalen Coker,rec,3.5,-114,104.0,BetRivers,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jalen Coker,rec_yds,46.5,-111,-113.0,DraftKings,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,John Metchie III,any_td,0.5,950,,BetMGM,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,John Metchie III,rec,1.5,162,-193,FanDuel,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,John Metchie III,rec_yds,8.5,-110,-109,Bovada,BetRivers
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,John Metchie III,rec,1.5,162,-193.0,FanDuel,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,John Metchie III,rec_yds,8.5,-110,-109.0,Bovada,BetRivers
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Jonathon Brooks,any_td,0.5,800,,BetRivers,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kameron Johnson,any_td,0.5,3500,,FanDuel,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,any_td,0.5,310,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rec,2.5,120,-142,BetRivers,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rec_yds,16.5,-110,-113,DraftKings,FanDuel
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rush_yds,22.5,-108,-113,DraftKings,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rec,2.5,120,-142.0,BetRivers,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rec_yds,16.5,-110,-113.0,DraftKings,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Kenny Gainwell,rush_yds,22.5,-108,-113.0,DraftKings,FanDuel
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ko Kieft,any_td,0.5,4500,,FanDuel,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Mitchell Evans,any_td,0.5,900,,BetRivers,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Mitchell Evans,rec,1.5,132,-153,BetRivers,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Mitchell Evans,rec_yds,10.5,-112,-113,BetOnline.ag,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Mitchell Evans,rec,1.5,132,-153.0,BetRivers,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Mitchell Evans,rec_yds,10.5,-112,-113.0,BetOnline.ag,FanDuel
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Payne Durham,any_td,0.5,1700,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Sean Tucker,any_td,0.5,1600,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tampa Bay Buccaneers D/ST,any_td,0.5,500,,DraftKings,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tampa Bay Buccaneers Defense,any_td,0.5,700,,FanDuel,
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ted Hurst III,any_td,0.5,390,,FanDuel,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ted Hurst III,rec,1.5,-156,139,BetOnline.ag,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ted Hurst III,rec_yds,23.5,-113,-110,FanDuel,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ted Hurst III,rec,1.5,-156,139.0,BetOnline.ag,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Ted Hurst III,rec_yds,23.5,-113,-110.0,FanDuel,DraftKings
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tetairoa McMillan,any_td,0.5,195,,BetMGM,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tetairoa McMillan,rec,4.5,-120,108,BetMGM,FanDuel
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tetairoa McMillan,rec_yds,56.5,-113,-113,FanDuel,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tetairoa McMillan,rec,4.5,-120,108.0,BetMGM,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tetairoa McMillan,rec_yds,56.5,-113,-113.0,FanDuel,FanDuel
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tez Johnson,any_td,0.5,550,,DraftKings,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tez Johnson,rec,1.5,172,-225,FanDuel,BetMGM
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tez Johnson,rec_yds,10.5,-113,-110,DraftKings,BetMGM
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tez Johnson,rec,1.5,172,-225.0,FanDuel,BetMGM
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tez Johnson,rec_yds,10.5,-113,-110.0,DraftKings,BetMGM
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tommy Tremble,any_td,0.5,480,,FanDuel,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tommy Tremble,rec,2.5,126,-145,FanDuel,DraftKings
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tommy Tremble,rec_yds,21.5,-112,-111,DraftKings,BetOnline.ag
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tommy Tremble,rec,2.5,126,-145.0,FanDuel,DraftKings
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Tommy Tremble,rec_yds,21.5,-112,-111.0,DraftKings,BetOnline.ag
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Trevor Etienne,any_td,0.5,900,,BetRivers,
-2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Trevor Etienne,rush_yds,7.5,-107,-115,DraftKings,FanDuel
+2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Trevor Etienne,rush_yds,7.5,-107,-115.0,DraftKings,FanDuel
 2026,,2cdaecba7c0bff9b58a48a82e6ee17a7,TAM,CAR,Xavier Legette,any_td,0.5,2200,,DraftKings,
 2026,,2e710ea5a306b614f0f966e3d78732f8,NOR,PIT,Aaron Rodgers,any_td,0.5,1300,,BetRivers,
 2026,,2e710ea5a306b614f0f966e3d78732f8,NOR,PIT,Aaron Rodgers,pass_td,1.5,102,-111.0,BetRivers,DraftKings

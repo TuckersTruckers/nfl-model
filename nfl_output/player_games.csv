@@ -3202,6 +3202,15 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,12,Khalil Shakir,BUF,KAN,WR,0,0,0,0,0,0,0,0,6,3,33,0,6.3
 2026,12,Ray Davis,BUF,KAN,RB,0,0,0,0,0,4,6,0,1,0,0,0,0.6
 2026,12,Ty Johnson,BUF,KAN,RB,0,0,0,0,0,0,0,0,2,2,12,0,3.2
+2026,12,Bryce Young,CAR,TAM,QB,29,22,304,2,0,0,0,0,0,0,0,0,20.16
+2026,12,Chuba Hubbard,CAR,TAM,RB,0,0,0,0,0,25,198,3,5,4,22,0,44.0
+2026,12,Darren Waller,CAR,TAM,TE,0,0,0,0,0,0,0,0,3,1,14,0,2.4
+2026,12,Jalen Coker,CAR,TAM,WR,0,0,0,0,0,0,0,0,7,6,162,1,28.2
+2026,12,John Metchie III,CAR,TAM,WR,0,0,0,0,0,0,0,0,1,1,5,0,1.5
+2026,12,Mitchell Evans,CAR,TAM,TE,0,0,0,0,0,0,0,0,4,3,19,1,10.9
+2026,12,Tetairoa McMillan,CAR,TAM,WR,0,0,0,0,0,0,0,0,6,6,77,0,13.7
+2026,12,Tommy Tremble,CAR,TAM,TE,0,0,0,0,0,0,0,0,2,1,5,0,1.5
+2026,12,Trevor Etienne,CAR,TAM,RB,0,0,0,0,0,2,-3,0,0,0,0,0,-0.3
 2026,12,Caleb Williams,CHI,DET,QB,44,30,345,2,0,3,15,0,0,0,0,0,25.3
 2026,12,Colston Loveland,CHI,DET,TE,0,0,0,0,0,0,0,0,1,1,5,0,-0.5
 2026,12,D'Andre Swift,CHI,DET,RB,0,0,0,0,0,9,65,1,8,7,97,0,29.2
@@ -3430,6 +3439,16 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,12,Luke Farrell,SFO,SEA,TE,0,0,0,0,0,0,0,0,2,1,5,0,1.5
 2026,12,Mac Jones,SFO,SEA,QB,35,18,225,2,1,6,18,0,0,0,0,0,16.8
 2026,12,Mike Evans,SFO,SEA,WR,0,0,0,0,0,0,0,0,8,2,39,0,5.9
+2026,12,Baker Mayfield,TAM,CAR,QB,46,31,323,1,2,2,20,0,0,0,0,0,14.92
+2026,12,Bauer Sharp,TAM,CAR,TE,0,0,0,0,0,0,0,0,4,3,36,0,6.6
+2026,12,Bucky Irving,TAM,CAR,RB,0,0,0,0,0,15,144,2,2,2,13,0,29.7
+2026,12,Cade Otton,TAM,CAR,TE,0,0,0,0,0,0,0,0,8,5,60,0,11.0
+2026,12,Chris Godwin Jr.,TAM,CAR,WR,0,0,0,0,0,0,0,0,8,5,39,0,8.9
+2026,12,Emeka Egbuka,TAM,CAR,WR,0,0,0,0,0,0,0,0,9,7,74,1,20.4
+2026,12,Kenny Gainwell,TAM,CAR,RB,0,0,0,0,0,0,0,0,4,4,23,0,6.3
+2026,12,Sean Tucker,TAM,CAR,RB,0,0,0,0,0,0,0,0,1,1,9,0,1.9
+2026,12,Ted Hurst III,TAM,CAR,WR,0,0,0,0,0,0,0,0,6,3,46,0,7.6
+2026,12,Tez Johnson,TAM,CAR,WR,0,0,0,0,0,0,0,0,3,1,23,0,3.3
 2026,12,Calvin Ridley,TEN,JAX,WR,0,0,0,0,0,0,0,0,1,1,9,0,1.9
 2026,12,Cam Ward,TEN,JAX,QB,36,27,253,1,0,7,43,1,0,0,0,0,24.42
 2026,12,Carnell Tate,TEN,JAX,WR,0,0,0,0,0,0,0,0,9,8,141,0,22.1
