@@ -1,72 +1,75 @@
 event,commence,home,away,player,stat,line,over_odds,under_odds,book_over,book_under,books,home_code,away_code,week,season
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bucky Irving,any_td,0.5,-155,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chuba Hubbard,any_td,0.5,105,,Bovada,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tetairoa McMillan,any_td,0.5,195,,BetMGM,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Emeka Egbuka,any_td,0.5,205,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Kenny Gainwell,any_td,0.5,310,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Jalen Coker,any_td,0.5,310,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Cade Otton,any_td,0.5,380,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Ted Hurst III,any_td,0.5,390,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Darren Waller,any_td,0.5,400,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chris Godwin,any_td,0.5,425,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tommy Tremble,any_td,0.5,480,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Baker Mayfield,any_td,0.5,510,,BetRivers,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tampa Bay Buccaneers D/ST,any_td,0.5,500,,DraftKings,,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tez Johnson,any_td,0.5,550,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Carolina Panthers D/ST,any_td,0.5,650,,DraftKings,,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bryce Young,any_td,0.5,800,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Mitchell Evans,any_td,0.5,900,,BetRivers,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Trevor Etienne,any_td,0.5,900,,BetRivers,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,John Metchie III,any_td,0.5,950,,BetMGM,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Sean Tucker,any_td,0.5,1600,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Payne Durham,any_td,0.5,1700,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Brycen Tremayne,any_td,0.5,1800,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Xavier Legette,any_td,0.5,2200,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bauer Sharp,any_td,0.5,2500,,DraftKings,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Kameron Johnson,any_td,0.5,3500,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Ko Kieft,any_td,0.5,4500,,FanDuel,,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Ja'Tavion Sanders,any_td,0.5,3400,,BetOnline.ag,,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Anthony Tyus III,any_td,0.5,3300,,FanDuel,,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Feleipe Franks,any_td,0.5,4000,,DraftKings,,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bryce Young,pass_td,1.5,120,-138,BetOnline.ag,DraftKings,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Baker Mayfield,pass_td,1.5,124,-137,DraftKings,BetRivers,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bryce Young,pass_yds,235.5,-113,-111,FanDuel,BetOnline.ag,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Baker Mayfield,pass_yds,203.5,-113,-113,FanDuel,FanDuel,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tetairoa McMillan,rec_yds,56.5,-113,-113,FanDuel,FanDuel,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Jalen Coker,rec_yds,46.5,-111,-113,DraftKings,DraftKings,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Emeka Egbuka,rec_yds,39.5,-111,-112,BetOnline.ag,DraftKings,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Darren Waller,rec_yds,28.5,-113,-110,FanDuel,DraftKings,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chris Godwin,rec_yds,23.5,-116,-108,DraftKings,DraftKings,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Ted Hurst III,rec_yds,23.5,-113,-110,FanDuel,DraftKings,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Cade Otton,rec_yds,23.5,-113,-111,DraftKings,DraftKings,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tommy Tremble,rec_yds,21.5,-112,-111,DraftKings,BetOnline.ag,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chuba Hubbard,rec_yds,18.5,-113,-111,DraftKings,DraftKings,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bucky Irving,rec_yds,17.5,-110,-114,DraftKings,DraftKings,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Kenny Gainwell,rec_yds,16.5,-110,-113,DraftKings,FanDuel,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tez Johnson,rec_yds,10.5,-113,-110,DraftKings,BetMGM,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Mitchell Evans,rec_yds,10.5,-112,-113,BetOnline.ag,FanDuel,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,John Metchie III,rec_yds,8.5,-110,-109,Bovada,BetRivers,3,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tetairoa McMillan,rec,4.5,-120,108,BetMGM,FanDuel,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Jalen Coker,rec,3.5,-114,104,BetRivers,FanDuel,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Emeka Egbuka,rec,3.5,-105,-110,DraftKings,BetMGM,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bucky Irving,rec,2.5,-148,126,BetRivers,DraftKings,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chuba Hubbard,rec,2.5,-140,119,FanDuel,BetOnline.ag,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Cade Otton,rec,2.5,-124,106,DraftKings,FanDuel,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chris Godwin,rec,2.5,-122,-103,FanDuel,BetOnline.ag,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Darren Waller,rec,2.5,-105,-120,BetMGM,DraftKings,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Kenny Gainwell,rec,2.5,120,-142,BetRivers,DraftKings,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tommy Tremble,rec,2.5,126,-145,FanDuel,DraftKings,6,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Ted Hurst III,rec,1.5,-156,139,BetOnline.ag,DraftKings,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Mitchell Evans,rec,1.5,132,-153,BetRivers,DraftKings,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,John Metchie III,rec,1.5,162,-193,FanDuel,DraftKings,5,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tez Johnson,rec,1.5,172,-225,FanDuel,BetMGM,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bucky Irving,rush_yds,84.5,-110,-114,DraftKings,DraftKings,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Chuba Hubbard,rush_yds,65.5,-112,-112,DraftKings,DraftKings,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Kenny Gainwell,rush_yds,22.5,-108,-113,DraftKings,FanDuel,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Baker Mayfield,rush_yds,15.5,-113,-110,FanDuel,BetRivers,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Trevor Etienne,rush_yds,7.5,-107,-115,DraftKings,FanDuel,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Bryce Young,rush_yds,6.5,-104,-120,DraftKings,BetMGM,4,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Tampa Bay Buccaneers Defense,any_td,0.5,700,,FanDuel,,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Carolina Panthers Defense,any_td,0.5,750,,FanDuel,,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,Jonathon Brooks,any_td,0.5,800,,BetRivers,,2,TAM,CAR,,2026
-2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,Tampa Bay Buccaneers,Carolina Panthers,AJ Dillon,any_td,0.5,2900,,BetOnline.ag,,1,TAM,CAR,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Blake Corum,any_td,0.5,-115,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kenneth Walker III,any_td,0.5,-125,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kyren Williams,any_td,0.5,148,,BetRivers,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Travis Kelce,any_td,0.5,225,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Rashee Rice,any_td,0.5,255,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Emmett Johnson,any_td,0.5,320,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Josh Downs,any_td,0.5,320,,BetMGM,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Konata Mumpfield,any_td,0.5,360,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tyler Higbee,any_td,0.5,370,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Colby Parkinson,any_td,0.5,460,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Los Angeles Rams D/ST,any_td,0.5,550,,DraftKings,,2,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kansas City Chiefs D/ST,any_td,0.5,550,,DraftKings,,2,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Worthy,any_td,0.5,550,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,CJ Daniels,any_td,0.5,775,,BetMGM,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Smith,any_td,0.5,850,,BetRivers,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Patrick Mahomes,any_td,0.5,750,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Noah Gray,any_td,0.5,800,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Cyrus Allen,any_td,0.5,950,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tutu Atwell,any_td,0.5,1100,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Max Klare,any_td,0.5,1600,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Matthew Stafford,any_td,0.5,2000,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Andrew Armstrong,any_td,0.5,2000,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Ronnie Rivers,any_td,0.5,2800,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Jake Briningstool,any_td,0.5,2800,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Brennan Presley,any_td,0.5,3000,,DraftKings,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Jaydn Ott,any_td,0.5,4000,,FanDuel,,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Jack Stoll,any_td,0.5,3500,,DraftKings,,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,John FitzPatrick,any_td,0.5,3500,,DraftKings,,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Patrick Mahomes,pass_td,1.5,114,-130,FanDuel,BetRivers,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Matthew Stafford,pass_td,1.5,178,-186,FanDuel,BetRivers,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Patrick Mahomes,pass_yds,243.5,-111,-113,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Matthew Stafford,pass_yds,215.5,-112,-112,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Travis Kelce,rec_yds,47.5,-115,-109,DraftKings,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Rashee Rice,rec_yds,44.5,-113,-109,DraftKings,BetOnline.ag,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Konata Mumpfield,rec_yds,43.5,-112,-112,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Josh Downs,rec_yds,36.5,-110,-113,DraftKings,FanDuel,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tyler Higbee,rec_yds,29.5,-112,-112,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Colby Parkinson,rec_yds,21.5,-112,-112,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kyren Williams,rec_yds,20.5,-110,-113,BetOnline.ag,FanDuel,2,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Worthy,rec_yds,18.5,-110,-113,DraftKings,FanDuel,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Blake Corum,rec_yds,16.5,-113,-111,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kenneth Walker III,rec_yds,16.5,-113,-113,FanDuel,FanDuel,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Emmett Johnson,rec_yds,15.5,-109,-113,DraftKings,FanDuel,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Cyrus Allen,rec_yds,13.5,-112,-112,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Noah Gray,rec_yds,12.5,-111,-113,DraftKings,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,CJ Daniels,rec_yds,11.5,-107,-113,DraftKings,BetRivers,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Smith,rec_yds,9.5,-113,-107,FanDuel,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tutu Atwell,rec_yds,8.5,-109,-115,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Max Klare,rec_yds,6.5,-110,-111,BetMGM,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Rashee Rice,rec,4.5,134,-152,FanDuel,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Travis Kelce,rec,4.5,130,-154,Bovada,FanDuel,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Konata Mumpfield,rec,3.5,-105,-118,BetOnline.ag,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Josh Downs,rec,3.5,102,-114,BetRivers,FanDuel,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kyren Williams,rec,3.5,106,-120,DraftKings,BetOnline.ag,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tyler Higbee,rec,3.5,130,-143,BetMGM,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Colby Parkinson,rec,2.5,-154,124,DraftKings,FanDuel,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kenneth Walker III,rec,2.5,-118,100,BetRivers,BetMGM,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Emmett Johnson,rec,2.5,138,-155,BetRivers,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Blake Corum,rec,2.5,124,-155,DraftKings,BetMGM,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Worthy,rec,2.5,150,-175,BetOnline.ag,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Noah Gray,rec,1.5,-122,100,FanDuel,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Cyrus Allen,rec,1.5,163,-179,BetRivers,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,CJ Daniels,rec,1.5,162,-186,FanDuel,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Xavier Smith,rec,0.5,-232,179,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Max Klare,rec,0.5,-188,173,FanDuel,DraftKings,5,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Tutu Atwell,rec,0.5,-175,146,BetOnline.ag,DraftKings,6,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Blake Corum,rush_yds,70.5,-110,-114,DraftKings,DraftKings,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kenneth Walker III,rush_yds,62.5,-110,-114,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kyren Williams,rush_yds,39.5,-114,-110,DraftKings,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Emmett Johnson,rush_yds,22.5,-111,-110,DraftKings,BetOnline.ag,4,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Patrick Mahomes,rush_yds,9.5,-113,-110,FanDuel,BetOnline.ag,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Matthew Stafford,rush_yds,0.5,154,-188,FanDuel,DraftKings,3,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Los Angeles Rams Defense,any_td,0.5,700,,FanDuel,,2,LAR,KAN,,2026
+06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,Kansas City Chiefs Defense,any_td,0.5,850,,FanDuel,,1,LAR,KAN,,2026

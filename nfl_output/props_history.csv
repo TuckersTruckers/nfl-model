@@ -4234,6 +4234,80 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,,05405af79752f5e742cdf50b61f6745e,MIA,NWE,Will Kacmarek,any_td,0.5,1600,,DraftKings,
 2026,,05405af79752f5e742cdf50b61f6745e,MIA,NWE,Will Kacmarek,rec,0.5,-114,-110.0,FanDuel,DraftKings
 2026,,05405af79752f5e742cdf50b61f6745e,MIA,NWE,Will Kacmarek,rec_yds,0.5,-102,-123.0,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Andrew Armstrong,any_td,0.5,2000,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Blake Corum,any_td,0.5,-115,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Blake Corum,rec,2.5,124,-155,DraftKings,BetMGM
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Blake Corum,rec_yds,16.5,-113,-111,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Blake Corum,rush_yds,70.5,-110,-114,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Brennan Presley,any_td,0.5,3000,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,CJ Daniels,any_td,0.5,775,,BetMGM,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,CJ Daniels,rec,1.5,162,-186,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,CJ Daniels,rec_yds,11.5,-107,-113,DraftKings,BetRivers
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Colby Parkinson,any_td,0.5,460,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Colby Parkinson,rec,2.5,-154,124,DraftKings,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Colby Parkinson,rec_yds,21.5,-112,-112,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Cyrus Allen,any_td,0.5,950,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Cyrus Allen,rec,1.5,163,-179,BetRivers,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Cyrus Allen,rec_yds,13.5,-112,-112,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Emmett Johnson,any_td,0.5,320,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Emmett Johnson,rec,2.5,138,-155,BetRivers,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Emmett Johnson,rec_yds,15.5,-109,-113,DraftKings,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Emmett Johnson,rush_yds,22.5,-111,-110,DraftKings,BetOnline.ag
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Jack Stoll,any_td,0.5,3500,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Jake Briningstool,any_td,0.5,2800,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Jaydn Ott,any_td,0.5,4000,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,John FitzPatrick,any_td,0.5,3500,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Josh Downs,any_td,0.5,320,,BetMGM,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Josh Downs,rec,3.5,102,-114,BetRivers,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Josh Downs,rec_yds,36.5,-110,-113,DraftKings,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kansas City Chiefs D/ST,any_td,0.5,550,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kansas City Chiefs Defense,any_td,0.5,850,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kenneth Walker III,any_td,0.5,-125,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kenneth Walker III,rec,2.5,-118,100,BetRivers,BetMGM
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kenneth Walker III,rec_yds,16.5,-113,-113,FanDuel,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kenneth Walker III,rush_yds,62.5,-110,-114,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Konata Mumpfield,any_td,0.5,360,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Konata Mumpfield,rec,3.5,-105,-118,BetOnline.ag,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Konata Mumpfield,rec_yds,43.5,-112,-112,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kyren Williams,any_td,0.5,148,,BetRivers,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kyren Williams,rec,3.5,106,-120,DraftKings,BetOnline.ag
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kyren Williams,rec_yds,20.5,-110,-113,BetOnline.ag,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Kyren Williams,rush_yds,39.5,-114,-110,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Los Angeles Rams D/ST,any_td,0.5,550,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Los Angeles Rams Defense,any_td,0.5,700,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Matthew Stafford,any_td,0.5,2000,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Matthew Stafford,pass_td,1.5,178,-186,FanDuel,BetRivers
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Matthew Stafford,pass_yds,215.5,-112,-112,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Matthew Stafford,rush_yds,0.5,154,-188,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Max Klare,any_td,0.5,1600,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Max Klare,rec,0.5,-188,173,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Max Klare,rec_yds,6.5,-110,-111,BetMGM,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Noah Gray,any_td,0.5,800,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Noah Gray,rec,1.5,-122,100,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Noah Gray,rec_yds,12.5,-111,-113,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Patrick Mahomes,any_td,0.5,750,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Patrick Mahomes,pass_td,1.5,114,-130,FanDuel,BetRivers
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Patrick Mahomes,pass_yds,243.5,-111,-113,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Patrick Mahomes,rush_yds,9.5,-113,-110,FanDuel,BetOnline.ag
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Rashee Rice,any_td,0.5,255,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Rashee Rice,rec,4.5,134,-152,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Rashee Rice,rec_yds,44.5,-113,-109,DraftKings,BetOnline.ag
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Ronnie Rivers,any_td,0.5,2800,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Travis Kelce,any_td,0.5,225,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Travis Kelce,rec,4.5,130,-154,Bovada,FanDuel
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Travis Kelce,rec_yds,47.5,-115,-109,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tutu Atwell,any_td,0.5,1100,,FanDuel,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tutu Atwell,rec,0.5,-175,146,BetOnline.ag,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tutu Atwell,rec_yds,8.5,-109,-115,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tyler Higbee,any_td,0.5,370,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tyler Higbee,rec,3.5,130,-143,BetMGM,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Tyler Higbee,rec_yds,29.5,-112,-112,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Smith,any_td,0.5,850,,BetRivers,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Smith,rec,0.5,-232,179,DraftKings,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Smith,rec_yds,9.5,-113,-107,FanDuel,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Worthy,any_td,0.5,550,,DraftKings,
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Worthy,rec,2.5,150,-175,BetOnline.ag,DraftKings
+2026,,06e52a676b516186989e3b181a37c8a7,LAR,KAN,Xavier Worthy,rec_yds,18.5,-110,-113,DraftKings,FanDuel
 2026,,0b0b582b32b09ab6ff6664ffae0c9653,NWE,NYJ,A.J. Brown,any_td,0.5,140,,DraftKings,
 2026,,0b0b582b32b09ab6ff6664ffae0c9653,NWE,NYJ,A.J. Brown,rec,3.5,-154,116.0,FanDuel,FanDuel
 2026,,0b0b582b32b09ab6ff6664ffae0c9653,NWE,NYJ,A.J. Brown,rec_yds,50.5,-114,-114.0,FanDuel,FanDuel
