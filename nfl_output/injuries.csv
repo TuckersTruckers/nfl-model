@@ -27,15 +27,21 @@ week,team,player,pos,status,injury
 13,CHI,Hayden Large,TE,Questionable,Abdomen
 13,CIN,Tee Higgins,WR,Questionable,Hamstring
 13,CIN,Joe Burrow,QB,Questionable,Ankle
-13,CIN,Demetrius Knight Jr.,LB,Questionable,Knee
+13,CIN,Demetrius Knight Jr.,LB,Out,Knee
 13,CLE,Derek Barnett,DE,Out,Hamstring
 13,CLE,Malachi Corley,WR,Out,Quadricep
-13,CLE,Harold Fannin Jr.,TE,Questionable,Concussion
 13,CLE,Denzel Boston,WR,Questionable,Quadricep
+13,DAL,KaVontae Turpin,WR,Out,Toe
+13,DAL,Jake Ferguson,TE,Out,Knee
+13,DAL,TJ Bass,G,Out,Knee
+13,DAL,Jonathan Mingo,WR,Out,Ankle
+13,DAL,Tyler Booker,G,Questionable,Ankle
+13,DAL,LT Overton,DT,Out,Shoulder
+13,DAL,Malachi Lawrence,LB,Questionable,Ankle
 13,DEN,Caleb Lohner,TE,Out,Foot
 13,DEN,RJ Harvey,RB,Questionable,Knee
 13,DET,DJ Wonnum,DE,Questionable,Back
-13,DET,Isiah Pacheco,RB,Questionable,Back
+13,DET,Isiah Pacheco,RB,Out,Back
 13,DET,Malcolm Rodriguez,LB,Out,Ankle
 13,DET,Brian Branch,S,Questionable,Shoulder
 13,DET,Ennis Rakestraw Jr.,CB,Out,Shoulder
@@ -126,7 +132,10 @@ week,team,player,pos,status,injury
 13,PIT,Brandin Echols,CB,Out,Quadricep
 13,PIT,Pat Freiermuth,TE,Questionable,Illness
 13,PIT,Jack Sawyer,LB,Out,Knee
-13,PIT,Gennings Dunker,G,Questionable,Knee
+13,SEA,Jarran Reed,DT,Out,Toe
+13,SEA,Abraham Lucas,T,Out,Ankle
+13,SEA,Anthony Bradford,G,Out,Knee
+13,SEA,Jadarian Price,RB,Out,Knee
 13,SFO,Mike Evans,WR,Questionable,Achilles
 13,SFO,DeForest Buckner,DT,Questionable,Stinger
 13,SFO,Deebo Samuel Sr.,WR,Out,Shoulder
@@ -399,6 +408,7 @@ week,team,player,pos,status,injury
 13,LAC,Rodney Shelley,DB,Out,Injured reserve
 13,LAC,Isaiah World,OL,Out,Injured reserve
 13,NOR,Christen Miller,DL,Out,Injured reserve
+13,PIT,Gennings Dunker,OL,Out,Injured reserve
 13,NWE,Quintayvious Hutchins,LB,Out,Injured reserve
 13,LAR,Matthew Caldwell,QB,Out,Injured reserve
 13,LAR,Dean Connors,RB,Out,Injured reserve
@@ -410,7 +420,6 @@ week,team,player,pos,status,injury
 13,ARI,Chase Bisontis,OL,Out,Injured reserve
 13,ATL,Anterio Thompson,DL,Out,Injured reserve
 13,MIA,Trey Moore,LB,Out,Injured reserve
-13,DAL,Malachi Lawrence,LB,Out,Injured reserve
 13,CIN,Cashius Howell,DL,Out,Injured reserve
 13,ARI,Kaleb Proctor,DL,Out,Injured reserve
 13,SFO,Gracen Halton,DL,Out,Injured reserve
