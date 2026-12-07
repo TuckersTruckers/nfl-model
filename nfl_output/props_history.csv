@@ -4236,79 +4236,141 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,13.0,0236f9aa68d65ea03bd1ca025b749c20,CHI,JAX,Trevor Lawrence,pass_yds,221.5,-111,-112.0,DraftKings,DraftKings
 2026,13.0,0236f9aa68d65ea03bd1ca025b749c20,CHI,JAX,Trevor Lawrence,rush_yds,12.5,-111,-111.0,BetOnline.ag,DraftKings
 2026,13.0,0236f9aa68d65ea03bd1ca025b749c20,CHI,JAX,Zavion Thomas,any_td,0.5,1300,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,AJ Barner,any_td,0.5,210,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,AJ Barner,rec,2.5,-161,134,DraftKings,FanDuel
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,AJ Barner,rec_yds,24.5,-113,-110,FanDuel,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Brady Russell,any_td,0.5,3000,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Brevyn Spann-Ford,any_td,0.5,550,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Brevyn Spann-Ford,rec,2.5,140,-169,BetMGM,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Brevyn Spann-Ford,rec_yds,16.5,-113,-111,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Camden Brown,any_td,0.5,1800,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,CeeDee Lamb,any_td,0.5,115,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,CeeDee Lamb,rec,7.5,113,-139,DraftKings,BetOnline.ag
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,CeeDee Lamb,rec_yds,82.5,-113,-111,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Cooper Kupp,any_td,0.5,270,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Cooper Kupp,rec,2.5,106,-120,FanDuel,BetMGM
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Cooper Kupp,rec_yds,26.5,-111,-110,BetOnline.ag,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dak Prescott,any_td,0.5,650,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dak Prescott,pass_td,1.5,-107,-114,DraftKings,BetRivers
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dak Prescott,pass_yds,255.5,-113,-111,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dak Prescott,rush_yds,9.5,-113,-109,FanDuel,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dallas Cowboys D/ST,any_td,0.5,650,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Dallas Cowboys Defense,any_td,0.5,750,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Emanuel Wilson,any_td,0.5,390,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Emanuel Wilson,rush_yds,20.5,-109,-113,DraftKings,FanDuel
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Eric Saubert,any_td,0.5,1400,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,George Pickens,any_td,0.5,175,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,George Pickens,rec,5.5,122,-152,DraftKings,BetOnline.ag
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,George Pickens,rec_yds,63.5,-113,-111,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Hunter Luepke,any_td,0.5,1700,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Irv Charles,any_td,0.5,6500,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,James Mitchell,any_td,0.5,3500,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Jashaun Corbin,any_td,0.5,1000,,BetRivers,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Javonte Williams,any_td,0.5,-125,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Javonte Williams,rec,2.5,105,-117,BetMGM,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Javonte Williams,rec_yds,11.5,-109,-113,BetRivers,FanDuel
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Javonte Williams,rush_yds,57.5,-111,-110,BetMGM,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Jaxon Smith-Njigba,any_td,0.5,-175,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Jaxon Smith-Njigba,rec,7.5,-130,111,FanDuel,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Jaxon Smith-Njigba,rec_yds,114.5,-112,-112,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Kendre Miller,any_td,0.5,1000,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Kendre Miller,rush_yds,8.5,-111,-113,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Luke Schoonmaker,any_td,0.5,1300,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Nick Kallerup,any_td,0.5,2500,,BetRivers,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Rashid Shaheed,any_td,0.5,320,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Rashid Shaheed,rec,1.5,-130,120,FanDuel,BetMGM
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Rashid Shaheed,rec_yds,18.5,-112,-113,BetOnline.ag,FanDuel
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Rashid Shaheed,rush_yds,1.5,-102,-125,FanDuel,FanDuel
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Ryan Flournoy,any_td,0.5,425,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Ryan Flournoy,rec,2.5,101,-108,DraftKings,BetOnline.ag
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Ryan Flournoy,rec_yds,24.5,-113,-111,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Sam Darnold,any_td,0.5,1200,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Sam Darnold,pass_td,1.5,-198,159,DraftKings,BetOnline.ag
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Sam Darnold,pass_yds,247.5,-111,-113,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Sam Darnold,rush_yds,6.5,-114,-105,BetRivers,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Seattle Seahawks D/ST,any_td,0.5,550,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Seattle Seahawks Defense,any_td,0.5,700,,FanDuel,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Tory Horton,any_td,0.5,800,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Tory Horton,rec,0.5,-185,150,BetOnline.ag,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Tory Horton,rec_yds,7.5,-110,-110,DraftKings,BetMGM
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Velus Jones Jr.,any_td,0.5,2000,,DraftKings,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Zach Charbonnet,any_td,0.5,-165,,BetMGM,
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Zach Charbonnet,rec,1.5,-180,140,DraftKings,DraftKings
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Zach Charbonnet,rec_yds,13.5,-108,-110,DraftKings,BetMGM
+2026,13.0,0db4646c964ecdff19957373fe707546,SEA,DAL,Zach Charbonnet,rush_yds,78.5,-110,-114,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Brevin Jordan,any_td,0.5,3500,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,any_td,0.5,850,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,pass_td,1.5,200,-210,Bovada,BetMGM
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,pass_yds,219.5,-111,-113,DraftKings,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,rush_yds,12.5,-111,-110,DraftKings,BetMGM
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,pass_td,1.5,200,-210.0,Bovada,BetMGM
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,pass_yds,219.5,-111,-113.0,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,C.J. Stroud,rush_yds,12.5,-111,-110.0,DraftKings,BetMGM
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Cade Stover,any_td,0.5,2800,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,DK Metcalf,any_td,0.5,410,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,DK Metcalf,rec,2.5,-107,-104,BetRivers,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,DK Metcalf,rec_yds,31.5,-110,-114,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,DK Metcalf,rec,2.5,-107,-104.0,BetRivers,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,DK Metcalf,rec_yds,31.5,-110,-114.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Dalton Schultz,any_td,0.5,650,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Dalton Schultz,rec,2.5,-111,-106,BetMGM,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Dalton Schultz,rec_yds,23.5,-113,-112,FanDuel,BetOnline.ag
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Dalton Schultz,rec,2.5,-111,-106.0,BetMGM,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Dalton Schultz,rec_yds,23.5,-113,-112.0,FanDuel,BetOnline.ag
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Darnell Washington,any_td,0.5,650,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Darnell Washington,rec,1.5,115,-130,DraftKings,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Darnell Washington,rec_yds,13.5,-113,-113,FanDuel,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Darnell Washington,rec,1.5,115,-130.0,DraftKings,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Darnell Washington,rec_yds,13.5,-113,-113.0,FanDuel,FanDuel
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,any_td,0.5,188,,BetRivers,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rec,1.5,-129,105,DraftKings,BetMGM
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rec_yds,9.5,-108,-111,BetRivers,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rush_yds,40.5,-113,-111,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rec,1.5,-129,105.0,DraftKings,BetMGM
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rec_yds,9.5,-108,-111.0,BetRivers,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,David Montgomery,rush_yds,40.5,-113,-111.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Eli Heidenreich,any_td,0.5,5500,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Emari Demercado,any_td,0.5,2200,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Foster Moreau,any_td,0.5,1300,,BetMGM,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Germie Bernard,any_td,0.5,550,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Germie Bernard,rec,2.5,-114,-102,BetOnline.ag,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Germie Bernard,rec_yds,23.5,-113,-112,FanDuel,BetOnline.ag
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Germie Bernard,rec,2.5,-114,-102.0,BetOnline.ag,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Germie Bernard,rec_yds,23.5,-113,-112.0,FanDuel,BetOnline.ag
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Houston Texans D/ST,any_td,0.5,500,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Houston Texans Defense,any_td,0.5,850,,FanDuel,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,any_td,0.5,145,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rec,2.5,-105,-114,BetMGM,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rec_yds,15.5,-108,-112,DraftKings,BetOnline.ag
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rush_yds,60.5,-113,-111,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rec,2.5,-105,-114.0,BetMGM,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rec_yds,15.5,-108,-112.0,DraftKings,BetOnline.ag
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Jaylen Warren,rush_yds,60.5,-113,-111.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Kaden Wetjen,any_td,0.5,6000,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Lew Nichols,any_td,0.5,6000,,FanDuel,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marlin Klein,any_td,0.5,1800,,FanDuel,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marvin Harrison Jr.,any_td,0.5,550,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marvin Harrison Jr.,rec,1.5,-159,130,BetOnline.ag,Bovada
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marvin Harrison Jr.,rec_yds,22.5,-109,-113,DraftKings,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marvin Harrison Jr.,rec,1.5,-159,130.0,BetOnline.ag,Bovada
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Marvin Harrison Jr.,rec_yds,22.5,-109,-113.0,DraftKings,FanDuel
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,any_td,0.5,1300,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,pass_td,0.5,-175,140,BetRivers,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,pass_yds,159.5,-113,-111,DraftKings,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,rush_yds,5.5,-110,-105,BetRivers,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,pass_td,0.5,-175,140.0,BetRivers,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,pass_yds,159.5,-113,-111.0,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Mason Rudolph,rush_yds,5.5,-110,-105.0,BetRivers,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Max Hurleman,any_td,0.5,2500,,FanDuel,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Michael Pittman Jr.,any_td,0.5,750,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Michael Pittman Jr.,rec,1.5,-115,112,BetMGM,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Michael Pittman Jr.,rec_yds,15.5,-108,-116,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Michael Pittman Jr.,rec,1.5,-115,112.0,BetMGM,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Michael Pittman Jr.,rec_yds,15.5,-108,-116.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Nico Collins,any_td,0.5,230,,BetRivers,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Nico Collins,rec,4.5,103,-114,BetOnline.ag,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Nico Collins,rec_yds,58.5,-113,-112,FanDuel,BetOnline.ag
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Nico Collins,rec,4.5,103,-114.0,BetOnline.ag,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Nico Collins,rec_yds,58.5,-113,-112.0,FanDuel,BetOnline.ag
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pat Freiermuth,any_td,0.5,600,,BetRivers,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pat Freiermuth,rec,1.5,-155,130,BetMGM,Bovada
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pat Freiermuth,rec_yds,15.5,-113,-111,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pat Freiermuth,rec,1.5,-155,130.0,BetMGM,Bovada
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pat Freiermuth,rec_yds,15.5,-113,-111.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pittsburgh Steelers D/ST,any_td,0.5,475,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Pittsburgh Steelers Defense,any_td,0.5,700,,FanDuel,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,any_td,0.5,275,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rec,1.5,-125,112,BetMGM,FanDuel
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rec_yds,8.5,-112,-112,DraftKings,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rush_yds,38.5,-111,-113,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rec,1.5,-125,112.0,BetMGM,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rec_yds,8.5,-112,-112.0,DraftKings,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Rico Dowdle,rush_yds,38.5,-111,-113.0,DraftKings,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Riley Nowakowski,any_td,0.5,5500,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Robert Tonyan,any_td,0.5,4500,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Roman Wilson,any_td,0.5,1700,,BetRivers,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Roman Wilson,rec,0.5,-123,112,BetOnline.ag,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Roman Wilson,rec_yds,4.5,-102,-115,FanDuel,BetMGM
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Roman Wilson,rec,0.5,-123,112.0,BetOnline.ag,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Roman Wilson,rec_yds,4.5,-102,-115.0,FanDuel,BetMGM
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Tank Dell,any_td,0.5,500,,DraftKings,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Tank Dell,rec,2.5,-102,-114,FanDuel,BetOnline.ag
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Tank Dell,rec_yds,30.5,-113,-113,FanDuel,FanDuel
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Tank Dell,rec,2.5,-102,-114.0,FanDuel,BetOnline.ag
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Tank Dell,rec_yds,30.5,-113,-113.0,FanDuel,FanDuel
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Travis Homer,any_td,0.5,6000,,DraftKings,
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,any_td,0.5,360,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rec,2.5,146,-184,BetOnline.ag,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rec_yds,11.5,-106,-114,BetOnline.ag,BetRivers
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rush_yds,25.5,-113,-110,FanDuel,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rec,2.5,146,-184.0,BetOnline.ag,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rec_yds,11.5,-106,-114.0,BetOnline.ag,BetRivers
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Woody Marks,rush_yds,25.5,-113,-110.0,FanDuel,DraftKings
 2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Xavier Hutchinson,any_td,0.5,480,,FanDuel,
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Xavier Hutchinson,rec,2.5,102,-112,BetRivers,DraftKings
-2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Xavier Hutchinson,rec_yds,24.5,-108,-115,DraftKings,BetMGM
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Xavier Hutchinson,rec,2.5,102,-112.0,BetRivers,DraftKings
+2026,13.0,26bf8e165d2d273ed0772a355f07ab16,PIT,HOU,Xavier Hutchinson,rec_yds,24.5,-108,-115.0,DraftKings,BetMGM
 2026,13.0,9a55467e1cd6310ae2af20d8154612e1,DEN,MIA,Adam Prentice,any_td,0.5,2200,,FanDuel,
 2026,13.0,9a55467e1cd6310ae2af20d8154612e1,DEN,MIA,Adam Trautman,any_td,0.5,850,,BetRivers,
 2026,13.0,9a55467e1cd6310ae2af20d8154612e1,DEN,MIA,Bo Nix,any_td,0.5,475,,BetMGM,
