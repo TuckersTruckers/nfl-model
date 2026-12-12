@@ -49,6 +49,7 @@ week,team,player,pos,status,injury
 14,NYG,Gunner Olszewski,WR,Out,Injured reserve
 14,WAS,Terry McLaurin,WR,Out,Injured reserve
 14,NWE,A.J. Brown,WR,Out,Injured reserve
+14,HOU,David Montgomery,RB,Out,Injured reserve
 14,DEN,Michael Deiter,OL,Out,Injured reserve
 14,SEA,Drew Lock,QB,Out,Injured reserve
 14,NYG,Brian Burns,LB,Out,Injured reserve
@@ -155,6 +156,7 @@ week,team,player,pos,status,injury
 14,NOR,Bryan Bresee,DL,Out,Injured reserve
 14,HOU,Dylan Horton,DL,Out,Injured reserve
 14,DET,Jack Campbell,LB,Out,Injured reserve
+14,SEA,Anthony Bradford,OL,Out,Injured reserve
 14,TEN,Tyjae Spears,RB,Out,Injured reserve
 14,TEN,Peter Skoronski,OL,Out,Injured reserve
 14,MIA,De'Von Achane,RB,Out,Injured reserve
@@ -208,6 +210,7 @@ week,team,player,pos,status,injury
 14,PIT,Daequan Hardy,DB,Out,Injured reserve
 14,SEA,Terrion Arnold,DB,Out,Exempt list
 14,SFO,Ricky Pearsall,WR,Out,Injured reserve
+14,ATL,Michael Penix Jr.,QB,Out,Injured reserve
 14,GNB,Thomas Yassmin,TE,Out,Injured reserve
 14,GNB,Collin Oliver,LB,Out,Injured reserve
 14,GNB,Warren Brinson,DL,Out,Injured reserve
@@ -253,6 +256,7 @@ week,team,player,pos,status,injury
 14,PIT,Derrick Harmon,DL,Out,Injured reserve
 14,NYG,Jaxson Dart,QB,Out,Injured reserve
 14,TEN,Chimere Dike,WR,Out,Injured reserve
+14,SFO,C.J. West,DL,Out,Injured reserve
 14,SFO,Alfred Collins,DL,Out,Injured reserve
 14,NWE,TreVeyon Henderson,RB,Out,Injured reserve
 14,LAR,Terrance Ferguson,TE,Out,Injured reserve
@@ -299,6 +303,7 @@ week,team,player,pos,status,injury
 14,DET,Skyler Gill-Howard,DL,Out,Injured reserve
 14,SEA,Bud Clark,DB,Out,Injured reserve
 14,ATL,Anterio Thompson,DL,Out,Injured reserve
+14,SEA,Jadarian Price,RB,Out,Injured reserve
 14,MIA,Trey Moore,LB,Out,Injured reserve
 14,MIA,Chris Johnson,DB,Out,Injured reserve
 14,LVR,Tim Keenan III,DL,Out,Injured reserve
