@@ -1,9 +1,121 @@
 week,team,player,pos,status,injury
+14,ATL,Samson Ebukam,DE,Questionable,Hamstring
+14,ATL,LaCale London,DT,Out,Hip
+14,ATL,Kyle Pitts,TE,Questionable,Foot
+14,ATL,Sydney Brown,S,Questionable,Calf
+14,ATL,Gervon Dexter Sr.,DT,Questionable,Knee
+14,ATL,Billy Bowman Jr.,CB,Out,Hamstring
+14,ATL,Beaux Collins,WR,Out,Concussion
+14,ATL,Cameron Williams,T,Questionable,Illness
+14,BAL,Trey Hendrickson,LB,Out,Elbow
+14,BAL,Rashod Bateman,WR,Doubtful,Illness
+14,BAL,Bilhal Kone,CB,Questionable,Quadricep
+14,BAL,Tyler Loop,K,Questionable,Groin
+14,BAL,Olaivavega Ioane,G,Questionable,Hand
+14,BUF,Greg Rousseau,LB,Out,Knee
+14,CAR,Darren Waller,TE,Questionable,Knee
+14,CAR,Feleipe Franks,TE,Questionable,Wrist
+14,CAR,Patrick Jones II,LB,Out,Ankle
+14,CAR,Ikem Ekwonu,T,Questionable,Knee
+14,CHI,D'Andre Swift,RB,Questionable,Knee
+14,CHI,Josh Blackwell,CB,Out,Ankle
+14,CHI,Colston Loveland,TE,Out,Knee
+14,CHI,Hayden Large,TE,Questionable,Abdomen
+14,CLE,Mike Hall Jr.,DT,Questionable,Ankle
+14,CLE,Quinshon Judkins,RB,Out,Concussion
+14,DEN,Eyioma Uwazurike,DE,Questionable,Shoulder
+14,DET,Joe Bachie,LB,Out,Knee
+14,DET,Penei Sewell,T,Out,Knee
+14,DET,Isiah Pacheco,RB,Questionable,Back
+14,DET,Tyler Lacy,DE,Out,Shoulder
+14,DET,Jahmyr Gibbs,RB,Questionable,Ankle
+14,DET,Ennis Rakestraw Jr.,CB,Questionable,Shoulder
+14,DET,Seth McLaughlin,C,Questionable,Back
+14,DET,Derrick Moore,DE,Questionable,Ankle
+14,GNB,Josh Jacobs,RB,Questionable,Finger
+14,GNB,Aaron Banks,G,Questionable,Elbow
+14,GNB,Sean Rhyan,C,Questionable,Ankle
+14,GNB,Jonathan Ford,DT,Questionable,Calf
+14,GNB,Skyy Moore,WR,Out,Rib
+14,GNB,Jacob Monk,C,Questionable,Quadricep
+14,GNB,Collin Oliver,LB,Out,Calf
+14,HOU,Trent Brown,T,Out,Finger
+14,HOU,Jake Hansen,LB,Out,Back
+14,HOU,Kayshon Boutte,WR,Out,Hip
+14,HOU,Tank Dell,WR,Questionable,Shoulder
+14,HOU,Aireontae Ersery,T,Out,Groin
+14,IND,Arden Key,DE,Out,Ankle
+14,IND,Andrew Ogletree,TE,Questionable,Knee
+14,IND,Micheal Clemons,DE,Questionable,Toe
+14,IND,Will Mallory,TE,Out,Hamstring
+14,IND,Seth McGowan,RB,Questionable,Hamstring
+14,KAN,L'Jarius Sneed,CB,Out,Knee
+14,KAN,Omarr Norman-Lott,DT,Out,Knee
+14,LAR,Myles Garrett,LB,Questionable,Hamstring
+14,LAR,Josh Wallace,CB,Doubtful,Hamstring
+14,LAR,Omar Speights,LB,Out,Knee
+14,LAC,Daiyan Henley,LB,Out,Knee
+14,LAC,Kimani Vidal,RB,Out,Knee
+14,LAC,Theo Wease Jr.,WR,Questionable,Groin
+14,LAC,Tre Harris,WR,Questionable,Back
+14,LAC,Travis Burke,T,Questionable,Shoulder
+14,LVR,Darrell Luter Jr.,CB,Out,Hamstring
+14,LVR,Brock Bowers,TE,Questionable,Ankle
+14,LVR,JJ Pegues,DT,Out,Elbow
+14,MIA,Austin Jackson,T,Doubtful,Elbow
+14,MIA,Malik Willis,QB,Questionable,Groin
+14,MIA,Jared Wayne,WR,Out,Quadricep
+14,MIA,Dante Trader Jr.,S,Questionable,Groin
+14,MIA,Ollie Gordon II,RB,Doubtful,Ankle
+14,MIA,Trey Moore,LB,Doubtful,Ankle
 14,MIN,Andrew Van Ginkel,LB,Out,Shoulder
 14,MIN,Blake Cashman,LB,Questionable,Back
 14,MIN,Isaiah Rodgers,CB,Out,Thigh
 14,MIN,Myles Price,WR,Out,Groin
 14,NWE,Drake Maye,QB,Out,Fibula
+14,NOR,Carl Granderson,LB,Questionable,Hip
+14,NOR,Martin Emerson,CB,Out,Shin
+14,NOR,Charlie Smyth,K,Questionable,Hip
+14,NOR,Tyler Shough,QB,Out,Shoulder
+14,NOR,Barion Brown,WR,Out,Knee
+14,NOR,CJ Donaldson,RB,Out,Knee
+14,NYG,Tyrone Tracy Jr.,RB,Questionable,Hamstring
+14,NYG,Korie Black,CB,Questionable,Groin
+14,NYJ,Jamien Sherwood,LB,Questionable,Toe
+14,NYJ,Marcelino McCrary-Ball,LB,Questionable,Ankle
+14,NYJ,Blake Freeland,T,Out,Back
+14,NYJ,Malachi Moore,S,Questionable,Knee
+14,NYJ,Anez Cooper,G,Questionable,Shoulder
+14,PHI,Jonathan Jones,CB,Out,Ankle
+14,PHI,Kenny Moore II,CB,Questionable,Foot
+14,PHI,Dallas Goedert,TE,Out,Shoulder
+14,PHI,Riq Woolen,CB,Out,Quadricep
+14,PHI,Tank Bigsby,RB,Questionable,Abdomen
+14,PHI,Kelee Ringo,CB,Out,Hamstring
+14,PHI,Jeremiah Trotter Jr.,LB,Out,Concussion
+14,SEA,Jarran Reed,DT,Doubtful,Toe
+14,SEA,Michael Dickson,P,Questionable,Not injury related - personal matter
+14,SEA,Quenton Nelson,G,Questionable,Knee
+14,SEA,Abraham Lucas,T,Out,Ankle
+14,SEA,Nehemiah Pritchett,CB,Out,Hamstring
+14,SFO,Mike Evans,WR,Questionable,Achilles
+14,SFO,Deebo Samuel Sr.,WR,Questionable,Shoulder
+14,SFO,Dominick Puni,G,Questionable,Knee
+14,SFO,Upton Stout,CB,Questionable,Shoulder
+14,TAM,Chris Godwin Jr.,WR,Questionable,Shoulder
+14,TAM,Justin Skule,T,Out,Calf
+14,TAM,Antoine Winfield Jr.,S,Out,Ankle
+14,TAM,Cody Mauch,G,Questionable,Knee
+14,TEN,John Franklin-Myers,DE,Questionable,Back
+14,TEN,Dan Moore Jr.,T,Out,Biceps
+14,TEN,Truman Jones,DE,Out,Hamstring
+14,TEN,Chandler Zavala,G,Questionable,Hamstring
+14,TEN,Micah Robinson,CB,Questionable,Illness
+14,TEN,Jackson Slater,G,Questionable,Foot
+14,WAS,Charles Omenihu,DE,Out,Calf
+14,WAS,Luke McCaffrey,WR,Out,Neck
+14,WAS,Jordan Magee,LB,Questionable,Ankle
+14,WAS,Antonio Williams,WR,Out,Knee
 14,LAR,Davante Adams,WR,Out,Injured reserve
 14,CLE,Michael Burton,RB,Out,Injured reserve
 14,MIA,Bradley Pinion,P,Out,Injured reserve
@@ -18,7 +130,6 @@ week,team,player,pos,status,injury
 14,ATL,Storm Norton,OL,Out,Injured reserve
 14,MIN,Jamal Adams,LB,Out,Injured reserve
 14,BAL,Ethan Pocic,OL,Out,Injured reserve
-14,ATL,Samson Ebukam,DL,Out,Injured reserve
 14,WAS,Jeremy McNichols,RB,Out,Injured reserve
 14,LAR,Poona Ford,DL,Out,Injured reserve
 14,PIT,DeShon Elliott,DB,Out,Injured reserve
@@ -65,7 +176,6 @@ week,team,player,pos,status,injury
 14,CHI,Cole Kmet,TE,Out,Injured reserve
 14,IND,Akeem Davis-Gaither,LB,Out,Injured reserve
 14,CAR,Isaiah Simmons,DB,Out,Injured reserve
-14,KAN,L'Jarius Sneed,DB,Out,Injured reserve
 14,LAC,Tyler Biadasz,OL,Out,Injured reserve
 14,PHI,Jalen Hurts,QB,Out,Injured reserve
 14,PIT,Jack Driscoll,OL,Out,Injured reserve
@@ -92,11 +202,8 @@ week,team,player,pos,status,injury
 14,CHI,Nikola Kalinic,TE,Out,Injured reserve
 14,MIA,Cole Turner,TE,Out,Injured reserve
 14,CHI,Braxton Jones,OL,Out,Injured reserve
-14,GNB,Jonathan Ford,DL,Out,Injured reserve
 14,SFO,Jake Tonges,TE,Out,Injured reserve
 14,LAR,Jaylen Watson,DB,Out,Injured reserve
-14,DET,Isiah Pacheco,RB,Out,Injured reserve
-14,CAR,Ikem Ekwonu,OL,Out,Injured reserve
 14,DET,Aidan Hutchinson,DL,Out,Injured reserve
 14,LAC,Trevor Penning,OL,Out,Injured reserve
 14,CLE,Alex Wright,DL,Out,Injured reserve
@@ -113,7 +220,6 @@ week,team,player,pos,status,injury
 14,CHI,Brittain Brown,RB,Out,Injured reserve
 14,CHI,Dallis Flowers,DB,Out,Injured reserve
 14,NYJ,Kingsley Jonathan,DL,Out,Injured reserve
-14,NYJ,Marcelino McCrary-Ball,LB,Out,Injured reserve
 14,CHI,Nephi Sewell,LB,Out,Injured reserve
 14,SFO,Sam Okuayinonu,DL,Out,Injured reserve
 14,HOU,Jacob Hummel,LB,Out,Injured reserve
@@ -128,20 +234,15 @@ week,team,player,pos,status,injury
 14,CAR,Akayleb Evans,DB,Out,Injured reserve
 14,KAN,Tyquan Thornton,WR,Out,Injured reserve
 14,CLE,Damarri Mathis,DB,Out,Injured reserve
-14,DEN,Eyioma Uwazurike,DL,Out,Injured reserve
-14,IND,Micheal Clemons,DL,Out,Injured reserve
 14,NYJ,Max Mitchell,OL,Out,Injured reserve
 14,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
-14,MIA,Malik Willis,QB,Out,Injured reserve
 14,CHI,Coby Bryant,DB,Out,Injured reserve
 14,PHI,Dontayvion Wicks,WR,Out,Injured reserve
 14,NYG,Jarrick Bernard-Converse,DB,Out,Injured reserve
 14,CHI,Zavier Scott,RB,Out,Injured reserve
 14,KAN,Ben VanSumeren,RB,Out,Injured reserve
 14,BAL,Tavius Robinson,LB,Out,Injured reserve
-14,PHI,Tank Bigsby,RB,Out,Injured reserve
 14,NOR,Nick Saldiveri,OL,Out,Injured reserve
-14,IND,Cameron Mitchell,DB,Out,Injured reserve
 14,GNB,Josh Whyle,TE,Out,Injured reserve
 14,BAL,Jovaughn Gwyn,OL,Out,Injured reserve
 14,TEN,Kendell Brooks,DB,Out,Injured reserve
@@ -178,7 +279,6 @@ week,team,player,pos,status,injury
 14,SFO,Isaac Guerendo,RB,Out,Injured reserve
 14,ATL,JD Bertrand,LB,Out,Injured reserve
 14,IND,Jaylon Carlies,LB,Out,Injured reserve
-14,NYG,Tyrone Tracy Jr.,RB,Out,Injured reserve
 14,PIT,Logan Lee,DL,Out,Injured reserve
 14,WAS,Javontae Jean-Baptiste,LB,Out,Injured reserve
 14,HOU,Solomon Byrd,DL,Out,Injured reserve
@@ -199,7 +299,6 @@ week,team,player,pos,status,injury
 14,LAR,Jordan Whittington,WR,Out,Injured reserve
 14,DEN,Jonah Elliss,LB,Out,Injured reserve
 14,CIN,Erick All,TE,Out,Injured reserve
-14,GNB,Jacob Monk,OL,Out,Injured reserve
 14,KAN,Jared Wiley,TE,Out,Injured reserve
 14,LAR,Dylan McMahon,OL,Out,Injured reserve
 14,LVR,Brennan Jackson,LB,Out,Injured reserve
@@ -212,12 +311,9 @@ week,team,player,pos,status,injury
 14,SFO,Ricky Pearsall,WR,Out,Injured reserve
 14,ATL,Michael Penix Jr.,QB,Out,Injured reserve
 14,GNB,Thomas Yassmin,TE,Out,Injured reserve
-14,GNB,Collin Oliver,LB,Out,Injured reserve
 14,GNB,Warren Brinson,DL,Out,Injured reserve
 14,GNB,Johnathan Baldwin,DB,Out,Injured reserve
 14,LAC,Isas Waxter,DB,Out,Injured reserve
-14,BAL,Bilhal Kone,DB,Out,Injured reserve
-14,BAL,Tyler Loop,K,Out,Injured reserve
 14,KAN,Brashard Smith,RB,Out,Injured reserve
 14,KAN,Josh Simmons,OL,Out,Injured reserve
 14,KAN,Jimmy Holiday,WR,Out,Injured reserve
@@ -230,14 +326,12 @@ week,team,player,pos,status,injury
 14,CAR,Cam Jackson,DL,Out,Injured reserve
 14,MIA,Jordan Phillips,DL,Out,Injured reserve
 14,NYJ,Francisco Mauigoa,LB,Out,Injured reserve
-14,TEN,Jackson Slater,OL,Out,Injured reserve
 14,NYJ,Tyler Baron,LB,Out,Injured reserve
 14,BUF,Dorian Strong,DB,Out,Injured reserve
 14,HOU,Graham Mertz,QB,Out,Injured reserve
 14,LAC,Branson Taylor,OL,Out,Injured reserve
 14,PIT,Donte Kent,DB,Out,Injured reserve
 14,DEN,Caleb Lohner,TE,Out,Injured reserve
-14,NYG,Korie Black,DB,Out,Injured reserve
 14,NOR,Moliki Matavao,TE,Out,Injured reserve
 14,MIA,Zeek Biggers,DL,Out,Injured reserve
 14,WAS,Ale Kaho,LB,Out,Injured reserve
@@ -275,7 +369,6 @@ week,team,player,pos,status,injury
 14,CAR,Chris Brazzell II,WR,Out,Injured reserve
 14,CLE,Joe Royer,TE,Out,Injured reserve
 14,BUF,Zane Durant,DL,Out,Injured reserve
-14,NYJ,Anez Cooper,OL,Out,Injured reserve
 14,MIN,Demond Claiborne,RB,Out,Injured reserve
 14,IND,Caden Curry,DL,Out,Injured reserve
 14,JAX,Zach Durfee,DL,Out,Injured reserve
@@ -284,7 +377,6 @@ week,team,player,pos,status,injury
 14,MIA,Rene Konga,DL,Out,Injured reserve
 14,NYG,Thaddeus Dixon,DB,Out,Injured reserve
 14,MIA,Rodney McGraw,DL,Out,Injured reserve
-14,CHI,Hayden Large,TE,Out,Injured reserve
 14,JAX,Garrett DiGiorgio,OL,Out,Injured reserve
 14,NYJ,Chip Trayanum,RB,Out,Injured reserve
 14,HOU,Sam Hagen,OL,Out,Injured reserve
@@ -304,7 +396,6 @@ week,team,player,pos,status,injury
 14,SEA,Bud Clark,DB,Out,Injured reserve
 14,ATL,Anterio Thompson,DL,Out,Injured reserve
 14,SEA,Jadarian Price,RB,Out,Injured reserve
-14,MIA,Trey Moore,LB,Out,Injured reserve
 14,MIA,Chris Johnson,DB,Out,Injured reserve
 14,LVR,Tim Keenan III,DL,Out,Injured reserve
 14,CIN,Cashius Howell,DL,Out,Injured reserve
