@@ -49,6 +49,8 @@ week,team,player,pos,status,injury
 14,IND,Micheal Clemons,DE,Questionable,Toe
 14,IND,Will Mallory,TE,Out,Hamstring
 14,IND,Seth McGowan,RB,Questionable,Hamstring
+14,JAX,Parker Washington,WR,Out,Shoulder
+14,JAX,Bhayshul Tuten,RB,Questionable,Ankle
 14,KAN,L'Jarius Sneed,CB,Out,Knee
 14,KAN,Omarr Norman-Lott,DT,Out,Knee
 14,LAR,Myles Garrett,LB,Questionable,Hamstring
@@ -79,7 +81,6 @@ week,team,player,pos,status,injury
 14,NOR,Tyler Shough,QB,Out,Shoulder
 14,NOR,Barion Brown,WR,Out,Knee
 14,NOR,CJ Donaldson,RB,Out,Knee
-14,NYG,Tyrone Tracy Jr.,RB,Questionable,Hamstring
 14,NYG,Korie Black,CB,Questionable,Groin
 14,NYJ,Jamien Sherwood,LB,Questionable,Toe
 14,NYJ,Marcelino McCrary-Ball,LB,Questionable,Ankle
@@ -93,6 +94,10 @@ week,team,player,pos,status,injury
 14,PHI,Tank Bigsby,RB,Questionable,Abdomen
 14,PHI,Kelee Ringo,CB,Out,Hamstring
 14,PHI,Jeremiah Trotter Jr.,LB,Out,Concussion
+14,PIT,Rico Dowdle,RB,Questionable,Concussion
+14,PIT,Brandin Echols,CB,Out,Quadricep
+14,PIT,Jack Sawyer,LB,Out,Knee
+14,PIT,Donte Kent,CB,Out,Knee
 14,SEA,Jarran Reed,DT,Doubtful,Toe
 14,SEA,Michael Dickson,P,Questionable,Not injury related - personal matter
 14,SEA,Quenton Nelson,G,Questionable,Knee
@@ -330,7 +335,6 @@ week,team,player,pos,status,injury
 14,BUF,Dorian Strong,DB,Out,Injured reserve
 14,HOU,Graham Mertz,QB,Out,Injured reserve
 14,LAC,Branson Taylor,OL,Out,Injured reserve
-14,PIT,Donte Kent,DB,Out,Injured reserve
 14,DEN,Caleb Lohner,TE,Out,Injured reserve
 14,NOR,Moliki Matavao,TE,Out,Injured reserve
 14,MIA,Zeek Biggers,DL,Out,Injured reserve
