@@ -1,9 +1,30 @@
 week,team,player,pos,status,injury
+15,BUF,Greg Rousseau,LB,Questionable,Knee
+15,BUF,Keleki Latu,TE,Out,Thumb
+15,CHI,Cam Lewis,S,Out,Ankle
+15,CHI,Coby Bryant,S,Questionable,Knee
+15,CHI,Clark Phillips III,CB,Out,Knee
+15,CHI,Austin Booker,DE,Questionable,Oblique
+15,CHI,Colston Loveland,TE,Out,Knee
+15,CHI,Ozzy Trapilo,T,Out,Foot
+15,CHI,Hayden Large,TE,Questionable,Abdomen
 15,LAC,Derwin James,S,Questionable,Hamstring
 15,LAC,Daiyan Henley,LB,Out,Knee
 15,LAC,Kimani Vidal,RB,Out,Knee
 15,LAC,Tre Harris,WR,Questionable,Back
 15,LAC,Travis Burke,T,Questionable,Shoulder
+15,PHI,Jonathan Jones,CB,Questionable,Ankle
+15,PHI,Dallas Goedert,TE,Out,Shoulder
+15,PHI,Riq Woolen,CB,Out,Quadricep
+15,PHI,Kelee Ringo,CB,Out,Hamstring
+15,PHI,Darius Cooper,WR,Out,Knee
+15,PHI,Mac McWilliams,CB,Questionable,Ankle
+15,PHI,Drew Kendall,C,Questionable,Knee
+15,SEA,DeMarcus Lawrence,LB,Out,Shoulder
+15,SEA,Jarran Reed,DT,Questionable,Toe
+15,SEA,Ty Okada,S,Out,Knee
+15,SEA,Zach Charbonnet,RB,Questionable,Knee
+15,SEA,Nehemiah Pritchett,CB,Out,Hamstring
 15,SFO,Mike Evans,WR,Questionable,Achilles
 15,SFO,Dre Greenlaw,LB,Questionable,Neck
 15,SFO,Deebo Samuel Sr.,WR,Questionable,Shoulder
@@ -154,7 +175,6 @@ week,team,player,pos,status,injury
 15,NYJ,Max Mitchell,OL,Out,Injured reserve
 15,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
 15,MIA,Malik Willis,QB,Out,Injured reserve
-15,CHI,Coby Bryant,DB,Out,Injured reserve
 15,PHI,Dontayvion Wicks,WR,Out,Injured reserve
 15,NYG,Jarrick Bernard-Converse,DB,Out,Injured reserve
 15,CHI,Zavier Scott,RB,Out,Injured reserve
@@ -320,7 +340,6 @@ week,team,player,pos,status,injury
 15,MIA,Rene Konga,DL,Out,Injured reserve
 15,NYG,Thaddeus Dixon,DB,Out,Injured reserve
 15,MIA,Rodney McGraw,DL,Out,Injured reserve
-15,CHI,Hayden Large,TE,Out,Injured reserve
 15,JAX,Garrett DiGiorgio,OL,Out,Injured reserve
 15,NYJ,Chip Trayanum,RB,Out,Injured reserve
 15,HOU,Sam Hagen,OL,Out,Injured reserve
