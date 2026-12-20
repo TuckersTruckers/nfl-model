@@ -65,13 +65,16 @@ week,team,player,pos,status,injury
 15,HOU,Marlin Klein,TE,Out,Concussion
 15,IND,Arden Key,DE,Out,Ankle
 15,IND,Andrew Ogletree,TE,Out,Knee
-15,IND,Micheal Clemons,DE,Questionable,Toe
 15,IND,Will Mallory,TE,Out,Hamstring
-15,IND,Justin Walley,CB,Questionable,Hip
 15,IND,Johnathan Edwards,CB,Questionable,Illness
 15,JAX,Trevor Lawrence,QB,Out,Concussion
 15,JAX,Kaevon Merriweather,S,Questionable,Foot
 15,JAX,Jalen McLeod,LB,Out,Concussion
+15,KAN,L'Jarius Sneed,CB,Questionable,Knee
+15,KAN,Jaylon Moore,T,Questionable,Ankle
+15,KAN,Jeffrey Bassa,LB,Questionable,Ankle
+15,KAN,Omarr Norman-Lott,DT,Questionable,Knee
+15,KAN,Bryson Eason,DT,Questionable,Illness
 15,LAR,Myles Garrett,LB,Questionable,Knee
 15,LAR,Josh Wallace,CB,Out,Hamstring
 15,LAR,Omar Speights,LB,Out,Knee
@@ -90,6 +93,11 @@ week,team,player,pos,status,injury
 15,MIA,Ollie Gordon II,RB,Questionable,Ankle
 15,MIA,Trey Moore,LB,Questionable,Ankle
 15,MIN,T.J. Hockenson,TE,Questionable,Chest
+15,NWE,Tommy DeVito,QB,Questionable,Chest
+15,NWE,DeMario Douglas,WR,Questionable,Ankle
+15,NWE,Drake Maye,QB,Out,Fibula
+15,NWE,TreVeyon Henderson,RB,Questionable,Illness
+15,NWE,Caleb Lomu,T,Out,Knee
 15,NOR,Kaden Elliss,LB,Questionable,Hamstring
 15,NOR,Pete Werner,LB,Out,Hamstring
 15,NOR,Martin Emerson,CB,Out,Shin
@@ -208,7 +216,6 @@ week,team,player,pos,status,injury
 15,DAL,Matt Hennessy,OL,Out,Injured reserve
 15,IND,Akeem Davis-Gaither,LB,Out,Injured reserve
 15,CAR,Isaiah Simmons,DB,Out,Injured reserve
-15,KAN,L'Jarius Sneed,DB,Out,Injured reserve
 15,LAC,Tyler Biadasz,OL,Out,Injured reserve
 15,PHI,Jalen Hurts,QB,Out,Injured reserve
 15,PIT,Jack Driscoll,OL,Out,Injured reserve
@@ -273,6 +280,7 @@ week,team,player,pos,status,injury
 15,CAR,Akayleb Evans,DB,Out,Injured reserve
 15,KAN,Tyquan Thornton,WR,Out,Injured reserve
 15,CLE,Damarri Mathis,DB,Out,Injured reserve
+15,IND,Micheal Clemons,DL,Out,Injured reserve
 15,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
 15,PHI,Dontayvion Wicks,WR,Out,Injured reserve
 15,NYG,Jarrick Bernard-Converse,DB,Out,Injured reserve
@@ -398,7 +406,6 @@ week,team,player,pos,status,injury
 15,TEN,Chimere Dike,WR,Out,Injured reserve
 15,SFO,C.J. West,DL,Out,Injured reserve
 15,SFO,Alfred Collins,DL,Out,Injured reserve
-15,NWE,TreVeyon Henderson,RB,Out,Injured reserve
 15,LAR,Terrance Ferguson,TE,Out,Injured reserve
 15,SEA,Elijah Arroyo,TE,Out,Injured reserve
 15,CAR,Nic Scourton,LB,Out,Injured reserve

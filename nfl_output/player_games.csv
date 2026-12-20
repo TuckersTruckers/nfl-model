@@ -4037,6 +4037,26 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,14,Stefon Diggs,WAS,HOU,WR,0,0,0,0,0,0,0,0,5,4,48,0,8.8
 2026,14,Treylon Burks,WAS,HOU,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
 2026,14,Van Jefferson,WAS,HOU,WR,0,0,0,0,0,0,0,0,1,1,4,0,1.4
+2026,15,DJ Moore,BUF,CHI,WR,0,0,0,0,0,0,0,0,8,6,113,2,29.3
+2026,15,Dalton Kincaid,BUF,CHI,TE,0,0,0,0,0,0,0,0,4,1,6,0,1.6
+2026,15,Dawson Knox,BUF,CHI,TE,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,15,Jackson Hawes,BUF,CHI,TE,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,15,James Cook,BUF,CHI,RB,0,0,0,0,0,20,115,0,0,0,0,0,11.5
+2026,15,Josh Allen,BUF,CHI,QB,28,17,296,4,1,7,47,0,0,0,0,0,32.54
+2026,15,Keon Coleman,BUF,CHI,WR,0,0,0,0,0,0,0,0,6,3,23,1,11.3
+2026,15,Khalil Shakir,BUF,CHI,WR,0,0,0,0,0,1,10,0,5,5,130,1,25.0
+2026,15,Ray Davis,BUF,CHI,RB,0,0,0,0,0,1,-3,0,0,0,0,0,-0.3
+2026,15,Ty Johnson,BUF,CHI,RB,0,0,0,0,0,0,0,0,2,2,24,0,4.4
+2026,15,Caleb Williams,CHI,BUF,QB,36,26,391,1,0,5,48,1,1,1,11,0,32.54
+2026,15,D'Andre Swift,CHI,BUF,RB,0,0,0,0,0,9,25,1,4,4,40,0,16.5
+2026,15,Hayden Large,CHI,BUF,TE,0,0,0,0,0,0,0,0,1,1,16,0,2.6
+2026,15,Jahdae Walker,CHI,BUF,WR,0,0,0,0,0,0,0,0,1,1,39,0,4.9
+2026,15,Kalif Raymond,CHI,BUF,WR,0,0,0,0,0,0,0,0,6,3,46,0,7.6
+2026,15,Kyle Monangai,CHI,BUF,RB,0,0,0,0,0,9,42,1,1,1,17,0,12.9
+2026,15,Luther Burden III,CHI,BUF,WR,0,0,0,0,0,0,0,0,8,6,92,1,21.2
+2026,15,Rome Odunze,CHI,BUF,WR,0,0,0,0,0,0,0,0,6,5,102,0,15.2
+2026,15,Sam Roush,CHI,BUF,TE,0,0,0,0,0,0,0,0,3,3,22,0,5.2
+2026,15,Zavion Thomas,CHI,BUF,WR,0,0,0,0,0,0,0,0,1,1,6,0,1.6
 2026,15,Charlie Kolar,LAC,SFO,TE,0,0,0,0,0,0,0,0,6,5,52,1,16.2
 2026,15,David Njoku,LAC,SFO,TE,0,0,0,0,0,0,0,0,6,4,48,0,10.8
 2026,15,Derius Davis,LAC,SFO,WR,0,0,0,0,0,0,0,0,5,4,44,1,14.4
@@ -4047,6 +4067,27 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,15,Omarion Hampton,LAC,SFO,RB,0,0,0,0,0,12,44,0,5,4,22,0,8.6
 2026,15,Oronde Gadsden II,LAC,SFO,TE,0,0,0,0,0,0,0,0,3,1,7,0,1.7
 2026,15,Quentin Johnston,LAC,SFO,WR,0,0,0,0,0,0,0,0,9,6,62,0,12.2
+2026,15,Britain Covey,PHI,SEA,WR,0,0,0,0,0,1,11,0,0,0,0,0,1.1
+2026,15,DeVonta Smith,PHI,SEA,WR,0,0,0,0,0,0,0,0,7,4,99,1,19.9
+2026,15,Eli Stowers,PHI,SEA,TE,0,0,0,0,0,0,0,0,5,4,38,0,7.8
+2026,15,Elijah Moore,PHI,SEA,WR,0,0,0,0,0,0,0,0,2,2,22,0,4.2
+2026,15,Joe Milton III,PHI,SEA,QB,24,16,235,1,0,3,34,1,0,0,0,0,22.8
+2026,15,Makai Lemon,PHI,SEA,WR,0,0,0,0,0,0,0,0,5,4,64,0,10.4
+2026,15,Saquon Barkley,PHI,SEA,RB,0,0,0,0,0,11,37,0,2,2,19,0,7.6
+2026,15,Tank Bigsby,PHI,SEA,RB,0,0,0,0,0,4,13,0,1,0,0,0,1.3
+2026,15,Tanner McKee,PHI,SEA,QB,6,2,19,0,1,2,20,0,0,0,0,0,0.76
+2026,15,Will Shipley,PHI,SEA,RB,0,0,0,0,0,5,17,0,2,0,0,0,1.7
+2026,15,Zach Ertz,PHI,SEA,TE,0,0,0,0,0,0,0,0,2,2,12,0,3.2
+2026,15,AJ Barner,SEA,PHI,TE,0,0,0,0,0,1,2,0,3,3,48,0,8.0
+2026,15,Cooper Kupp,SEA,PHI,WR,0,0,0,0,0,0,0,0,7,6,46,1,16.6
+2026,15,Emanuel Wilson,SEA,PHI,RB,0,0,0,0,0,9,49,0,4,3,37,0,11.6
+2026,15,Eric Saubert,SEA,PHI,TE,0,0,0,0,0,0,0,0,2,1,2,0,1.2
+2026,15,Jaxon Smith-Njigba,SEA,PHI,WR,0,0,0,0,0,0,0,0,8,5,65,1,17.5
+2026,15,Nick Kallerup,SEA,PHI,TE,0,0,0,0,0,0,0,0,1,1,7,0,1.7
+2026,15,Rashid Shaheed,SEA,PHI,WR,0,0,0,0,0,1,18,0,0,0,0,0,1.8
+2026,15,Sam Darnold,SEA,PHI,QB,28,21,221,2,0,1,-1,0,0,0,0,0,16.74
+2026,15,Tory Horton,SEA,PHI,WR,0,0,0,0,0,0,0,0,1,1,9,0,1.9
+2026,15,Zach Charbonnet,SEA,PHI,RB,0,0,0,0,0,15,60,0,2,1,7,0,7.7
 2026,15,Brock Purdy,SFO,LAC,QB,33,24,327,3,1,2,15,0,0,0,0,0,22.58
 2026,15,Christian McCaffrey,SFO,LAC,RB,0,0,0,0,0,15,39,0,7,7,113,1,28.2
 2026,15,Deebo Samuel Sr.,SFO,LAC,WR,0,0,0,0,0,1,4,0,5,4,51,0,9.5
