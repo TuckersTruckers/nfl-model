@@ -1058,6 +1058,14 @@ Jameson Williams,WR,Passing,8.0,J.Goff,DET,TEN,14,TEN @ DET,3,09:41,0
 Jameson Williams,WR,Rushing,3.0,,DET,TEN,14,TEN @ DET,3,04:22,0
 Tony Pollard,RB,Rushing,4.0,,TEN,DET,14,TEN @ DET,4,09:36,0
 Tony Pollard,RB,Passing,4.0,C.Ward,TEN,DET,14,TEN @ DET,4,02:00,0
+Treylon Burks,WR,Passing,13.0,J.Daniels,WAS,ATL,15,ATL @ WAS,2,05:21,1
+Kyle Pitts,TE,Passing,7.0,A.Dalton,ATL,WAS,15,ATL @ WAS,3,06:03,0
+Sonny Styles,DEF,Return/Defensive,9.0,,WAS,ATL,15,ATL @ WAS,3,04:40,0
+Jahan Dotson,WR,Passing,15.0,A.Dalton,ATL,WAS,15,ATL @ WAS,3,01:02,0
+Antonio Williams,WR,Passing,21.0,J.Daniels,WAS,ATL,15,ATL @ WAS,4,08:49,0
+Zachariah Branch,WR,Passing,29.0,A.Dalton,ATL,WAS,15,ATL @ WAS,4,00:31,0
+Derrick Henry,RB,Rushing,12.0,,BAL,PIT,15,BAL @ PIT,2,03:40,1
+Mason Rudolph,QB,Rushing,6.0,,PIT,BAL,15,BAL @ PIT,2,00:14,0
 Kyle Monangai,RB,Rushing,18.0,,CHI,BUF,15,CHI @ BUF,1,11:25,1
 Caleb Williams,QB,Rushing,24.0,,CHI,BUF,15,CHI @ BUF,1,04:52,0
 DJ Moore,WR,Passing,22.0,J.Allen,BUF,CHI,15,CHI @ BUF,1,02:15,0
@@ -1066,6 +1074,61 @@ Khalil Shakir,WR,Passing,36.0,J.Allen,BUF,CHI,15,CHI @ BUF,4,11:29,0
 D'Andre Swift,RB,Rushing,2.0,,CHI,BUF,15,CHI @ BUF,4,08:01,0
 Keon Coleman,WR,Passing,10.0,J.Allen,BUF,CHI,15,CHI @ BUF,4,04:52,0
 Luther Burden III,WR,Passing,7.0,C.Williams,CHI,BUF,15,CHI @ BUF,4,02:49,0
+Tetairoa McMillan,WR,Passing,56.0,B.Young,CAR,CIN,15,CIN @ CAR,1,10:41,1
+Tee Higgins,WR,Passing,42.0,J.Burrow,CIN,CAR,15,CIN @ CAR,1,07:54,0
+Tetairoa McMillan,WR,Passing,36.0,B.Young,CAR,CIN,15,CIN @ CAR,1,04:15,0
+Chuba Hubbard,RB,Rushing,3.0,,CAR,CIN,15,CIN @ CAR,2,02:37,0
+Tommy Tremble,TE,Passing,5.0,B.Young,CAR,CIN,15,CIN @ CAR,2,00:07,0
+Chuba Hubbard,RB,Rushing,14.0,,CAR,CIN,15,CIN @ CAR,3,08:44,0
+John Metchie III,WR,Passing,36.0,B.Young,CAR,CIN,15,CIN @ CAR,4,13:37,0
+Ja'Marr Chase,WR,Passing,28.0,J.Burrow,CIN,CAR,15,CIN @ CAR,4,08:05,0
+Raheim Sanders,RB,Rushing,1.0,,CLE,NYG,15,CLE @ NYG,2,08:37,1
+Cam Skattebo,RB,Rushing,4.0,,NYG,CLE,15,CLE @ NYG,3,05:58,0
+Tyrone Tracy Jr.,RB,Rushing,13.0,,NYG,CLE,15,CLE @ NYG,4,12:53,0
+Malik Nabers,WR,Passing,18.0,J.McCarthy,NYG,CLE,15,CLE @ NYG,4,03:40,0
+Dak Prescott,QB,Rushing,1.0,,DAL,LAR,15,DAL @ LA,2,10:38,1
+Blake Corum,RB,Rushing,1.0,,LAR,DAL,15,DAL @ LA,2,05:07,0
+Dak Prescott,QB,Rushing,1.0,,DAL,LAR,15,DAL @ LA,2,00:26,0
+Xavier Smith,WR,Rushing,5.0,,LAR,DAL,15,DAL @ LA,3,05:39,0
+Kyren Williams,RB,Passing,7.0,M.Stafford,LAR,DAL,15,DAL @ LA,3,00:36,0
+Dak Prescott,QB,Rushing,4.0,,DAL,LAR,15,DAL @ LA,4,11:00,0
+Konata Mumpfield,WR,Passing,3.0,M.Stafford,LAR,DAL,15,DAL @ LA,4,05:17,0
+Jonah Coleman,RB,Rushing,2.0,,DEN,LVR,15,DEN @ LV,2,15:00,1
+Tre Tucker,WR,Passing,2.0,F.Mendoza,LVR,DEN,15,DEN @ LV,2,12:16,0
+Pat Bryant,WR,Passing,24.0,B.Nix,DEN,LVR,15,DEN @ LV,2,03:53,0
+Ashton Jeanty,RB,Passing,20.0,F.Mendoza,LVR,DEN,15,DEN @ LV,2,00:35,0
+Jaylen Waddle,WR,Passing,1.0,B.Nix,DEN,LVR,15,DEN @ LV,3,09:50,0
+Fernando Mendoza,QB,Rushing,56.0,,LVR,DEN,15,DEN @ LV,3,08:55,0
+Troy Franklin,WR,Passing,14.0,B.Nix,DEN,LVR,15,DEN @ LV,4,00:45,0
+Jordan Addison,WR,Passing,28.0,K.Cousins,MIN,DET,15,DET @ MIN,1,03:33,1
+Jahmyr Gibbs,RB,Rushing,14.0,,DET,MIN,15,DET @ MIN,2,13:42,0
+Jahmyr Gibbs,RB,Rushing,57.0,,DET,MIN,15,DET @ MIN,3,11:03,0
+Justin Jefferson,WR,Passing,7.0,K.Cousins,MIN,DET,15,DET @ MIN,3,02:21,0
+D.J. Reed,DEF,Return/Defensive,0.0,,DET,MIN,15,DET @ MIN,4,14:18,0
+T.J. Hockenson,TE,Passing,1.0,K.Cousins,MIN,DET,15,DET @ MIN,4,02:08,0
+Elic Ayomanor,WR,Passing,10.0,C.Ward,TEN,IND,15,IND @ TEN,1,10:43,1
+Gunnar Helm,TE,Passing,9.0,C.Ward,TEN,IND,15,IND @ TEN,1,08:20,0
+Anthony Richardson,QB,Rushing,2.0,,IND,TEN,15,IND @ TEN,2,01:07,0
+Seth McGowan,RB,Rushing,57.0,,IND,TEN,15,IND @ TEN,3,02:23,0
+Bhayshul Tuten,RB,Rushing,4.0,,JAX,HOU,15,JAX @ HOU,2,02:00,1
+Marvin Harrison Jr.,WR,Passing,27.0,C.Stroud,HOU,JAX,15,JAX @ HOU,3,01:21,0
+Jordan Love,QB,Rushing,12.0,,GNB,MIA,15,MIA @ GB,2,11:35,1
+Kevin Coleman Jr.,WR,Passing,38.0,M.Willis,MIA,GNB,15,MIA @ GB,2,09:32,0
+Chris Brooks,RB,Passing,11.0,J.Love,GNB,MIA,15,MIA @ GB,2,00:43,0
+Josh Jacobs,RB,Rushing,1.0,,GNB,MIA,15,MIA @ GB,4,13:39,0
+Christian Watson,WR,Passing,4.0,J.Love,GNB,MIA,15,MIA @ GB,4,06:13,0
+Sean Tucker,RB,Rushing,1.0,,TAM,NOR,15,NO @ TB,2,13:37,1
+Sean Tucker,RB,Rushing,1.0,,TAM,NOR,15,NO @ TB,3,07:02,0
+Audric Estime,RB,Rushing,46.0,,NOR,TAM,15,NO @ TB,3,04:09,0
+Chris Olave,WR,Passing,65.0,S.Rattler,NOR,TAM,15,NO @ TB,3,01:23,0
+Travis Etienne,RB,Rushing,2.0,,NOR,TAM,15,NO @ TB,3,00:10,0
+Audric Estime,RB,Rushing,2.0,,NOR,TAM,15,NO @ TB,4,01:50,0
+Mason Taylor,TE,Passing,4.0,G.Smith,NYJ,ARI,15,NYJ @ ARI,1,05:01,1
+Kenyon Sadiq,TE,Passing,8.0,G.Smith,NYJ,ARI,15,NYJ @ ARI,2,06:51,0
+Garrett Wilson,WR,Passing,1.0,C.Klubnik,NYJ,ARI,15,NYJ @ ARI,3,02:40,0
+Harrison Wallace III,WR,Passing,42.0,C.Beck,ARI,NYJ,15,NYJ @ ARI,3,01:15,0
+Braelon Allen,RB,Rushing,1.0,,NYJ,ARI,15,NYJ @ ARI,4,12:55,0
+Reggie Virgil,WR,Passing,2.0,C.Beck,ARI,NYJ,15,NYJ @ ARI,4,08:25,0
 Joe Milton III,QB,Rushing,16.0,,PHI,SEA,15,SEA @ PHI,2,11:22,1
 DeVonta Smith,WR,Passing,73.0,J.Milton,PHI,SEA,15,SEA @ PHI,3,07:25,0
 Jaxon Smith-Njigba,WR,Passing,15.0,S.Darnold,SEA,PHI,15,SEA @ PHI,3,01:33,0
