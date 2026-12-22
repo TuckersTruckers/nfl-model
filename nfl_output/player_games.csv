@@ -4181,6 +4181,15 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,15,Nate Boerkircher,JAX,HOU,TE,0,0,0,0,0,0,0,0,1,0,0,0,0.0
 2026,15,Parker Washington,JAX,HOU,WR,0,0,0,0,0,0,0,0,8,5,33,0,8.3
 2026,15,Quinn Ewers,JAX,HOU,QB,23,11,80,0,1,4,7,0,0,0,0,0,1.9
+2026,15,Cyrus Allen,KAN,NWE,WR,0,0,0,0,0,1,6,0,2,1,9,0,2.5
+2026,15,Emmett Johnson,KAN,NWE,RB,0,0,0,0,0,4,19,0,1,0,0,0,1.9
+2026,15,Josh Downs,KAN,NWE,WR,0,0,0,0,0,0,0,0,2,1,6,0,1.6
+2026,15,Kenneth Walker III,KAN,NWE,RB,0,0,0,0,0,25,113,2,3,1,5,0,24.8
+2026,15,Noah Gray,KAN,NWE,TE,0,0,0,0,0,0,0,0,3,2,10,0,3.0
+2026,15,Patrick Mahomes,KAN,NWE,QB,27,13,109,0,0,3,21,0,0,0,0,0,6.46
+2026,15,Rashee Rice,KAN,NWE,WR,0,0,0,0,0,0,0,0,4,2,7,0,2.7
+2026,15,Travis Kelce,KAN,NWE,TE,0,0,0,0,0,0,0,0,8,5,62,0,11.2
+2026,15,Xavier Worthy,KAN,NWE,WR,0,0,0,0,0,1,2,0,2,1,10,0,2.2
 2026,15,Charlie Kolar,LAC,SFO,TE,0,0,0,0,0,0,0,0,6,5,52,1,16.2
 2026,15,David Njoku,LAC,SFO,TE,0,0,0,0,0,0,0,0,6,4,48,0,10.8
 2026,15,Derius Davis,LAC,SFO,WR,0,0,0,0,0,0,0,0,5,4,44,1,14.4
@@ -4236,6 +4245,16 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,15,Oscar Delp,NOR,TAM,TE,0,0,0,0,0,0,0,0,1,1,10,0,2.0
 2026,15,Spencer Rattler,NOR,TAM,QB,35,24,241,1,1,4,14,0,1,1,-2,0,13.84
 2026,15,Travis Etienne,NOR,TAM,RB,0,0,0,0,0,13,46,1,4,3,8,0,14.4
+2026,15,Corey Kiner,NWE,KAN,RB,0,0,0,0,0,5,22,0,0,0,0,0,2.2
+2026,15,DeMario Douglas,NWE,KAN,WR,0,0,0,0,0,0,0,0,2,2,25,0,4.5
+2026,15,Eli Raridon,NWE,KAN,TE,0,0,0,0,0,0,0,0,7,3,75,1,16.5
+2026,15,Hunter Henry,NWE,KAN,TE,0,0,0,0,0,0,0,0,6,5,40,1,15.0
+2026,15,Kyle Williams,NWE,KAN,WR,0,0,0,0,0,1,11,0,3,1,12,0,3.3
+2026,15,Lan Larison,NWE,KAN,RB,0,0,0,0,0,1,2,0,0,0,0,0,0.2
+2026,15,Mack Hollins,NWE,KAN,WR,0,0,0,0,0,1,-1,0,7,5,33,0,8.2
+2026,15,Rhamondre Stevenson,NWE,KAN,RB,0,0,0,0,0,23,81,0,7,4,43,0,16.4
+2026,15,Romeo Doubs,NWE,KAN,WR,0,0,0,0,0,0,0,0,3,3,27,0,5.7
+2026,15,Tommy DeVito,NWE,KAN,QB,36,23,255,2,0,2,2,0,0,0,0,0,16.4
 2026,15,Cam Skattebo,NYG,CLE,RB,0,0,0,0,0,18,117,1,1,1,5,0,19.2
 2026,15,Isaiah Likely,NYG,CLE,TE,0,0,0,0,0,0,0,0,5,2,20,0,4.0
 2026,15,J.J. McCarthy,NYG,CLE,QB,18,11,133,1,0,7,-8,0,0,0,0,0,8.52

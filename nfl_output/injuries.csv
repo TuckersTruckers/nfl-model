@@ -157,7 +157,7 @@ week,team,player,pos,status,injury
 15,GNB,Javon Hargrave,DL,Out,Injured reserve
 15,IND,Mo Alie-Cox,TE,Out,Injured reserve
 15,CAR,Taylor Moton,OL,Out,Injured reserve
-15,DET,Chuck Clark,DB,Out,Injured reserve
+15,DET,Chuck Clark,DB,Out,Exempt list
 15,ARI,Kendrick Bourne,WR,Out,Injured reserve
 15,CLE,Deshaun Watson,QB,Out,Injured reserve
 15,ARI,James Conner,RB,Out,Injured reserve
@@ -243,6 +243,7 @@ week,team,player,pos,status,injury
 15,BUF,Dee Alford,DB,Out,Injured reserve
 15,MIA,Cole Turner,TE,Out,Injured reserve
 15,CHI,Braxton Jones,OL,Out,Injured reserve
+15,HOU,Dominique Robinson,DL,Out,Injured reserve
 15,SFO,Jake Tonges,TE,Out,Injured reserve
 15,DAL,Tyler Goodson,RB,Out,Injured reserve
 15,CHI,Josh Blackwell,DB,Out,Injured reserve
@@ -432,6 +433,7 @@ week,team,player,pos,status,injury
 15,MIA,Rene Konga,DL,Out,Injured reserve
 15,NYG,Thaddeus Dixon,DB,Out,Injured reserve
 15,MIA,Rodney McGraw,DL,Out,Injured reserve
+15,WAS,Drew Stevens,K,Out,Injured reserve
 15,JAX,Garrett DiGiorgio,OL,Out,Injured reserve
 15,NYJ,Chip Trayanum,RB,Out,Injured reserve
 15,HOU,Sam Hagen,OL,Out,Injured reserve

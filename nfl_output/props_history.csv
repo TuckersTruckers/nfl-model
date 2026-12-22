@@ -9092,70 +9092,70 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cameron Latu,any_td,0.5,6500,,DraftKings,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Corey Kiner,any_td,0.5,1300,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cyrus Allen,any_td,0.5,600,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cyrus Allen,rec,1.5,112,-140,BetOnline.ag,FanDuel
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cyrus Allen,rec_yds,19.5,-110,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cyrus Allen,rec,1.5,112,-140.0,BetOnline.ag,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Cyrus Allen,rec_yds,19.5,-110,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,DeMario Douglas,any_td,0.5,950,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,DeMario Douglas,rec,2.5,112,-140,FanDuel,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,DeMario Douglas,rec_yds,22.5,-113,-109,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,DeMario Douglas,rec,2.5,112,-140.0,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,DeMario Douglas,rec_yds,22.5,-113,-109.0,FanDuel,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Efton Chism III,any_td,0.5,2500,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Eli Raridon,any_td,0.5,825,,BetMGM,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Eli Raridon,rec,1.5,-182,142,DraftKings,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Eli Raridon,rec_yds,18.5,-110,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Eli Raridon,rec,1.5,-182,142.0,DraftKings,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Eli Raridon,rec_yds,18.5,-110,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,any_td,0.5,550,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rec,1.5,-140,113,FanDuel,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rec_yds,14.5,-116,-107,BetOnline.ag,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rush_yds,14.5,-112,-106,BetRivers,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rec,1.5,-140,113.0,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rec_yds,14.5,-116,-107.0,BetOnline.ag,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Emmett Johnson,rush_yds,14.5,-112,-106.0,BetRivers,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Hunter Henry,any_td,0.5,650,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Hunter Henry,rec,2.5,-132,120,FanDuel,BetMGM
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Hunter Henry,rec_yds,26.5,-110,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Hunter Henry,rec,2.5,-132,120.0,FanDuel,BetMGM
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Hunter Henry,rec_yds,26.5,-110,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Jake Briningstool,any_td,0.5,2400,,BetRivers,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Jaydn Ott,any_td,0.5,4500,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,John FitzPatrick,any_td,0.5,2500,,BetRivers,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Josh Downs,any_td,0.5,260,,BetMGM,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Josh Downs,rec,3.5,-152,124,BetRivers,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Josh Downs,rec_yds,41.5,-109,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Josh Downs,rec,3.5,-152,124.0,BetRivers,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Josh Downs,rec_yds,41.5,-109,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kansas City Chiefs D/ST,any_td,0.5,425,,BetMGM,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kansas City Chiefs Defense,any_td,0.5,700,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,any_td,0.5,-150,,BetMGM,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rec,2.5,-115,-108,BetMGM,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rec_yds,16.5,-110,-112,DraftKings,BetOnline.ag
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rush_yds,87.5,-110,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rec,2.5,-115,-108.0,BetMGM,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rec_yds,16.5,-110,-112.0,DraftKings,BetOnline.ag
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kenneth Walker III,rush_yds,87.5,-110,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Kyle Williams,any_td,0.5,2900,,BetRivers,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Lan Larison,any_td,0.5,2700,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Mack Hollins,any_td,0.5,650,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Mack Hollins,rec,2.5,-135,114,BetMGM,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Mack Hollins,rec_yds,28.5,-115,-110,DraftKings,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Mack Hollins,rec,2.5,-135,114.0,BetMGM,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Mack Hollins,rec_yds,28.5,-115,-110.0,DraftKings,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,New England Patriots D/ST,any_td,0.5,625,,BetMGM,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,New England Patriots Defense,any_td,0.5,1000,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Noah Gray,any_td,0.5,725,,BetMGM,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Noah Gray,rec,1.5,120,-148,FanDuel,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Noah Gray,rec_yds,10.5,-113,-113,FanDuel,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Noah Gray,rec,1.5,120,-148.0,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Noah Gray,rec_yds,10.5,-113,-113.0,FanDuel,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,any_td,0.5,750,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,pass_td,1.5,-103,-120,DraftKings,FanDuel
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,pass_yds,228.5,-111,-113,DraftKings,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,rush_yds,6.5,-105,-105,BetOnline.ag,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,pass_td,1.5,-103,-120.0,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,pass_yds,228.5,-111,-113.0,DraftKings,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Patrick Mahomes,rush_yds,6.5,-105,-105.0,BetOnline.ag,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rashee Rice,any_td,0.5,290,,BetMGM,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rashee Rice,rec,3.5,124,-155,DraftKings,BetMGM
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rashee Rice,rec_yds,34.5,-113,-110,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rashee Rice,rec,3.5,124,-155.0,DraftKings,BetMGM
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rashee Rice,rec_yds,34.5,-113,-110.0,FanDuel,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Reggie Gilliam,any_td,0.5,5000,,FanDuel,
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,any_td,0.5,170,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rec,3.5,115,-145,DraftKings,BetOnline.ag
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rec_yds,18.5,-109,-112,DraftKings,BetOnline.ag
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rush_yds,52.5,-109,-113,DraftKings,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rec,3.5,115,-145.0,DraftKings,BetOnline.ag
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rec_yds,18.5,-109,-112.0,DraftKings,BetOnline.ag
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Rhamondre Stevenson,rush_yds,52.5,-109,-113.0,DraftKings,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Romeo Doubs,any_td,0.5,650,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Romeo Doubs,rec,2.5,100,-114,BetMGM,FanDuel
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Romeo Doubs,rec_yds,27.5,-110,-113,BetOnline.ag,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Romeo Doubs,rec,2.5,100,-114.0,BetMGM,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Romeo Doubs,rec_yds,27.5,-110,-113.0,BetOnline.ag,FanDuel
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,any_td,0.5,1300,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,pass_td,0.5,-110,-113,BetMGM,FanDuel
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,pass_yds,159.5,-113,-111,DraftKings,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,rush_yds,15.5,-113,-107,FanDuel,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,pass_td,0.5,-110,-113.0,BetMGM,FanDuel
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,pass_yds,159.5,-113,-111.0,DraftKings,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Tommy DeVito,rush_yds,15.5,-113,-107.0,FanDuel,DraftKings
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Travis Kelce,any_td,0.5,220,,FanDuel,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Travis Kelce,rec,3.5,-130,115,FanDuel,BetMGM
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Travis Kelce,rec_yds,42.5,-111,-111,BetMGM,DraftKings
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,TreVeyon Henderson,rush_yds,17.5,-115,-115,Bovada,Bovada
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Travis Kelce,rec,3.5,-130,115.0,FanDuel,BetMGM
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Travis Kelce,rec_yds,42.5,-111,-111.0,BetMGM,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,TreVeyon Henderson,rush_yds,17.5,-115,-115.0,Bovada,Bovada
 2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Xavier Worthy,any_td,0.5,650,,DraftKings,
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Xavier Worthy,rec,1.5,160,-185,BetRivers,BetMGM
-2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Xavier Worthy,rec_yds,14.5,-111,-113,DraftKings,DraftKings
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Xavier Worthy,rec,1.5,160,-185.0,BetRivers,BetMGM
+2026,,b2759105c27a25289ea1938f290c50fd,KAN,NWE,Xavier Worthy,rec_yds,14.5,-111,-113.0,DraftKings,DraftKings
 2026,,b8c10fdf1e0ac4e13deee7f7c0af0b0b,DET,NWE,A.J. Brown,any_td,0.5,200,,FanDuel,
 2026,,b8c10fdf1e0ac4e13deee7f7c0af0b0b,DET,NWE,A.J. Brown,rec,3.5,-156,132.0,DraftKings,FanDuel
 2026,,b8c10fdf1e0ac4e13deee7f7c0af0b0b,DET,NWE,A.J. Brown,rec_yds,52.5,-110,-114.0,DraftKings,DraftKings
