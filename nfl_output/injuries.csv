@@ -157,13 +157,13 @@ week,team,player,pos,status,injury
 15,GNB,Javon Hargrave,DL,Out,Injured reserve
 15,IND,Mo Alie-Cox,TE,Out,Injured reserve
 15,CAR,Taylor Moton,OL,Out,Injured reserve
-15,DET,Chuck Clark,DB,Out,Exempt list
 15,ARI,Kendrick Bourne,WR,Out,Injured reserve
 15,CLE,Deshaun Watson,QB,Out,Injured reserve
 15,ARI,James Conner,RB,Out,Injured reserve
 15,ATL,Storm Norton,OL,Out,Injured reserve
 15,MIN,Jamal Adams,LB,Out,Injured reserve
 15,BAL,Ethan Pocic,OL,Out,Injured reserve
+15,IND,Grover Stewart,DL,Out,Injured reserve
 15,WAS,Jeremy McNichols,RB,Out,Injured reserve
 15,LAR,Poona Ford,DL,Out,Injured reserve
 15,PIT,DeShon Elliott,DB,Out,Injured reserve
@@ -221,9 +221,11 @@ week,team,player,pos,status,injury
 15,PIT,Jack Driscoll,OL,Out,Injured reserve
 15,PHI,Zack Baun,LB,Out,Injured reserve
 15,CHI,Dayo Odeyingbo,DL,Out,Injured reserve
+15,BAL,Rashod Bateman,WR,Out,Exempt list
 15,NOR,Dillon Radunz,OL,Out,Injured reserve
 15,CHI,Tony Fields II,LB,Out,Injured reserve
 15,SFO,Darrick Forrest,DB,Out,Injured reserve
+15,JAX,Cole Van Lanen,OL,Out,Injured reserve
 15,PIT,Ben Skowronek,WR,Out,Injured reserve
 15,DET,Penei Sewell,OL,Out,Injured reserve
 15,CLE,Jeremiah Owusu-Koramoah,LB,Out,Injured reserve
@@ -422,6 +424,7 @@ week,team,player,pos,status,injury
 15,BAL,Jahquez Robinson,DB,Out,Injured reserve
 15,LVR,Justin Pickett,OL,Out,Injured reserve
 15,SFO,De'Zhaun Stribling,WR,Out,Injured reserve
+15,IND,CJ Allen,LB,Out,Injured reserve
 15,CAR,Chris Brazzell II,WR,Out,Injured reserve
 15,CLE,Joe Royer,TE,Out,Injured reserve
 15,BUF,Zane Durant,DL,Out,Injured reserve
