@@ -1,69 +1,213 @@
 event,commence,home,away,player,stat,line,over_odds,under_odds,book_over,book_under,books,home_code,away_code,week,season
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,any_td,0.5,175,,BetMGM,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,any_td,0.5,175,,FanDuel,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,any_td,0.5,170,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,any_td,0.5,270,,BetMGM,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Houston Texans D/ST,any_td,0.5,425,,BetMGM,,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Jawhar Jordan,any_td,0.5,380,,FanDuel,,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,any_td,0.5,425,,BetMGM,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,any_td,0.5,380,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,any_td,0.5,390,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,any_td,0.5,450,,BetMGM,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Philadelphia Eagles D/ST,any_td,0.5,650,,BetMGM,,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,any_td,0.5,600,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,any_td,0.5,650,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,any_td,0.5,750,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,AJ Dillon,any_td,0.5,1000,,FanDuel,,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,any_td,0.5,1000,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Foster Moreau,any_td,0.5,1400,,BetRivers,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,any_td,0.5,1300,,FanDuel,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Kayshon Boutte,any_td,0.5,1400,,BetRivers,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,any_td,0.5,1300,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Cade Stover,any_td,0.5,1800,,BetRivers,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Emari Demercado,any_td,0.5,3300,,BetRivers,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Zach Ertz,any_td,0.5,2000,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nikko Remigio,any_td,0.5,3000,,FanDuel,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Brevin Jordan,any_td,0.5,2500,,DraftKings,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Britain Covey,any_td,0.5,3300,,BetRivers,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Johnny Mundt,any_td,0.5,3500,,BetMGM,,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Grant Calcaterra,any_td,0.5,3000,,DraftKings,,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,pass_td,1.5,133,-154,DraftKings,FanDuel,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,pass_td,0.5,-152,135,FanDuel,BetRivers,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,pass_yds,215.5,-113,-111,DraftKings,DraftKings,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,pass_yds,176.5,-113,-111,DraftKings,DraftKings,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,rec_yds,56.5,-111,-110,BetMGM,DraftKings,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,rec_yds,49.5,-113,-109,FanDuel,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,rec_yds,31.5,-109,-115,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,rec_yds,29.5,-109,-115,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,rec_yds,27.5,-113,-111,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,rec_yds,27.5,-113,-111,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,rec_yds,26.5,-113,-111,DraftKings,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,rec_yds,22.5,-112,-112,DraftKings,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rec_yds,11.5,-113,-111,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,rec_yds,10.5,-113,-109,FanDuel,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rec_yds,8.5,-110,-113,BetMGM,FanDuel,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,rec_yds,7.5,-112,-112,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,rec,4.5,-152,121,FanDuel,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,rec,4.5,110,-136,BetMGM,FanDuel,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,rec,3.5,116,-148,DraftKings,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,rec,3.5,122,-149,DraftKings,BetOnline.ag,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,rec,2.5,-164,132,BetOnline.ag,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,rec,2.5,-120,-102,BetMGM,FanDuel,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,rec,2.5,105,-110,BetMGM,Bovada,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,rec,2.5,-105,104,BetMGM,FanDuel,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rec,2.5,125,-146,BetMGM,DraftKings,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rec,1.5,-179,143,BetOnline.ag,DraftKings,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,rec,1.5,110,-127,BetOnline.ag,DraftKings,6,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,rec,1.5,172,-217,FanDuel,DraftKings,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rush_yds,55.5,-110,-114,DraftKings,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rush_yds,37.5,-108,100,DraftKings,Bovada,3,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Jawhar Jordan,rush_yds,34.5,-114,-110,DraftKings,DraftKings,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,AJ Dillon,rush_yds,16.5,-108,-117,DraftKings,DraftKings,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,rush_yds,12.5,-113,-107,FanDuel,DraftKings,5,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,rush_yds,7.5,-113,-107,FanDuel,DraftKings,4,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Houston Texans Defense,any_td,0.5,600,,FanDuel,,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Philadelphia Eagles Defense,any_td,0.5,950,,FanDuel,,1,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marlin Klein,any_td,0.5,900,,BetOnline.ag,,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Will Shipley,any_td,0.5,270,,BetOnline.ag,,1,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Darius Cooper,any_td,0.5,750,,BetRivers,,2,PHI,HOU,16,2026
-3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Saquon Barkley,any_td,0.5,150,,BetOnline.ag,,1,PHI,HOU,16,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,any_td,0.5,175,,BetMGM,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,any_td,0.5,175,,FanDuel,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,any_td,0.5,170,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,any_td,0.5,270,,BetMGM,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Houston Texans D/ST,any_td,0.5,425,,BetMGM,,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Jawhar Jordan,any_td,0.5,380,,FanDuel,,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,any_td,0.5,425,,BetMGM,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,any_td,0.5,380,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,any_td,0.5,390,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,any_td,0.5,450,,BetMGM,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Philadelphia Eagles D/ST,any_td,0.5,650,,BetMGM,,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,any_td,0.5,600,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,any_td,0.5,650,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,any_td,0.5,750,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,AJ Dillon,any_td,0.5,1000,,FanDuel,,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,any_td,0.5,1000,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Foster Moreau,any_td,0.5,1400,,BetRivers,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,any_td,0.5,1300,,FanDuel,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Kayshon Boutte,any_td,0.5,1400,,BetRivers,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,any_td,0.5,1300,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Cade Stover,any_td,0.5,1800,,BetRivers,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Emari Demercado,any_td,0.5,3300,,BetRivers,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Zach Ertz,any_td,0.5,2000,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nikko Remigio,any_td,0.5,3000,,FanDuel,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Brevin Jordan,any_td,0.5,2500,,DraftKings,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Britain Covey,any_td,0.5,3300,,BetRivers,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Johnny Mundt,any_td,0.5,3500,,BetMGM,,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Grant Calcaterra,any_td,0.5,3000,,DraftKings,,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,pass_td,1.5,133,-154.0,DraftKings,FanDuel,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,pass_td,0.5,-152,135.0,FanDuel,BetRivers,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,pass_yds,215.5,-113,-111.0,DraftKings,DraftKings,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,pass_yds,176.5,-113,-111.0,DraftKings,DraftKings,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,rec_yds,56.5,-111,-110.0,BetMGM,DraftKings,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,rec_yds,49.5,-113,-109.0,FanDuel,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,rec_yds,31.5,-109,-115.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,rec_yds,29.5,-109,-115.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,rec_yds,27.5,-113,-111.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,rec_yds,27.5,-113,-111.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,rec_yds,26.5,-113,-111.0,DraftKings,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,rec_yds,22.5,-112,-112.0,DraftKings,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rec_yds,11.5,-113,-111.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,rec_yds,10.5,-113,-109.0,FanDuel,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rec_yds,8.5,-110,-113.0,BetMGM,FanDuel,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,rec_yds,7.5,-112,-112.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,DeVonta Smith,rec,4.5,-152,121.0,FanDuel,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Nico Collins,rec,4.5,110,-136.0,BetMGM,FanDuel,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dallas Goedert,rec,3.5,116,-148.0,DraftKings,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Makai Lemon,rec,3.5,122,-149.0,DraftKings,BetOnline.ag,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Xavier Hutchinson,rec,2.5,-164,132.0,BetOnline.ag,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Dell,rec,2.5,-120,-102.0,BetMGM,FanDuel,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marvin Harrison Jr.,rec,2.5,105,-110.0,BetMGM,Bovada,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Dalton Schultz,rec,2.5,-105,104.0,BetMGM,FanDuel,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rec,2.5,125,-146.0,BetMGM,DraftKings,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rec,1.5,-179,143.0,BetOnline.ag,DraftKings,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Eli Stowers,rec,1.5,110,-127.0,BetOnline.ag,DraftKings,6,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Elijah Moore,rec,1.5,172,-217.0,FanDuel,DraftKings,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tank Bigsby,rush_yds,55.5,-110,-114.0,DraftKings,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Woody Marks,rush_yds,37.5,-108,100.0,DraftKings,Bovada,3,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Jawhar Jordan,rush_yds,34.5,-114,-110.0,DraftKings,DraftKings,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,AJ Dillon,rush_yds,16.5,-108,-117.0,DraftKings,DraftKings,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,C.J. Stroud,rush_yds,12.5,-113,-107.0,FanDuel,DraftKings,5,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Tanner McKee,rush_yds,7.5,-113,-107.0,FanDuel,DraftKings,4,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Houston Texans Defense,any_td,0.5,600,,FanDuel,,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Philadelphia Eagles Defense,any_td,0.5,950,,FanDuel,,1,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Marlin Klein,any_td,0.5,900,,BetOnline.ag,,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Will Shipley,any_td,0.5,270,,BetOnline.ag,,1,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Darius Cooper,any_td,0.5,750,,BetRivers,,2,PHI,HOU,16.0,2026
+3f226ec5402c6ec4d84a59be80c2fa67,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,Saquon Barkley,any_td,0.5,150,,BetOnline.ag,,1,PHI,HOU,16.0,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,any_td,0.5,-135,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,any_td,0.5,123,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,any_td,0.5,130,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,any_td,0.5,155,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,any_td,0.5,138,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,any_td,0.5,155,,FanDuel,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,any_td,0.5,188,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,any_td,0.5,220,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,any_td,0.5,475,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chicago Bears D/ST,any_td,0.5,450,,BetMGM,,2,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,any_td,0.5,450,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,any_td,0.5,500,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,any_td,0.5,575,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Green Bay Packers D/ST,any_td,0.5,625,,BetMGM,,2,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,any_td,0.5,600,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,any_td,0.5,800,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,any_td,0.5,850,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,any_td,0.5,1000,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Mark Redman,any_td,0.5,1300,,BetMGM,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Qadir Ismail,any_td,0.5,1400,,FanDuel,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Hayden Large,any_td,0.5,1400,,FanDuel,,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,MarShawn Lloyd,any_td,0.5,1700,,FanDuel,,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Skyy Moore,any_td,0.5,1800,,FanDuel,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kaleb Johnson,any_td,0.5,1900,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Bo Melton,any_td,0.5,1800,,DraftKings,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Roschon Johnson,any_td,0.5,3000,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Salvon Ahmed,any_td,0.5,2700,,FanDuel,,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,J. Michael Sturdivant,any_td,0.5,3300,,FanDuel,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jahdae Walker,any_td,0.5,3500,,BetRivers,,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_td,1.5,-135,108,DraftKings,BetRivers,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_td,1.5,-120,100,FanDuel,Bovada,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,pass_yds,268.5,-111,-112,DraftKings,BetOnline.ag,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,pass_yds,237.5,-113,-111,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,rec_yds,75.5,-110,-114,DraftKings,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,rec_yds,72.5,-110,-114,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,rec_yds,60.5,-110,-112,DraftKings,BetOnline.ag,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,rec_yds,55.5,-113,-111,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rec_yds,36.5,-110,-114,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,rec_yds,28.5,-111,-113,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,rec_yds,22.5,-112,-112,DraftKings,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rec_yds,19.5,-117,-107,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,rec_yds,16.5,-110,-114,DraftKings,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rec_yds,15.5,-111,-110,DraftKings,BetMGM,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rec_yds,9.5,-102,-109,FanDuel,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,rec_yds,7.5,-107,-114,DraftKings,FanDuel,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rec_yds,7.5,-104,-120,DraftKings,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,rec_yds,6.5,-113,-111,DraftKings,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Matthew Golden,rec,5.5,123,-145,DraftKings,BetMGM,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Christian Watson,rec,4.5,-143,118,DraftKings,FanDuel,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Luther Burden III,rec,4.5,-108,-107,FanDuel,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Rome Odunze,rec,3.5,-154,125,DraftKings,BetMGM,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Colston Loveland,rec,3.5,105,-132,Bovada,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rec,3.5,125,-155,BetMGM,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rec,2.5,-140,133,BetMGM,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kalif Raymond,rec,2.5,-125,105,BetMGM,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rec,2.5,110,-129,BetMGM,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jonnu Smith,rec,1.5,-147,116,BetOnline.ag,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rec,1.5,-104,100,BetRivers,DraftKings,6,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rec,1.5,157,-202,DraftKings,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Sam Roush,rec,0.5,-240,185,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Zavion Thomas,rec,0.5,-198,167,FanDuel,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Josh Jacobs,rush_yds,56.5,-111,-113,DraftKings,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,D'Andre Swift,rush_yds,48.5,-112,-112,DraftKings,DraftKings,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Kyle Monangai,rush_yds,46.5,-112,-111,BetOnline.ag,DraftKings,3,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Caleb Williams,rush_yds,20.5,-116,-108,DraftKings,DraftKings,2,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chris Brooks,rush_yds,6.5,-102,-107,FanDuel,DraftKings,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Savion Williams,rush_yds,5.5,-109,-113,DraftKings,BetRivers,5,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Jordan Love,rush_yds,4.5,-110,-114,BetRivers,FanDuel,4,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Chicago Bears Defense,any_td,0.5,750,,FanDuel,,2,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Green Bay Packers Defense,any_td,0.5,1000,,FanDuel,,2,CHI,GNB,,2026
+2828c07018dfafbe96aba205809cc7ac,2026-12-25T18:00:00Z,Chicago Bears,Green Bay Packers,Tanner Arkin,any_td,0.5,2400,,BetOnline.ag,,1,CHI,GNB,,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,any_td,0.5,-159,,BetRivers,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,any_td,0.5,-130,,BetRivers,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,any_td,0.5,-120,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,any_td,0.5,180,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,any_td,0.5,185,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,any_td,0.5,220,,FanDuel,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,any_td,0.5,230,,DraftKings,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,any_td,0.5,260,,FanDuel,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,any_td,0.5,255,,DraftKings,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,any_td,0.5,333,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,any_td,0.5,425,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,any_td,0.5,500,,BetRivers,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,any_td,0.5,450,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,any_td,0.5,550,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,any_td,0.5,750,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,any_td,0.5,700,,FanDuel,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Buffalo Bills D/ST,any_td,0.5,700,,DraftKings,,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Denver Broncos D/ST,any_td,0.5,750,,DraftKings,,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Marvin Mims Jr.,any_td,0.5,900,,FanDuel,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,any_td,0.5,950,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Nate Adkins,any_td,0.5,1000,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keleki Latu,any_td,0.5,1300,,FanDuel,,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Tyler Badie,any_td,0.5,1300,,FanDuel,,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jackson Hawes,any_td,0.5,1500,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Skyler Bell,any_td,0.5,1200,,DraftKings,,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Tyrell Shavers,any_td,0.5,1450,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ray Davis,any_td,0.5,2200,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Prentice,any_td,0.5,2000,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Greg Dortch,any_td,0.5,3300,,BetMGM,,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_td,1.5,-138,121,FanDuel,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_td,1.5,-136,123,FanDuel,BetRivers,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,pass_yds,240.5,-111,-113,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,pass_yds,234.5,-114,-114,BetOnline.ag,BetOnline.ag,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,rec_yds,60.5,-112,-112,DraftKings,DraftKings,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,rec_yds,56.5,-111,-113,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,rec_yds,54.5,-110,-115,DraftKings,DraftKings,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,rec_yds,39.5,-114,-110,DraftKings,DraftKings,4,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,rec_yds,38.5,-109,-114,DraftKings,FanDuel,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rec_yds,33.5,-108,-116,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,rec_yds,19.5,-110,-111,Bovada,BetMGM,4,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,rec_yds,18.5,-114,-114,FanDuel,FanDuel,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,rec_yds,15.5,-108,-114,DraftKings,FanDuel,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rec_yds,14.5,-113,-111,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rec_yds,9.5,-110,-103,BetMGM,BetOnline.ag,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,rec_yds,9.5,-110,-110,DraftKings,BetMGM,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rec_yds,8.5,-102,-110,FanDuel,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,rec_yds,8.5,-106,-118,DraftKings,DraftKings,4,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,rec_yds,7.5,-107,-117,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Pat Bryant,rec,4.5,-130,111,FanDuel,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Khalil Shakir,rec,4.5,-106,-102,BetRivers,FanDuel,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,DJ Moore,rec,4.5,120,-135,BetMGM,Bovada,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rec,4.5,130,-158,Bovada,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jaylen Waddle,rec,3.5,-111,-106,DraftKings,FanDuel,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dalton Kincaid,rec,3.5,117,-140,DraftKings,FanDuel,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Courtland Sutton,rec,2.5,143,-170,DraftKings,Bovada,5,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rec,1.5,-175,141,BetMGM,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Evan Engram,rec,1.5,-143,118,DraftKings,FanDuel,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rec,1.5,-120,-101,BetMGM,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Keon Coleman,rec,1.5,-118,102,DraftKings,FanDuel,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rec,1.5,117,-132,BetRivers,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dawson Knox,rec,1.5,125,-146,BetMGM,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Adam Trautman,rec,1.5,175,-201,BetMGM,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Troy Franklin,rec,0.5,-190,167,BetMGM,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,James Cook,rush_yds,91.5,-112,-112,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Jonah Coleman,rush_yds,52.5,-110,-114,DraftKings,DraftKings,4,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Josh Allen,rush_yds,44.5,-115,-109,DraftKings,DraftKings,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,RJ Harvey,rush_yds,20.5,-108,-105,DraftKings,Bovada,3,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Bo Nix,rush_yds,8.5,-114,-110,DraftKings,DraftKings,6,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ty Johnson,rush_yds,2.5,-102,-112,FanDuel,DraftKings,4,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Ray Davis,rush_yds,3.5,-105,-122,BetMGM,FanDuel,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Buffalo Bills Defense,any_td,0.5,700,,Bovada,,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Denver Broncos Defense,any_td,0.5,725,,Bovada,,2,DEN,BUF,16.0,2026
+126f27c71e8130ef87de0d137e833d9b,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,Dallen Bentley,any_td,0.5,3400,,BetOnline.ag,,1,DEN,BUF,16.0,2026
