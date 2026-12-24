@@ -508,7 +508,14 @@ def update_props(out, key, hours=30, reserve=25):
     now = datetime.datetime.now(datetime.timezone.utc)
     iso = lambda s: datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
     events, hdr = odds_get("/events", {}, key)
-    todo = [e for e in events if now <= iso(e["commence_time"]) <= now + datetime.timedelta(hours=hours) and e["id"] not in state]
+    MAX_TRIES = 3
+
+    def needs(e):
+        """Fetch a game once, but retry (up to 3 tries) when the books had not posted any props yet."""
+        v = state.get(e["id"])
+        return v is None or (isinstance(v, dict) and v.get("rows", 1) == 0 and v.get("n", 1) < MAX_TRIES)
+
+    todo = [e for e in events if now <= iso(e["commence_time"]) <= now + datetime.timedelta(hours=hours) and needs(e)]
     print(f"  props: {len(todo)} game(s) in the next {hours}h not fetched yet")
     new, remaining = [], hdr.get("x-requests-remaining")
     for e in todo:
@@ -533,8 +540,13 @@ def update_props(out, key, hours=30, reserve=25):
         if data:
             rows = aggregate_props(e, data)
             new += rows
-            state[e["id"]] = now.isoformat()
-            print(f"  props: {e['away_team']} at {e['home_team']}: {len(rows)} player lines")
+            prev = state.get(e["id"])
+            tries = (prev.get("n", 0) if isinstance(prev, dict) else 0) + 1
+            state[e["id"]] = {"t": now.isoformat(), "n": tries, "rows": len(rows)}
+            if rows:
+                print(f"  props: {e['away_team']} at {e['home_team']}: {len(rows)} player lines")
+            else:
+                print(f"  props: {e['away_team']} at {e['home_team']}: books have not posted props yet (try {tries} of {MAX_TRIES}, will retry)")
     gsched = read_existing(os.path.join(out, "games.csv"))
     season = now.year if now.month >= 3 else now.year - 1
     old_full = read_existing(os.path.join(out, "props.csv"))
@@ -552,7 +564,7 @@ def update_props(out, key, hours=30, reserve=25):
         _with_meta(everything, gsched, season)
     cols = ["event", "commence", "home", "away", "player", "stat", "line", "over_odds", "under_odds", "book_over", "book_under", "books", "home_code", "away_code", "week", "season"]
     cut = now - datetime.timedelta(days=14)
-    state = {k: v for k, v in state.items() if iso(v) > cut}
+    state = {k: v for k, v in state.items() if iso(v["t"] if isinstance(v, dict) else v) > cut}
     if allrows:
         write_csv(pd.DataFrame(allrows, columns=cols), out, "props.csv")
     save_props_history(out, everything, gsched, season)
