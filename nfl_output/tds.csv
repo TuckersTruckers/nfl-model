@@ -1148,6 +1148,14 @@ Dalton Kincaid,TE,Passing,5.0,J.Allen,BUF,DEN,16,BUF @ DEN,2,03:25,1
 Pat Bryant,WR,Passing,2.0,B.Nix,DEN,BUF,16,BUF @ DEN,4,10:44,0
 Khalil Shakir,WR,Passing,7.0,J.Allen,BUF,DEN,16,BUF @ DEN,4,03:40,0
 DJ Moore,WR,Passing,46.0,J.Allen,BUF,DEN,16,BUF @ DEN,4,01:17,0
+Mike Gesicki,TE,Passing,11.0,J.Burrow,CIN,IND,16,CIN @ IND,1,11:44,1
+Jonathan Taylor,RB,Rushing,8.0,,IND,CIN,16,CIN @ IND,1,04:14,0
+Anthony Richardson,QB,Rushing,1.0,,IND,CIN,16,CIN @ IND,2,05:46,0
+Samaje Perine,RB,Rushing,1.0,,CIN,IND,16,CIN @ IND,2,02:38,0
+Ja'Marr Chase,WR,Passing,6.0,J.Burrow,CIN,IND,16,CIN @ IND,3,11:01,0
+Tee Higgins,WR,Passing,3.0,J.Burrow,CIN,IND,16,CIN @ IND,3,01:40,0
+Samaje Perine,RB,Passing,3.0,J.Burrow,CIN,IND,16,CIN @ IND,4,07:55,0
+Tyler Warren,TE,Passing,12.0,A.Richardson,IND,CIN,16,CIN @ IND,4,03:42,0
 Rome Odunze,WR,Passing,1.0,C.Williams,CHI,GNB,16,GB @ CHI,1,03:31,1
 Matthew Golden,WR,Passing,22.0,J.Love,GNB,CHI,16,GB @ CHI,2,05:06,0
 D'Andre Swift,RB,Rushing,1.0,,CHI,GNB,16,GB @ CHI,3,04:02,0
@@ -1159,3 +1167,6 @@ Marvin Harrison Jr.,WR,Passing,29.0,C.Stroud,HOU,PHI,16,HOU @ PHI,4,00:55,0
 Blake Corum,RB,Rushing,1.0,,LAR,SEA,16,LA @ SEA,1,08:07,1
 AJ Barner,TE,Rushing,1.0,,SEA,LAR,16,LA @ SEA,2,02:00,0
 Jaxon Smith-Njigba,WR,Passing,29.0,S.Darnold,SEA,LAR,16,LA @ SEA,4,13:13,0
+Kirk Cousins,QB,Rushing,1.0,,MIN,WAS,16,WAS @ MIN,1,07:34,1
+Jacory Croskey-Merritt,RB,Rushing,1.0,,WAS,MIN,16,WAS @ MIN,3,10:50,0
+Antonio Williams,WR,Passing,22.0,J.Daniels,WAS,MIN,16,WAS @ MIN,4,06:32,0
