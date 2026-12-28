@@ -4347,6 +4347,33 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,15,Stefon Diggs,WAS,ATL,WR,0,0,0,0,0,0,0,0,6,5,74,0,12.4
 2026,15,Treylon Burks,WAS,ATL,WR,0,0,0,0,0,0,0,0,4,3,44,1,13.4
 2026,15,Van Jefferson,WAS,ATL,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Carson Beck,ARI,NOR,QB,32,15,146,0,3,4,22,0,0,0,0,0,0.04
+2026,16,Harrison Wallace III,ARI,NOR,WR,0,0,0,0,0,1,8,0,7,4,42,0,9.0
+2026,16,Jeremiyah Love,ARI,NOR,RB,0,0,0,0,0,13,66,0,3,3,42,0,13.8
+2026,16,Reggie Virgil,ARI,NOR,WR,0,0,0,0,0,0,0,0,7,2,25,0,4.5
+2026,16,Simi Fehoko,ARI,NOR,WR,0,0,0,0,0,0,0,0,3,2,11,0,3.1
+2026,16,Trey McBride,ARI,NOR,TE,0,0,0,0,0,0,0,0,9,2,22,0,4.2
+2026,16,Tyler Allgeier,ARI,NOR,RB,0,0,0,0,0,10,71,1,2,2,4,0,15.5
+2026,16,Antwane Wells Jr.,ATL,TAM,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Brian Robinson,ATL,TAM,RB,0,0,0,0,0,8,29,0,2,2,3,0,5.2
+2026,16,Charlie Woerner,ATL,TAM,TE,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Chris Blair,ATL,TAM,WR,0,0,0,0,0,0,0,0,2,2,10,0,3.0
+2026,16,Daniel Jones,ATL,TAM,QB,31,20,196,0,1,0,0,0,0,0,0,0,5.84
+2026,16,Jahan Dotson,ATL,TAM,WR,0,0,0,0,0,0,0,0,7,5,77,0,12.7
+2026,16,Jam Miller,ATL,TAM,RB,0,0,0,0,0,2,4,0,0,0,0,0,0.4
+2026,16,Khalil Herbert,ATL,TAM,RB,0,0,0,0,0,0,0,0,3,2,12,0,3.2
+2026,16,Kyle Pitts,ATL,TAM,TE,0,0,0,0,0,0,0,0,6,3,36,0,6.6
+2026,16,Olamide Zaccheaus,ATL,TAM,WR,0,0,0,0,0,0,0,0,3,2,19,0,3.9
+2026,16,Zachariah Branch,ATL,TAM,WR,0,0,0,0,0,0,0,0,5,4,39,0,7.9
+2026,16,Derrick Henry,BAL,CLE,RB,0,0,0,0,0,17,24,0,0,0,0,0,0.4
+2026,16,Elijah Sarratt,BAL,CLE,WR,0,0,0,0,0,0,0,0,1,1,16,1,8.6
+2026,16,Gage Larvadain,BAL,CLE,WR,0,0,0,0,0,0,0,0,1,1,6,0,1.6
+2026,16,Ja'Kobi Lane,BAL,CLE,WR,0,0,0,0,0,0,0,0,7,5,78,0,12.8
+2026,16,Jacoby Brissett,BAL,CLE,QB,33,22,217,1,1,4,13,0,0,0,0,0,11.98
+2026,16,Justice Hill,BAL,CLE,RB,0,0,0,0,0,16,102,1,2,1,1,0,17.3
+2026,16,Mark Andrews,BAL,CLE,TE,0,0,0,0,0,0,0,0,6,5,39,0,8.9
+2026,16,Matthew Hibner,BAL,CLE,TE,0,0,0,0,0,0,0,0,4,4,18,0,5.8
+2026,16,Zay Flowers,BAL,CLE,WR,0,0,0,0,0,0,0,0,10,5,59,0,10.9
 2026,16,DJ Moore,BUF,DEN,WR,0,0,0,0,0,0,0,0,4,3,70,1,14.0
 2026,16,Dalton Kincaid,BUF,DEN,TE,0,0,0,0,0,0,0,0,8,7,51,1,18.1
 2026,16,James Cook,BUF,DEN,RB,0,0,0,0,0,16,56,0,4,4,40,0,13.6
@@ -4356,6 +4383,14 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Ray Davis,BUF,DEN,RB,0,0,0,0,0,1,3,0,1,0,0,0,0.3
 2026,16,Ty Johnson,BUF,DEN,RB,0,0,0,0,0,1,-2,0,5,4,15,0,5.3
 2026,16,Tyrell Shavers,BUF,DEN,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Bryce Young,CAR,PIT,QB,34,18,172,1,0,5,24,0,0,0,0,0,13.28
+2026,16,Brycen Tremayne,CAR,PIT,WR,0,0,0,0,0,0,0,0,1,1,4,0,-0.6
+2026,16,Chuba Hubbard,CAR,PIT,RB,0,0,0,0,0,27,124,1,4,2,13,0,17.7
+2026,16,Jalen Coker,CAR,PIT,WR,0,0,0,0,0,0,0,0,9,5,38,1,14.8
+2026,16,John Metchie III,CAR,PIT,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Jonathon Brooks,CAR,PIT,RB,0,0,0,0,0,6,25,0,1,0,0,0,2.5
+2026,16,Tetairoa McMillan,CAR,PIT,WR,0,0,0,0,0,0,0,0,15,10,117,0,21.7
+2026,16,Tommy Tremble,CAR,PIT,TE,0,0,0,0,0,1,-1,0,3,0,0,0,-0.1
 2026,16,Caleb Williams,CHI,GNB,QB,28,17,120,1,0,5,6,0,0,0,0,0,7.4
 2026,16,Colston Loveland,CHI,GNB,TE,0,0,0,0,0,0,0,0,5,3,22,0,5.2
 2026,16,D'Andre Swift,CHI,GNB,RB,0,0,0,0,0,19,63,2,2,2,17,0,22.0
@@ -4378,6 +4413,30 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Samaje Perine,CIN,IND,RB,0,0,0,0,0,20,137,1,4,3,29,1,31.6
 2026,16,Tahj Brooks,CIN,IND,RB,0,0,0,0,0,4,19,0,1,1,6,0,3.5
 2026,16,Tee Higgins,CIN,IND,WR,0,0,0,0,0,0,0,0,2,1,3,1,7.3
+2026,16,Blake Whiteheart,CLE,BAL,TE,0,0,0,0,0,0,0,0,1,1,5,0,1.5
+2026,16,Carsen Ryan,CLE,BAL,TE,0,0,0,0,0,0,0,0,1,1,12,0,2.2
+2026,16,Denzel Boston,CLE,BAL,WR,0,0,0,0,0,0,0,0,6,5,79,1,18.9
+2026,16,Dylan Sampson,CLE,BAL,RB,0,0,0,0,0,8,28,0,5,4,18,0,8.6
+2026,16,Harold Fannin Jr.,CLE,BAL,TE,0,0,0,0,0,0,0,0,8,5,59,0,10.9
+2026,16,Jerry Jeudy,CLE,BAL,WR,0,0,0,0,0,0,0,0,1,1,12,0,2.2
+2026,16,KC Concepcion,CLE,BAL,WR,0,0,0,0,0,0,0,0,7,3,25,0,5.5
+2026,16,Malachi Corley,CLE,BAL,WR,0,0,0,0,0,0,0,0,2,1,17,0,2.7
+2026,16,Quinshon Judkins,CLE,BAL,RB,0,0,0,0,0,9,36,0,1,1,4,0,5.0
+2026,16,Raheim Sanders,CLE,BAL,RB,0,0,0,0,0,1,3,0,1,1,1,0,1.4
+2026,16,Shedeur Sanders,CLE,BAL,QB,37,23,232,1,0,4,14,0,0,0,0,0,14.68
+2026,16,Tylan Wallace,CLE,BAL,WR,0,0,0,0,0,0,0,0,2,0,0,0,0.0
+2026,16,Brevyn Spann-Ford,DAL,JAX,TE,0,0,0,0,0,0,0,0,6,6,93,1,21.3
+2026,16,CeeDee Lamb,DAL,JAX,WR,0,0,0,0,0,0,0,0,8,4,72,0,11.2
+2026,16,Dak Prescott,DAL,JAX,QB,41,26,287,3,2,1,4,0,0,0,0,0,19.88
+2026,16,George Pickens,DAL,JAX,WR,0,0,0,0,0,0,0,0,15,10,93,2,31.3
+2026,16,Hunter Luepke,DAL,JAX,RB,0,0,0,0,0,1,11,0,0,0,0,0,1.1
+2026,16,James Mitchell,DAL,JAX,TE,0,0,0,0,0,0,0,0,1,1,3,0,1.3
+2026,16,Javonte Williams,DAL,JAX,RB,0,0,0,0,0,11,42,0,2,1,7,0,5.9
+2026,16,Jonathan Mingo,DAL,JAX,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,KaVontae Turpin,DAL,JAX,WR,0,0,0,0,0,1,0,0,2,1,8,0,1.8
+2026,16,Luke Schoonmaker,DAL,JAX,TE,0,0,0,0,0,0,0,0,2,2,6,0,2.6
+2026,16,Ryan Flournoy,DAL,JAX,WR,0,0,0,0,0,0,0,0,2,0,0,0,0.0
+2026,16,Tyler Goodson,DAL,JAX,RB,0,0,0,0,0,7,21,0,1,1,5,0,3.6
 2026,16,Adam Prentice,DEN,BUF,RB,0,0,0,0,0,1,3,0,0,0,0,0,0.3
 2026,16,Adam Trautman,DEN,BUF,TE,0,0,0,0,0,0,0,0,2,0,0,0,0.0
 2026,16,Bo Nix,DEN,BUF,QB,46,28,311,1,0,1,0,0,0,0,0,0,18.44
@@ -4415,6 +4474,36 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Quez Watkins,IND,CIN,WR,0,0,0,0,0,0,0,0,2,0,0,0,0.0
 2026,16,Seth McGowan,IND,CIN,RB,0,0,0,0,0,5,21,0,1,1,10,0,4.1
 2026,16,Tyler Warren,IND,CIN,TE,0,0,0,0,0,0,0,0,10,7,83,1,21.3
+2026,16,Ameer Abdullah,JAX,DAL,RB,0,0,0,0,0,0,0,0,1,1,7,1,7.7
+2026,16,Bhayshul Tuten,JAX,DAL,RB,0,0,0,0,0,15,55,1,0,0,0,0,11.5
+2026,16,Brenton Strange,JAX,DAL,TE,0,0,0,0,0,1,5,0,5,3,40,0,7.5
+2026,16,Brian Thomas Jr.,JAX,DAL,WR,0,0,0,0,0,0,0,0,4,1,25,0,3.5
+2026,16,Chris Rodriguez Jr.,JAX,DAL,RB,0,0,0,0,0,1,3,0,1,0,0,0,0.3
+2026,16,J.K. Dobbins,JAX,DAL,RB,0,0,0,0,0,13,79,0,1,1,10,0,9.9
+2026,16,Jakobi Meyers,JAX,DAL,WR,0,0,0,0,0,1,15,0,4,4,41,1,15.6
+2026,16,Nate Boerkircher,JAX,DAL,TE,0,0,0,0,0,0,0,0,1,1,14,0,2.4
+2026,16,Parker Washington,JAX,DAL,WR,0,0,0,0,0,0,0,0,7,1,4,0,1.4
+2026,16,Trevor Lawrence,JAX,DAL,QB,24,12,141,2,1,4,20,0,0,0,0,0,13.64
+2026,16,Cyrus Allen,KAN,SFO,WR,0,0,0,0,0,1,13,0,2,1,7,0,3.0
+2026,16,Emmett Johnson,KAN,SFO,RB,0,0,0,0,0,4,24,0,2,2,9,0,5.3
+2026,16,Josh Downs,KAN,SFO,WR,0,0,0,0,0,0,0,0,3,2,42,0,6.2
+2026,16,Kenneth Walker III,KAN,SFO,RB,0,0,0,0,0,20,65,0,4,3,16,1,17.1
+2026,16,Noah Gray,KAN,SFO,TE,0,0,0,0,0,0,0,0,1,1,6,0,1.6
+2026,16,Patrick Mahomes,KAN,SFO,QB,35,23,196,2,1,5,0,0,0,0,0,0,13.84
+2026,16,Rashee Rice,KAN,SFO,WR,0,0,0,0,0,0,0,0,9,8,56,1,19.6
+2026,16,Travis Kelce,KAN,SFO,TE,0,0,0,0,0,0,0,0,10,6,60,0,12.0
+2026,16,Xavier Worthy,KAN,SFO,WR,0,0,0,0,0,1,2,0,2,0,0,0,0.2
+2026,16,Charlie Kolar,LAC,MIA,TE,0,0,0,0,0,0,0,0,4,3,44,0,7.4
+2026,16,David Njoku,LAC,MIA,TE,0,0,0,0,0,0,0,0,5,2,21,0,4.1
+2026,16,Derius Davis,LAC,MIA,WR,0,0,0,0,0,0,0,0,2,0,0,0,0.0
+2026,16,Justin Herbert,LAC,MIA,QB,31,21,213,1,0,3,14,1,0,0,0,0,19.92
+2026,16,KeAndre Lambert-Smith,LAC,MIA,WR,0,0,0,0,0,0,0,0,1,1,5,0,1.5
+2026,16,Keaton Mitchell,LAC,MIA,RB,0,0,0,0,0,4,7,0,1,0,0,0,0.7
+2026,16,Ladd McConkey,LAC,MIA,WR,0,0,0,0,0,0,0,0,6,5,52,0,10.2
+2026,16,Omarion Hampton,LAC,MIA,RB,0,0,0,0,0,23,73,0,2,2,15,0,10.8
+2026,16,Oronde Gadsden II,LAC,MIA,TE,0,0,0,0,0,0,0,0,1,1,38,0,4.8
+2026,16,Quentin Johnston,LAC,MIA,WR,0,0,0,0,0,0,0,0,7,6,34,1,15.4
+2026,16,Scott Matlock,LAC,MIA,RB,0,0,0,0,0,0,0,0,1,1,4,0,1.4
 2026,16,Blake Corum,LAR,SEA,RB,0,0,0,0,0,13,56,1,4,3,9,0,15.5
 2026,16,CJ Daniels,LAR,SEA,WR,0,0,0,0,0,0,0,0,1,1,3,0,1.3
 2026,16,Colby Parkinson,LAR,SEA,TE,0,0,0,0,0,0,0,0,5,4,30,0,7.0
@@ -4425,6 +4514,24 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Tutu Atwell,LAR,SEA,WR,0,0,0,0,0,0,0,0,1,1,15,0,2.5
 2026,16,Tyler Higbee,LAR,SEA,TE,0,0,0,0,0,0,0,0,4,2,24,0,4.4
 2026,16,Xavier Smith,LAR,SEA,WR,0,0,0,0,0,0,0,0,1,1,5,0,1.5
+2026,16,Ashton Jeanty,LVR,TEN,RB,0,0,0,0,0,19,101,1,7,6,56,0,25.7
+2026,16,Brock Bowers,LVR,TEN,TE,0,0,0,0,0,1,1,0,9,9,99,0,19.0
+2026,16,Carter Runyon,LVR,TEN,TE,0,0,0,0,0,0,0,0,1,1,3,0,1.3
+2026,16,Connor Heyward,LVR,TEN,RB,0,0,0,0,0,0,0,0,1,1,-3,0,0.7
+2026,16,Dylan Laube,LVR,TEN,RB,0,0,0,0,0,0,0,0,1,1,9,0,1.9
+2026,16,Fernando Mendoza,LVR,TEN,QB,35,29,241,0,0,6,16,0,0,0,0,0,11.24
+2026,16,Ian Thomas,LVR,TEN,TE,0,0,0,0,0,0,0,0,8,8,65,0,14.5
+2026,16,Jalen Nailor,LVR,TEN,WR,0,0,0,0,0,0,0,0,2,1,5,0,1.5
+2026,16,Mike Washington Jr.,LVR,TEN,RB,0,0,0,0,0,7,28,0,1,1,-1,0,3.7
+2026,16,Tre Tucker,LVR,TEN,WR,0,0,0,0,0,0,0,0,2,1,8,0,1.8
+2026,16,Caleb Douglas,MIA,LAC,WR,0,0,0,0,0,0,0,0,13,8,180,0,26.0
+2026,16,Chris Bell,MIA,LAC,WR,0,0,0,0,0,1,34,0,5,4,32,0,10.6
+2026,16,Greg Dulcich,MIA,LAC,TE,0,0,0,0,0,0,0,0,5,1,6,0,1.6
+2026,16,Jaylen Wright,MIA,LAC,RB,0,0,0,0,0,1,13,0,0,0,0,0,1.3
+2026,16,Kaytron Allen,MIA,LAC,RB,0,0,0,0,0,7,25,1,0,0,0,0,8.5
+2026,16,Kevin Coleman Jr.,MIA,LAC,WR,0,0,0,0,0,1,7,0,3,1,9,0,2.6
+2026,16,Malik Willis,MIA,LAC,QB,30,17,233,0,2,0,0,0,0,0,0,0,5.32
+2026,16,Ollie Gordon II,MIA,LAC,RB,0,0,0,0,0,16,62,1,4,3,6,0,15.8
 2026,16,Aaron Jones,MIN,WAS,RB,0,0,0,0,0,13,71,0,3,3,24,0,12.5
 2026,16,Cody White,MIN,WAS,WR,0,0,0,0,0,0,0,0,2,2,23,0,4.3
 2026,16,DeeJay Dallas,MIN,WAS,RB,0,0,0,0,0,0,0,0,1,1,9,0,1.9
@@ -4435,6 +4542,34 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Myles Price,MIN,WAS,WR,0,0,0,0,0,1,2,0,1,1,23,0,3.5
 2026,16,T.J. Hockenson,MIN,WAS,TE,0,0,0,0,0,0,0,0,9,6,54,0,9.4
 2026,16,Tai Felton,MIN,WAS,WR,0,0,0,0,0,0,0,0,1,1,2,0,1.2
+2026,16,Alvin Kamara,NOR,ARI,RB,0,0,0,0,0,2,9,0,1,1,24,1,10.3
+2026,16,Audric Estime,NOR,ARI,RB,0,0,0,0,0,15,79,2,3,3,8,0,23.7
+2026,16,Chris Olave,NOR,ARI,WR,0,0,0,0,0,0,0,0,5,3,79,1,16.9
+2026,16,Devaughn Vele,NOR,ARI,WR,0,0,0,0,0,0,0,0,2,2,16,0,3.6
+2026,16,Jordyn Tyson,NOR,ARI,WR,0,0,0,0,0,0,0,0,10,6,86,0,14.6
+2026,16,Juwan Johnson,NOR,ARI,TE,0,0,0,0,0,0,0,0,1,1,42,1,11.2
+2026,16,Noah Fant,NOR,ARI,TE,0,0,0,0,0,0,0,0,1,1,36,0,4.6
+2026,16,Oscar Delp,NOR,ARI,TE,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Spencer Rattler,NOR,ARI,QB,27,18,293,3,0,1,8,0,0,0,0,0,24.52
+2026,16,Travis Etienne,NOR,ARI,RB,0,0,0,0,0,14,55,0,1,1,2,0,6.7
+2026,16,Corey Kiner,NWE,NYJ,RB,0,0,0,0,0,9,24,0,0,0,0,0,2.4
+2026,16,DeMario Douglas,NWE,NYJ,WR,0,0,0,0,0,0,0,0,3,1,3,0,1.3
+2026,16,Efton Chism III,NWE,NYJ,WR,0,0,0,0,0,0,0,0,1,1,3,0,1.3
+2026,16,Hunter Henry,NWE,NYJ,TE,0,0,0,0,0,0,0,0,3,2,17,0,3.7
+2026,16,Lan Larison,NWE,NYJ,RB,0,0,0,0,0,2,22,0,0,0,0,0,2.2
+2026,16,Rhamondre Stevenson,NWE,NYJ,RB,0,0,0,0,0,6,25,0,4,4,19,0,8.4
+2026,16,Romeo Doubs,NWE,NYJ,WR,0,0,0,0,0,0,0,0,2,1,7,0,1.7
+2026,16,Tommy DeVito,NWE,NYJ,QB,13,9,49,0,0,0,0,0,0,0,0,0,1.96
+2026,16,Andrew Beck,NYJ,NWE,RB,0,0,0,0,0,1,2,0,0,0,0,0,0.2
+2026,16,Braelon Allen,NYJ,NWE,RB,0,0,0,0,0,20,105,1,1,1,25,0,20.0
+2026,16,Breece Hall,NYJ,NWE,RB,0,0,0,0,0,21,65,0,3,2,15,0,8.0
+2026,16,Cade Klubnik,NYJ,NWE,QB,27,18,260,2,0,1,7,0,0,0,0,0,19.1
+2026,16,Garrett Wilson,NYJ,NWE,WR,0,0,0,0,0,0,0,0,8,7,126,1,25.6
+2026,16,Geno Smith,NYJ,NWE,QB,3,3,35,1,0,0,0,0,0,0,0,0,5.4
+2026,16,Isaiah Williams,NYJ,NWE,WR,0,0,0,0,0,0,0,0,1,1,22,1,9.2
+2026,16,Kenyon Sadiq,NYJ,NWE,TE,0,0,0,0,0,0,0,0,5,4,30,0,7.0
+2026,16,Mason Taylor,NYJ,NWE,TE,0,0,0,0,0,0,0,0,3,2,15,0,3.5
+2026,16,Omar Cooper Jr.,NYJ,NWE,WR,0,0,0,0,0,0,0,0,4,4,62,1,16.2
 2026,16,AJ Dillon,PHI,HOU,RB,0,0,0,0,0,14,44,0,4,2,14,0,7.8
 2026,16,Dallas Goedert,PHI,HOU,TE,0,0,0,0,0,0,0,0,3,3,39,0,6.9
 2026,16,DeVonta Smith,PHI,HOU,WR,0,0,0,0,0,0,0,0,7,3,44,0,7.4
@@ -4443,6 +4578,18 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Makai Lemon,PHI,HOU,WR,0,0,0,0,0,0,0,0,7,4,34,0,7.4
 2026,16,Tank Bigsby,PHI,HOU,RB,0,0,0,0,0,12,69,1,2,2,-12,0,13.7
 2026,16,Tanner McKee,PHI,HOU,QB,26,14,119,0,0,1,5,0,0,0,0,0,5.26
+2026,16,DK Metcalf,PIT,CAR,WR,0,0,0,0,0,0,0,0,11,4,47,0,8.7
+2026,16,Darnell Washington,PIT,CAR,TE,0,0,0,0,0,0,0,0,3,3,29,0,5.9
+2026,16,Drew Allar,PIT,CAR,QB,7,6,62,0,1,1,3,1,0,0,0,0,6.78
+2026,16,Germie Bernard,PIT,CAR,WR,0,0,0,0,0,0,0,0,6,3,53,0,8.3
+2026,16,Jaylen Warren,PIT,CAR,RB,0,0,0,0,0,13,23,0,1,1,8,0,4.1
+2026,16,Lew Nichols III,PIT,CAR,RB,0,0,0,0,0,1,4,0,0,0,0,0,0.4
+2026,16,Max Hurleman,PIT,CAR,WR,0,0,0,0,0,0,0,0,2,1,8,0,1.8
+2026,16,Michael Pittman,PIT,CAR,WR,0,0,0,0,0,0,0,0,1,1,4,0,1.4
+2026,16,Rico Dowdle,PIT,CAR,RB,0,0,0,0,0,7,20,0,4,1,11,0,4.1
+2026,16,Robert Tonyan,PIT,CAR,TE,0,0,0,0,0,0,0,0,2,0,0,0,0.0
+2026,16,Roman Wilson,PIT,CAR,WR,0,0,0,0,0,0,0,0,3,2,18,0,3.8
+2026,16,Will Howard,PIT,CAR,QB,26,10,116,0,4,2,0,0,0,0,0,0,-3.36
 2026,16,AJ Barner,SEA,LAR,TE,0,0,0,0,0,1,1,1,3,3,12,0,10.3
 2026,16,Cooper Kupp,SEA,LAR,WR,0,0,0,0,0,0,0,0,3,1,12,0,2.2
 2026,16,Emanuel Wilson,SEA,LAR,RB,0,0,0,0,0,24,113,0,2,2,6,0,13.9
@@ -4451,6 +4598,31 @@ season,week,player,team,opp,pos,att,cmp,pyds,ptd,int,car,ryds,rtd,tgt,rec,recyds
 2026,16,Rashid Shaheed,SEA,LAR,WR,0,0,0,0,0,2,9,0,2,2,11,0,4.0
 2026,16,Sam Darnold,SEA,LAR,QB,23,19,173,1,0,2,3,0,0,0,0,0,11.22
 2026,16,Velus Jones Jr.,SEA,LAR,RB,0,0,0,0,0,0,0,0,1,1,7,0,1.7
+2026,16,Brock Purdy,SFO,KAN,QB,33,20,206,0,2,2,4,0,0,0,0,0,2.64
+2026,16,Christian McCaffrey,SFO,KAN,RB,0,0,0,0,0,10,20,0,7,5,27,0,9.7
+2026,16,Demarcus Robinson,SFO,KAN,WR,0,0,0,0,0,0,0,0,9,5,74,0,12.4
+2026,16,George Kittle,SFO,KAN,TE,0,0,0,0,0,0,0,0,4,2,27,0,4.7
+2026,16,Jacob Cowing,SFO,KAN,WR,0,0,0,0,0,1,3,0,0,0,0,0,0.3
+2026,16,Jordan Watkins,SFO,KAN,WR,0,0,0,0,0,0,0,0,1,0,0,0,0.0
+2026,16,Kaelon Black,SFO,KAN,RB,0,0,0,0,0,3,10,0,0,0,0,0,1.0
+2026,16,Keenan Allen,SFO,KAN,WR,0,0,0,0,0,0,0,0,8,7,79,0,14.9
+2026,16,Kyle Juszczyk,SFO,KAN,RB,0,0,0,0,0,0,0,0,2,1,-1,0,0.9
+2026,16,Baker Mayfield,TAM,ATL,QB,30,23,212,1,0,3,16,0,0,0,0,0,14.08
+2026,16,Bauer Sharp,TAM,ATL,TE,0,0,0,0,0,0,0,0,1,1,0,0,1.0
+2026,16,Cade Otton,TAM,ATL,TE,0,0,0,0,0,0,0,0,2,2,26,0,4.6
+2026,16,Chris Godwin Jr.,TAM,ATL,WR,0,0,0,0,0,1,12,0,5,3,46,0,8.8
+2026,16,Emeka Egbuka,TAM,ATL,WR,0,0,0,0,0,0,0,0,9,8,89,1,22.9
+2026,16,Josh Williams,TAM,ATL,RB,0,0,0,0,0,4,5,0,0,0,0,0,0.5
+2026,16,Sean Tucker,TAM,ATL,RB,0,0,0,0,0,30,125,1,4,3,4,0,21.9
+2026,16,Ted Hurst III,TAM,ATL,WR,0,0,0,0,0,0,0,0,8,5,51,0,10.1
+2026,16,Tez Johnson,TAM,ATL,WR,0,0,0,0,0,0,0,0,1,1,-4,0,0.6
+2026,16,Calvin Ridley,TEN,LVR,WR,0,0,0,0,0,0,0,0,9,6,101,0,16.1
+2026,16,Cam Ward,TEN,LVR,QB,35,20,225,0,1,3,15,0,0,0,0,0,8.5
+2026,16,Daniel Bellinger,TEN,LVR,TE,0,0,0,0,0,0,0,0,1,1,1,0,-0.9
+2026,16,Elic Ayomanor,TEN,LVR,WR,0,0,0,0,0,0,0,0,6,3,42,0,7.2
+2026,16,Gunnar Helm,TEN,LVR,TE,0,0,0,0,0,0,0,0,4,1,7,0,1.7
+2026,16,Tony Pollard,TEN,LVR,RB,0,0,0,0,0,19,51,1,5,5,44,0,20.5
+2026,16,Xavier Restrepo,TEN,LVR,WR,0,0,0,0,0,0,0,0,9,4,30,0,7.0
 2026,16,Antonio Williams,WAS,MIN,WR,0,0,0,0,0,0,0,0,6,5,103,1,21.3
 2026,16,Austin Ekeler,WAS,MIN,RB,0,0,0,0,0,6,9,0,3,1,16,0,3.5
 2026,16,Ben Sinnott,WAS,MIN,TE,0,0,0,0,0,0,0,0,3,2,30,0,5.0

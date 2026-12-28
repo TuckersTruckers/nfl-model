@@ -1144,10 +1144,19 @@ George Kittle,TE,Passing,6.0,B.Purdy,SFO,LAC,15,SF @ LAC,2,10:01,0
 Kyle Juszczyk,RB,Passing,6.0,B.Purdy,SFO,LAC,15,SF @ LAC,3,11:38,0
 Derius Davis,WR,Passing,14.0,J.Herbert,LAC,SFO,15,SF @ LAC,4,01:55,0
 Donte Jackson,DEF,Return/Defensive,0.0,,LAC,SFO,15,SF @ LAC,4,01:29,0
+Audric Estime,RB,Rushing,3.0,,NOR,ARI,16,ARI @ NO,1,04:29,1
+Juwan Johnson,TE,Passing,42.0,S.Rattler,NOR,ARI,16,ARI @ NO,2,14:19,0
+Tyler Allgeier,RB,Rushing,16.0,,ARI,NOR,16,ARI @ NO,2,03:33,0
+Alvin Kamara,RB,Passing,24.0,S.Rattler,NOR,ARI,16,ARI @ NO,2,00:38,0
+Chris Olave,WR,Passing,6.0,S.Rattler,NOR,ARI,16,ARI @ NO,3,05:36,0
+Audric Estime,RB,Rushing,1.0,,NOR,ARI,16,ARI @ NO,4,11:15,0
 Dalton Kincaid,TE,Passing,5.0,J.Allen,BUF,DEN,16,BUF @ DEN,2,03:25,1
 Pat Bryant,WR,Passing,2.0,B.Nix,DEN,BUF,16,BUF @ DEN,4,10:44,0
 Khalil Shakir,WR,Passing,7.0,J.Allen,BUF,DEN,16,BUF @ DEN,4,03:40,0
 DJ Moore,WR,Passing,46.0,J.Allen,BUF,DEN,16,BUF @ DEN,4,01:17,0
+Chuba Hubbard,RB,Rushing,8.0,,CAR,PIT,16,CAR @ PIT,2,08:05,1
+Jalen Coker,WR,Passing,4.0,B.Young,CAR,PIT,16,CAR @ PIT,4,08:26,0
+Drew Allar,QB,Rushing,3.0,,PIT,CAR,16,CAR @ PIT,4,05:09,0
 Mike Gesicki,TE,Passing,11.0,J.Burrow,CIN,IND,16,CIN @ IND,1,11:44,1
 Jonathan Taylor,RB,Rushing,8.0,,IND,CIN,16,CIN @ IND,1,04:14,0
 Anthony Richardson,QB,Rushing,1.0,,IND,CIN,16,CIN @ IND,2,05:46,0
@@ -1156,6 +1165,10 @@ Ja'Marr Chase,WR,Passing,6.0,J.Burrow,CIN,IND,16,CIN @ IND,3,11:01,0
 Tee Higgins,WR,Passing,3.0,J.Burrow,CIN,IND,16,CIN @ IND,3,01:40,0
 Samaje Perine,RB,Passing,3.0,J.Burrow,CIN,IND,16,CIN @ IND,4,07:55,0
 Tyler Warren,TE,Passing,12.0,A.Richardson,IND,CIN,16,CIN @ IND,4,03:42,0
+Justice Hill,RB,Rushing,24.0,,BAL,CLE,16,CLE @ BAL,1,10:22,1
+Elijah Sarratt,WR,Passing,16.0,J.Brissett,BAL,CLE,16,CLE @ BAL,3,06:28,0
+Denzel Boston,WR,Passing,5.0,S.Sanders,CLE,BAL,16,CLE @ BAL,4,02:15,0
+Denzel Ward,DEF,Return/Defensive,0.0,,CLE,BAL,16,CLE @ BAL,4,01:49,0
 Rome Odunze,WR,Passing,1.0,C.Williams,CHI,GNB,16,GB @ CHI,1,03:31,1
 Matthew Golden,WR,Passing,22.0,J.Love,GNB,CHI,16,GB @ CHI,2,05:06,0
 D'Andre Swift,RB,Rushing,1.0,,CHI,GNB,16,GB @ CHI,3,04:02,0
@@ -1164,9 +1177,29 @@ Savion Williams,WR,Passing,14.0,J.Love,GNB,CHI,16,GB @ CHI,4,01:21,0
 Foster Moreau,TE,Passing,16.0,C.Stroud,HOU,PHI,16,HOU @ PHI,1,04:22,1
 Tank Bigsby,RB,Rushing,19.0,,PHI,HOU,16,HOU @ PHI,2,08:43,0
 Marvin Harrison Jr.,WR,Passing,29.0,C.Stroud,HOU,PHI,16,HOU @ PHI,4,00:55,0
+Bhayshul Tuten,RB,Rushing,18.0,,JAX,DAL,16,JAX @ DAL,1,12:09,1
+Jakobi Meyers,WR,Passing,5.0,T.Lawrence,JAX,DAL,16,JAX @ DAL,1,04:49,0
+George Pickens,WR,Passing,4.0,D.Prescott,DAL,JAX,16,JAX @ DAL,2,06:53,0
+George Pickens,WR,Passing,13.0,D.Prescott,DAL,JAX,16,JAX @ DAL,2,00:27,0
+Brevyn Spann-Ford,TE,Passing,5.0,D.Prescott,DAL,JAX,16,JAX @ DAL,3,11:06,0
+Ameer Abdullah,RB,Passing,7.0,T.Lawrence,JAX,DAL,16,JAX @ DAL,4,12:03,0
+Ollie Gordon II,RB,Rushing,19.0,,MIA,LAC,16,LAC @ MIA,2,10:34,1
+Quentin Johnston,WR,Passing,9.0,J.Herbert,LAC,MIA,16,LAC @ MIA,2,05:24,0
+Justin Herbert,QB,Rushing,12.0,,LAC,MIA,16,LAC @ MIA,3,00:27,0
+Kaytron Allen,RB,Rushing,8.0,,MIA,LAC,16,LAC @ MIA,4,06:25,0
 Blake Corum,RB,Rushing,1.0,,LAR,SEA,16,LA @ SEA,1,08:07,1
 AJ Barner,TE,Rushing,1.0,,SEA,LAR,16,LA @ SEA,2,02:00,0
 Jaxon Smith-Njigba,WR,Passing,29.0,S.Darnold,SEA,LAR,16,LA @ SEA,4,13:13,0
+Isaiah Williams,WR,Passing,22.0,G.Smith,NYJ,NWE,16,NE @ NYJ,1,07:28,1
+Garrett Wilson,WR,Passing,5.0,C.Klubnik,NYJ,NWE,16,NE @ NYJ,2,02:09,0
+Braelon Allen,RB,Rushing,2.0,,NYJ,NWE,16,NE @ NYJ,3,11:49,0
+Omar Cooper Jr.,WR,Passing,11.0,C.Klubnik,NYJ,NWE,16,NE @ NYJ,3,03:46,0
+Rashee Rice,WR,Passing,4.0,P.Mahomes,KAN,SFO,16,SF @ KC,3,09:17,1
+Kenneth Walker III,RB,Passing,3.0,P.Mahomes,KAN,SFO,16,SF @ KC,4,04:11,0
+Emeka Egbuka,WR,Passing,4.0,B.Mayfield,TAM,ATL,16,TB @ ATL,1,07:22,1
+Sean Tucker,RB,Rushing,3.0,,TAM,ATL,16,TB @ ATL,2,01:08,0
+Ashton Jeanty,RB,Rushing,7.0,,LVR,TEN,16,TEN @ LV,2,11:39,1
+Tony Pollard,RB,Rushing,1.0,,TEN,LVR,16,TEN @ LV,4,04:41,0
 Kirk Cousins,QB,Rushing,1.0,,MIN,WAS,16,WAS @ MIN,1,07:34,1
 Jacory Croskey-Merritt,RB,Rushing,1.0,,WAS,MIN,16,WAS @ MIN,3,10:50,0
 Antonio Williams,WR,Passing,22.0,J.Daniels,WAS,MIN,16,WAS @ MIN,4,06:32,0
