@@ -6358,13 +6358,13 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,16.0,ca8982dccb6c3ae01525800317287f02,IND,CIN,Tyler Warren,rec_yds,44.5,-114,-110.0,FanDuel,BetRivers
 2026,16.0,ca8982dccb6c3ae01525800317287f02,IND,CIN,Will Mallory,any_td,0.5,2700,,FanDuel,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Amon-Ra St. Brown,any_td,0.5,-105,,FanDuel,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Amon-Ra St. Brown,rec,6.5,117,-141,BetOnline.ag,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Amon-Ra St. Brown,rec_yds,67.5,-111,-113,BetOnline.ag,FanDuel
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Amon-Ra St. Brown,rec,6.5,117,-141.0,BetOnline.ag,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Amon-Ra St. Brown,rec_yds,67.5,-111,-113.0,BetOnline.ag,FanDuel
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Brock Wright,any_td,0.5,1150,,BetMGM,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,any_td,0.5,150,,FanDuel,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rec,1.5,112,-128,FanDuel,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rec_yds,8.5,-114,-110,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rush_yds,44.5,-113,-113,FanDuel,FanDuel
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rec,1.5,112,-128.0,FanDuel,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rec_yds,8.5,-114,-110.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Cam Skattebo,rush_yds,44.5,-113,-113.0,FanDuel,FanDuel
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Chris Manhertz,any_td,0.5,4000,,FanDuel,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,DeAndre Carter,any_td,0.5,5000,,BetRivers,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Detroit Lions D/ST,any_td,0.5,525,,BetMGM,
@@ -6372,50 +6372,50 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Devin Singletary,any_td,0.5,2500,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaac TeSlaa,any_td,0.5,350,,BetRivers,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaiah Likely,any_td,0.5,160,,BetMGM,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaiah Likely,rec,4.5,-135,130,BetMGM,BetOnline.ag
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaiah Likely,rec_yds,54.5,-111,-118,BetMGM,BetRivers
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaiah Likely,rec,4.5,-135,130.0,BetMGM,BetOnline.ag
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isaiah Likely,rec_yds,54.5,-111,-118.0,BetMGM,BetRivers
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Isiah Pacheco,any_td,0.5,750,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,any_td,0.5,650,,FanDuel,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,pass_td,1.5,136,-167,FanDuel,BetOnline.ag
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,pass_yds,224.5,-111,-113,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,rush_yds,13.5,-106,-113,DraftKings,FanDuel
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,pass_td,1.5,136,-167.0,FanDuel,BetOnline.ag
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,pass_yds,224.5,-111,-113.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,J.J. McCarthy,rush_yds,13.5,-106,-113.0,DraftKings,FanDuel
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jacob Saylors,any_td,0.5,1100,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,any_td,0.5,-330,,FanDuel,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rec,4.5,111,-135,DraftKings,BetMGM
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rec_yds,36.5,-111,-113,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rush_yds,103.5,-113,-111,FanDuel,BetOnline.ag
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rec,4.5,111,-135.0,DraftKings,BetMGM
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rec_yds,36.5,-111,-113.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jahmyr Gibbs,rush_yds,103.5,-113,-111.0,FanDuel,BetOnline.ag
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jalin Hyatt,any_td,0.5,1150,,BetMGM,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jalin Hyatt,rec,0.5,-125,106,BetMGM,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jalin Hyatt,rec_yds,4.5,-102,-115,FanDuel,BetMGM
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jalin Hyatt,rec,0.5,-125,106.0,BetMGM,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jalin Hyatt,rec_yds,4.5,-102,-115.0,FanDuel,BetMGM
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameis Winston,any_td,0.5,300,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameson Williams,any_td,0.5,145,,BetMGM,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameson Williams,rec,4.5,108,-114,BetRivers,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameson Williams,rec_yds,70.5,-111,-114,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameson Williams,rec,4.5,108,-114.0,BetRivers,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jameson Williams,rec_yds,70.5,-111,-114.0,DraftKings,DraftKings
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,any_td,0.5,1000,,DraftKings,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,pass_td,2.5,165,-185,BetRivers,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,pass_yds,258.5,-111,-113,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,rush_yds,3.5,-110,-111,BetRivers,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,pass_td,2.5,165,-185.0,BetRivers,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,pass_yds,258.5,-111,-113.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Jared Goff,rush_yds,3.5,-110,-111.0,BetRivers,DraftKings
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malachi Fields,any_td,0.5,425,,DraftKings,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malachi Fields,rec,2.5,-119,-102,DraftKings,FanDuel
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malachi Fields,rec_yds,35.5,-114,-110,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malachi Fields,rec,2.5,-119,-102.0,DraftKings,FanDuel
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malachi Fields,rec_yds,35.5,-114,-110.0,DraftKings,DraftKings
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malik Nabers,any_td,0.5,165,,DraftKings,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malik Nabers,rec,5.5,-152,120,DraftKings,BetMGM
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malik Nabers,rec_yds,75.5,-110,-114,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malik Nabers,rec,5.5,-152,120.0,DraftKings,BetMGM
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Malik Nabers,rec_yds,75.5,-110,-114.0,DraftKings,DraftKings
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,New York Giants D/ST,any_td,0.5,775,,BetMGM,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,New York Giants Defense,any_td,0.5,750,,FanDuel,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Patrick Ricard,any_td,0.5,3500,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sam LaPorta,any_td,0.5,130,,DraftKings,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sam LaPorta,rec,4.5,-102,-125,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sam LaPorta,rec_yds,46.5,-111,-113,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sam LaPorta,rec,4.5,-102,-125.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sam LaPorta,rec_yds,46.5,-111,-113.0,DraftKings,DraftKings
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Sione Vaki,any_td,0.5,750,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tay Martin,any_td,0.5,2200,,FanDuel,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Theo Johnson,any_td,0.5,1800,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Thomas Fidone,any_td,0.5,2000,,DraftKings,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyler Conklin,any_td,0.5,1150,,BetRivers,
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,any_td,0.5,400,,FanDuel,
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rec,1.5,-103,-114,BetRivers,BetOnline.ag
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rec_yds,9.5,-114,-110,DraftKings,DraftKings
-2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rush_yds,22.5,-113,-113,FanDuel,FanDuel
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rec,1.5,-103,-114.0,BetRivers,BetOnline.ag
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rec_yds,9.5,-114,-110.0,DraftKings,DraftKings
+2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Tyrone Tracy Jr.,rush_yds,22.5,-113,-113.0,FanDuel,FanDuel
 2026,16.0,ca92c191ebf7361ea56f9bbc09a5f51b,DET,NYG,Xavier Gipson,any_td,0.5,1700,,FanDuel,
 2026,16.0,cf5cefa5556bcd0156bd394171ef6c8e,MIN,WAS,Aaron Jones,any_td,0.5,170,,BetMGM,
 2026,16.0,cf5cefa5556bcd0156bd394171ef6c8e,MIN,WAS,Aaron Jones,rec,2.5,105,-125.0,Bovada,BetMGM
