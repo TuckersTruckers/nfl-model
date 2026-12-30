@@ -1,61 +1,70 @@
 event,commence,home,away,player,stat,line,over_odds,under_odds,book_over,book_under,books,home_code,away_code,week,season
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,any_td,0.5,-330,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,any_td,0.5,-105,,FanDuel,,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,any_td,0.5,145,,BetMGM,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,any_td,0.5,130,,DraftKings,,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,any_td,0.5,150,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,any_td,0.5,160,,BetMGM,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,any_td,0.5,165,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameis Winston,any_td,0.5,300,,DraftKings,,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaac TeSlaa,any_td,0.5,350,,BetRivers,,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,any_td,0.5,400,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,any_td,0.5,425,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Detroit Lions D/ST,any_td,0.5,525,,BetMGM,,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,any_td,0.5,650,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,New York Giants D/ST,any_td,0.5,775,,BetMGM,,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sione Vaki,any_td,0.5,750,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Brock Wright,any_td,0.5,1150,,BetMGM,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isiah Pacheco,any_td,0.5,750,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyler Conklin,any_td,0.5,1150,,BetRivers,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,any_td,0.5,1000,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,any_td,0.5,1150,,BetMGM,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jacob Saylors,any_td,0.5,1100,,DraftKings,,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Xavier Gipson,any_td,0.5,1700,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Theo Johnson,any_td,0.5,1800,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tay Martin,any_td,0.5,2200,,FanDuel,,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Thomas Fidone,any_td,0.5,2000,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Devin Singletary,any_td,0.5,2500,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Chris Manhertz,any_td,0.5,4000,,FanDuel,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Patrick Ricard,any_td,0.5,3500,,DraftKings,,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_td,2.5,165,-185,BetRivers,DraftKings,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_td,1.5,136,-167,FanDuel,BetOnline.ag,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,pass_yds,258.5,-111,-113,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,pass_yds,224.5,-111,-113,DraftKings,DraftKings,4,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,rec_yds,75.5,-110,-114,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,rec_yds,70.5,-111,-114,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,rec_yds,67.5,-111,-113,BetOnline.ag,FanDuel,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,rec_yds,54.5,-111,-118,BetMGM,BetRivers,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,rec_yds,46.5,-111,-113,DraftKings,DraftKings,4,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rec_yds,36.5,-111,-113,DraftKings,DraftKings,4,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,rec_yds,35.5,-114,-110,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rec_yds,9.5,-114,-110,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rec_yds,8.5,-114,-110,DraftKings,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,rec_yds,4.5,-102,-115,FanDuel,BetMGM,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Amon-Ra St. Brown,rec,6.5,117,-141,BetOnline.ag,DraftKings,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malik Nabers,rec,5.5,-152,120,DraftKings,BetMGM,4,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Isaiah Likely,rec,4.5,-135,130,BetMGM,BetOnline.ag,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jameson Williams,rec,4.5,108,-114,BetRivers,DraftKings,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Sam LaPorta,rec,4.5,-102,-125,DraftKings,DraftKings,5,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rec,4.5,111,-135,DraftKings,BetMGM,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Malachi Fields,rec,2.5,-119,-102,DraftKings,FanDuel,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rec,1.5,-103,-114,BetRivers,BetOnline.ag,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rec,1.5,112,-128,FanDuel,DraftKings,6,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jalin Hyatt,rec,0.5,-125,106,BetMGM,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jahmyr Gibbs,rush_yds,103.5,-113,-111,FanDuel,BetOnline.ag,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Cam Skattebo,rush_yds,44.5,-113,-113,FanDuel,FanDuel,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Tyrone Tracy Jr.,rush_yds,22.5,-113,-113,FanDuel,FanDuel,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,J.J. McCarthy,rush_yds,13.5,-106,-113,DraftKings,FanDuel,4,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Jared Goff,rush_yds,3.5,-110,-111,BetRivers,DraftKings,3,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,New York Giants Defense,any_td,0.5,750,,FanDuel,,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,Detroit Lions Defense,any_td,0.5,950,,FanDuel,,2,DET,NYG,16,2026
-ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DeAndre Carter,any_td,0.5,5000,,BetRivers,,1,DET,NYG,16,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Marr Chase,any_td,0.5,-145,,BetMGM,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Chase Brown,any_td,0.5,-118,,BetMGM,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Tee Higgins,any_td,0.5,105,,BetMGM,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Derrick Henry,any_td,0.5,120,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Samaje Perine,any_td,0.5,125,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Zay Flowers,any_td,0.5,200,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Justice Hill,any_td,0.5,210,,BetMGM,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Kobi Lane,any_td,0.5,285,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mike Gesicki,any_td,0.5,300,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mark Andrews,any_td,0.5,380,,FanDuel,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Andrei Iosivas,any_td,0.5,390,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Joe Burrow,any_td,0.5,500,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Cincinnati Bengals D/ST,any_td,0.5,425,,DraftKings,,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jack Endries,any_td,0.5,550,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Drew Sample,any_td,0.5,650,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Matthew Hibner,any_td,0.5,900,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Dohnte Meyers,any_td,0.5,850,,FanDuel,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jacoby Brissett,any_td,0.5,950,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Baltimore Ravens D/ST,any_td,0.5,850,,BetMGM,,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Elijah Sarratt,any_td,0.5,1200,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Josh Cuevas,any_td,0.5,1200,,BetRivers,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Devin Duvernay,any_td,0.5,1700,,BetRivers,,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Colbie Young,any_td,0.5,1900,,FanDuel,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Tahj Brooks,any_td,0.5,1900,,DraftKings,,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Rasheen Ali,any_td,0.5,3000,,FanDuel,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Nick Vannett,any_td,0.5,3000,,BetMGM,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Cam Grandy,any_td,0.5,3000,,DraftKings,,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Adam Randall,any_td,0.5,3500,,DraftKings,,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Joe Burrow,pass_td,2.5,-111,-103,BetMGM,DraftKings,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jacoby Brissett,pass_td,1.5,140,-165,FanDuel,BetRivers,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Joe Burrow,pass_yds,283.5,-111,-113,DraftKings,DraftKings,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jacoby Brissett,pass_yds,235.5,-112,-115,BetOnline.ag,BetOnline.ag,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Marr Chase,rec_yds,89.5,-110,-114,DraftKings,DraftKings,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Zay Flowers,rec_yds,76.5,-110,-114,DraftKings,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Tee Higgins,rec_yds,70.5,-113,-111,DraftKings,DraftKings,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Kobi Lane,rec_yds,48.5,-111,-113,DraftKings,DraftKings,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mark Andrews,rec_yds,26.5,-108,-115,BetRivers,DraftKings,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Chase Brown,rec_yds,19.5,-114,-110,DraftKings,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Justice Hill,rec_yds,19.5,-111,-112,DraftKings,BetRivers,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mike Gesicki,rec_yds,18.5,103,-106,BetOnline.ag,BetRivers,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Matthew Hibner,rec_yds,13.5,-107,-114,DraftKings,FanDuel,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Andrei Iosivas,rec_yds,10.5,-114,-107,FanDuel,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jack Endries,rec_yds,9.5,-116,-108,DraftKings,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Derrick Henry,rec_yds,8.5,-114,-114,FanDuel,FanDuel,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Drew Sample,rec_yds,7.5,-115,-106,DraftKings,BetOnline.ag,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Samaje Perine,rec_yds,7.5,-114,-110,DraftKings,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Marr Chase,rec,7.5,115,-142,BetMGM,DraftKings,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Zay Flowers,rec,5.5,-125,107,BetRivers,DraftKings,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Tee Higgins,rec,4.5,-122,100,BetOnline.ag,BetMGM,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Ja'Kobi Lane,rec,3.5,-120,104,BetMGM,FanDuel,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mark Andrews,rec,3.5,123,-148,BetRivers,FanDuel,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Chase Brown,rec,3.5,130,-160,Bovada,BetMGM,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Justice Hill,rec,2.5,-125,112,BetMGM,FanDuel,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mike Gesicki,rec,1.5,-165,135,BetMGM,DraftKings,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Matthew Hibner,rec,1.5,-133,106,BetOnline.ag,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Samaje Perine,rec,1.5,120,-138,BetRivers,DraftKings,6,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Drew Sample,rec,1.5,115,-135,DraftKings,BetMGM,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jack Endries,rec,1.5,116,-130,DraftKings,FanDuel,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Derrick Henry,rec,1.5,121,-140,DraftKings,FanDuel,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Andrei Iosivas,rec,1.5,168,-208,FanDuel,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Chase Brown,rush_yds,45.5,-114,-114,FanDuel,FanDuel,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Derrick Henry,rush_yds,43.5,-114,-114,BetOnline.ag,BetOnline.ag,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Justice Hill,rush_yds,38.5,-114,-110,FanDuel,DraftKings,4,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Samaje Perine,rush_yds,34.5,-114,-111,FanDuel,BetMGM,3,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Jacoby Brissett,rush_yds,7.5,-102,-120,BetOnline.ag,BetMGM,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Joe Burrow,rush_yds,7.5,-108,-109,FanDuel,DraftKings,5,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Cincinnati Bengals Defense,any_td,0.5,500,,FanDuel,,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Baltimore Ravens Defense,any_td,0.5,725,,Bovada,,2,CIN,BAL,17,2026
+be268ce293cf4fad1c0c867a3ca4c257,2027-01-01T01:16:00Z,Cincinnati Bengals,Baltimore Ravens,Mitchell Tinsley,any_td,0.5,1100,,BetOnline.ag,,2,CIN,BAL,17,2026

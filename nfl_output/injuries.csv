@@ -161,6 +161,7 @@ week,team,player,pos,status,injury
 16,NYG,Roy Robertson-Harris,DL,Out,Injured reserve
 16,JAX,Eric Murray,DB,Out,Injured reserve
 16,GNB,Javon Hargrave,DL,Out,Injured reserve
+16,CLE,Maliek Collins,DL,Out,Injured reserve
 16,IND,Mo Alie-Cox,TE,Out,Injured reserve
 16,CAR,Taylor Moton,OL,Out,Injured reserve
 16,ARI,Kendrick Bourne,WR,Out,Injured reserve
@@ -170,6 +171,7 @@ week,team,player,pos,status,injury
 16,MIN,Jamal Adams,LB,Out,Injured reserve
 16,BAL,Ethan Pocic,OL,Out,Injured reserve
 16,BAL,Trey Hendrickson,LB,Out,Injured reserve
+16,WAS,Deatrich Wise,DL,Out,Injured reserve
 16,IND,Grover Stewart,DL,Out,Injured reserve
 16,WAS,Jeremy McNichols,RB,Out,Injured reserve
 16,LAR,Poona Ford,DL,Out,Injured reserve
@@ -180,6 +182,7 @@ week,team,player,pos,status,injury
 16,ATL,Da'Shawn Hand,DL,Out,Injured reserve
 16,DET,Avonte Maddox,DB,Out,Injured reserve
 16,NYG,Braxton Berrios,WR,Out,Injured reserve
+16,JAX,Dennis Gardeck,LB,Out,Injured reserve
 16,CIN,Tanner Hudson,TE,Out,Injured reserve
 16,JAX,Matt Dickerson,DL,Out,Injured reserve
 16,NYG,Tremaine Edmunds,LB,Out,Injured reserve
@@ -295,6 +298,8 @@ week,team,player,pos,status,injury
 16,KAN,Tyquan Thornton,WR,Out,Injured reserve
 16,CLE,Damarri Mathis,DB,Out,Injured reserve
 16,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
+16,TEN,Alontae Taylor,DB,Out,Injured reserve
+16,MIA,Malik Willis,QB,Out,Injured reserve
 16,PHI,Dontayvion Wicks,WR,Out,Injured reserve
 16,IND,Will Mallory,TE,Out,Injured reserve
 16,GNB,Karl Brooks,DL,Out,Injured reserve
@@ -345,6 +350,7 @@ week,team,player,pos,status,injury
 16,SFO,Malik Mustapha,DB,Out,Injured reserve
 16,ATL,JD Bertrand,LB,Out,Injured reserve
 16,IND,Jaylon Carlies,LB,Out,Injured reserve
+16,MIA,Jaylin Simpson,DB,Out,Injured reserve
 16,PIT,Logan Lee,DL,Out,Injured reserve
 16,WAS,Javontae Jean-Baptiste,LB,Out,Injured reserve
 16,HOU,Solomon Byrd,DL,Out,Injured reserve
@@ -358,6 +364,7 @@ week,team,player,pos,status,injury
 16,NYG,Rico Payton,DB,Out,Injured reserve
 16,NOR,Mason Tipton,WR,Out,Injured reserve
 16,PIT,Cole Burgess,WR,Out,Injured reserve
+16,TEN,David Martin-Robinson,TE,Out,Injured reserve
 16,LVR,Chigozie Anusiem,DB,Out,Injured reserve
 16,MIN,Bo Richter,LB,Out,Injured reserve
 16,LVR,Jackson Powers-Johnson,OL,Out,Injured reserve
@@ -368,6 +375,7 @@ week,team,player,pos,status,injury
 16,DEN,Jonah Elliss,LB,Out,Injured reserve
 16,CIN,Erick All,TE,Out,Injured reserve
 16,KAN,Jared Wiley,TE,Out,Injured reserve
+16,PHI,Jeremiah Trotter Jr.,LB,Out,Injured reserve
 16,LAR,Dylan McMahon,OL,Out,Injured reserve
 16,LVR,Brennan Jackson,LB,Out,Injured reserve
 16,ATL,Michael Jerrell,OL,Out,Injured reserve
@@ -404,6 +412,7 @@ week,team,player,pos,status,injury
 16,DEN,Caleb Lohner,TE,Out,Injured reserve
 16,NOR,Moliki Matavao,TE,Out,Injured reserve
 16,MIA,Zeek Biggers,DL,Out,Injured reserve
+16,ARI,Jared Harrison-Hunte,DL,Out,Injured reserve
 16,WAS,Ale Kaho,LB,Out,Injured reserve
 16,KAN,Ethan Downs,LB,Out,Injured reserve
 16,JAX,BJ Green II,DL,Out,Injured reserve
