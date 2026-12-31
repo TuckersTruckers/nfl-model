@@ -1,491 +1,388 @@
 week,team,player,pos,status,injury
-16,ARI,Andrew Wingard,S,Questionable,Elbow
-16,ARI,Kedon Slovis,QB,Out,Chest
-16,ARI,Ke'Shawn Williams,WR,Questionable,Knee
-16,ARI,Karson Sharar,LB,Out,Concussion
-16,ARI,Wydett Williams Jr.,S,Questionable,Knee
-16,ATL,C.J. Henderson,CB,Questionable,Ankle
-16,ATL,Drake London,WR,Out,Concussion
-16,ATL,Bijan Robinson,RB,Out,Knee
-16,ATL,Billy Bowman Jr.,CB,Out,Hamstring
-16,BAL,Marlon Humphrey,CB,Questionable,Concussion
-16,BAL,Jaylinn Hawkins,S,Out,Back
-16,BAL,Kyle Hamilton,S,Questionable,Groin
-16,BAL,Nate Wiggins,CB,Doubtful,Concussion
-16,BAL,Bilhal Kone,CB,Questionable,Quadricep
-16,BAL,Keondre Jackson,S,Questionable,Foot
-16,BAL,Keyon Martin,CB,Questionable,Concussion
-16,BAL,Mike Green,LB,Out,Foot
-16,BUF,Greg Gaines,DT,Out,Ankle
-16,BUF,Greg Rousseau,LB,Questionable,Knee
-16,BUF,Landon Jackson,DE,Out,Concussion
-16,BUF,Keleki Latu,TE,Out,Thumb
-16,BUF,Zane Durant,DE,Out,Neck
-16,CAR,Darren Waller,TE,Doubtful,Knee
-16,CAR,Jaycee Horn,CB,Questionable,Quadricep
-16,CAR,Patrick Jones II,LB,Out,Ankle
-16,CAR,Ikem Ekwonu,T,Questionable,Knee
-16,CAR,Jalen Coker,WR,Questionable,Quadricep
-16,CHI,Buddy Johnson,LB,Out,Hamstring
-16,CHI,Elijah Hicks,S,Out,Toe
-16,CHI,Kyler Gordon,CB,Out,Hamstring
-16,CHI,Coby Bryant,S,Questionable,Knee
-16,CHI,Zavier Scott,RB,Questionable,Thumb
-16,CHI,Clark Phillips III,CB,Out,Knee
-16,CHI,Dillon Thieneman,S,Questionable,Concussion
-16,CIN,Jonathan Allen,DT,Questionable,Not injury related - resting player
-16,CIN,Oren Burks,LB,Questionable,Groin
-16,CIN,Kyle Dugger,S,Out,Ankle
-16,CIN,Chase Brown,RB,Questionable,Ankle
-16,CIN,Swayze Bozeman,LB,Out,Neck
-16,CIN,Cedric Johnson,DE,Out,Shoulder
-16,CIN,Colbie Young,WR,Questionable,Ribs
-16,CLE,Tytus Howard,T,Questionable,Knee
-16,CLE,Tyson Campbell,CB,Out,Knee
-16,CLE,Mike Hall Jr.,DT,Out,Concussion
-16,DAL,Tyler Goodson,RB,Questionable,Knee
-16,DAL,Otito Ogbonnia,DE,Questionable,Ankle
-16,DAL,Camden Brown,WR,Out,Collarbone
-16,DEN,Alex Singleton,LB,Out,Ankle
-16,DEN,Mike McGlinchey,T,Questionable,Ankle
-16,DEN,Malcolm Roach,DT,Questionable,Illness
-16,DEN,Jonathon Cooper,LB,Out,Ankle
-16,DET,Amon-Ra St. Brown,WR,Questionable,Ribs
-16,DET,Isiah Pacheco,RB,Questionable,Ankle
-16,DET,Devin Cochran,T,Questionable,Knee
-16,DET,Trevor Nowaske,LB,Questionable,Illness
-16,DET,Tyler Lacy,DE,Questionable,Shoulder
-16,DET,Giovanni Manu,T,Out,Achilles
-16,DET,Thomas Harper,S,Out,Ankle
-16,DET,Blake Miller,T,Out,Knee
-16,GNB,Kamal Hadden,CB,Out,Hamstring
-16,GNB,Collin Oliver,LB,Out,Calf
-16,GNB,Warren Brinson,DT,Questionable,Groin
-16,GNB,Brandon Cisse,CB,Out,Ankle
-16,HOU,Tommy Togiai,DT,Out,Hip
-16,HOU,Ed Ingram,G,Out,Ankle
-16,HOU,Henry To'oTo'o,LB,Out,Hand
-16,HOU,Tank Dell,WR,Questionable,Abdomen
-16,HOU,Marlin Klein,TE,Out,Concussion
-16,IND,Justin Walley,CB,Out,Concussion
-16,JAX,Daniel Faalele,G,Questionable,Ankle
-16,JAX,LeQuint Allen Jr.,RB,Out,Shoulder
-16,JAX,Travis Hunter,CB,Questionable,Thumb
-16,JAX,Zach Durfee,DE,Out,Oblique
-16,KAN,Creed Humphrey,C,Questionable,Knee
-16,KAN,Felix Anudike-Uzomah,DE,Out,Elbow
-16,KAN,Omarr Norman-Lott,DT,Out,Knee
-16,LAR,Davante Adams,WR,Out,Hamstring
-16,LAR,Myles Garrett,LB,Questionable,Knee
-16,LAR,Omar Speights,LB,Out,Knee
-16,LAC,David Njoku,TE,Questionable,Foot
-16,LAC,Daiyan Henley,LB,Out,Knee
-16,LAC,Kimani Vidal,RB,Questionable,Knee
-16,LAC,R.J. Mickens,S,Questionable,Shin
-16,LAC,Tre Harris,WR,Out,Back
-16,LAC,Isaiah World,T,Out,Knee
-16,LVR,Maxx Crosby,DE,Questionable,Shoulder
-16,LVR,Jeremy Chinn,S,Out,Back
-16,LVR,Michael Mayer,TE,Out,Knee
-16,MIA,Jalen Reagor,WR,Out,Groin
-16,MIA,Zayne Anderson,S,Out,Neck
-16,MIA,Julius Brents,CB,Questionable,Knee
-16,MIA,Jonah Savaiinaea,G,Out,Ankle
-16,MIA,Trey Moore,LB,Questionable,Ankle
-16,MIN,Kyle Van Noy,LB,Out,Hamstring
-16,MIN,Josh Oliver,TE,Out,Biceps
-16,MIN,James Pierre,CB,Questionable,Concussion
-16,NWE,Reggie Gilliam,FB,Out,Wrist
-16,NWE,Rhamondre Stevenson,RB,Questionable,Knee
-16,NWE,Tommy DeVito,QB,Questionable,Chest
-16,NWE,Christian Gonzalez,CB,Questionable,Illness
-16,NWE,Drake Maye,QB,Out,Fibula
-16,NWE,TreVeyon Henderson,RB,Out,Illness
-16,NOR,Anfernee Jennings,LB,Out,Hamstring
-16,NOR,Martin Emerson,CB,Out,Shin
-16,NOR,Vernon Broughton,DT,Questionable,Illness
-16,NOR,Tyler Shough,QB,Out,Shoulder
-16,NOR,Barion Brown,WR,Out,Knee
-16,NYG,Jon Runyan,G,Out,Knee
-16,NYG,Darnell Mooney,WR,Out,Knee
-16,NYG,Paulson Adebo,CB,Out,Shoulder
-16,NYG,Deonte Banks,CB,Out,Concussion
-16,NYJ,Dylan Parham,G,Doubtful,Knee
-16,NYJ,Jeremy Ruckert,TE,Questionable,Elbow
-16,NYJ,Tyler Baron,DE,Out,Knee
-16,NYJ,David Bailey,DE,Questionable,Hamstring
-16,NYJ,Anez Cooper,G,Out,Shoulder
-16,PHI,Jonathan Jones,CB,Questionable,Ankle
-16,PHI,Saquon Barkley,RB,Out,Neck
-16,PHI,Riq Woolen,CB,Out,Quadricep
-16,PHI,Jalen Carter,DT,Questionable,Neck
-16,PHI,Byron Young,DT,Out,Pectoral
-16,PHI,Kelee Ringo,CB,Questionable,Hamstring
-16,PHI,Joe Milton III,QB,Out,Ankle
-16,PHI,Will Shipley,RB,Out,Abdomen
-16,PHI,Darius Cooper,WR,Out,Knee
-16,PIT,Mason Rudolph,QB,Out,Hamstring
-16,PIT,Sean Murphy-Bunting,CB,Out,Quadricep
-16,PIT,Pat Freiermuth,TE,Out,Knee
-16,PIT,Mason McCormick,G,Out,Ankle
-16,PIT,Donte Kent,CB,Out,Knee
-16,SEA,Josh Jobe,CB,Out,Knee
-16,SEA,Irvin Charles,WR,Questionable,Ribs
-16,SEA,Zach Charbonnet,RB,Out,Concussion
-16,SEA,Julian Neal,CB,Out,Hamstring
-16,SFO,Mike Evans,WR,Out,Achilles
-16,SFO,Dre Greenlaw,LB,Questionable,Neck
-16,SFO,Deebo Samuel Sr.,WR,Out,Shoulder
-16,SFO,Deommodore Lenoir,CB,Out,Knee
-16,SFO,Dominick Puni,G,Out,Knee
-16,SFO,Isaac Guerendo,RB,Questionable,Pectoral
-16,TAM,Alex Anzalone,LB,Questionable,Ankle
-16,TAM,Justin Skule,T,Questionable,Calf
-16,TAM,Antoine Winfield Jr.,S,Out,Ankle
-16,TAM,Bucky Irving,RB,Out,Ankle
-16,TEN,John Franklin-Myers,DE,Out,Concussion
-16,TEN,Tommy Townsend,P,Questionable,Achilles
-16,TEN,Truman Jones,DE,Out,Hamstring
-16,TEN,James Williams,LB,Questionable,Hamstring
-16,TEN,Carnell Tate,WR,Out,Ankle
-16,WAS,Frankie Luvu,LB,Questionable,Ankle
-16,WAS,Charles Omenihu,DE,Out,Calf
-16,WAS,Treylon Burks,WR,Out,Quadricep
-16,WAS,Quan Martin,S,Out,Groin
-16,BAL,John Jenkins,DL,Out,Injured reserve
-16,CLE,Michael Burton,RB,Out,Injured reserve
-16,MIA,Bradley Pinion,P,Out,Injured reserve
-16,LAC,Denzel Perryman,LB,Out,Injured reserve
-16,HOU,Mario Edwards,DL,Out,Injured reserve
-16,WAS,Laremy Tunsil,OL,Out,Injured reserve
-16,NYG,Roy Robertson-Harris,DL,Out,Injured reserve
-16,JAX,Eric Murray,DB,Out,Injured reserve
-16,GNB,Javon Hargrave,DL,Out,Injured reserve
-16,CLE,Maliek Collins,DL,Out,Injured reserve
-16,IND,Mo Alie-Cox,TE,Out,Injured reserve
-16,CAR,Taylor Moton,OL,Out,Injured reserve
-16,ARI,Kendrick Bourne,WR,Out,Injured reserve
-16,CLE,Deshaun Watson,QB,Out,Injured reserve
-16,ARI,James Conner,RB,Out,Injured reserve
-16,ATL,Storm Norton,OL,Out,Injured reserve
-16,MIN,Jamal Adams,LB,Out,Injured reserve
-16,BAL,Ethan Pocic,OL,Out,Injured reserve
-16,BAL,Trey Hendrickson,LB,Out,Injured reserve
-16,WAS,Deatrich Wise,DL,Out,Injured reserve
-16,IND,Grover Stewart,DL,Out,Injured reserve
-16,WAS,Jeremy McNichols,RB,Out,Injured reserve
-16,LAR,Poona Ford,DL,Out,Injured reserve
-16,PIT,DeShon Elliott,DB,Out,Injured reserve
-16,MIA,Zach Sieler,DL,Out,Injured reserve
-16,CHI,Kentavius Street,DL,Out,Injured reserve
-16,WAS,Daron Payne,DL,Out,Injured reserve
-16,ATL,Da'Shawn Hand,DL,Out,Injured reserve
-16,DET,Avonte Maddox,DB,Out,Injured reserve
-16,NYG,Braxton Berrios,WR,Out,Injured reserve
-16,JAX,Dennis Gardeck,LB,Out,Injured reserve
-16,CIN,Tanner Hudson,TE,Out,Injured reserve
-16,JAX,Matt Dickerson,DL,Out,Injured reserve
-16,NYG,Tremaine Edmunds,LB,Out,Injured reserve
-16,TAM,Vita Vea,DL,Out,Injured reserve
-16,SFO,Christian Kirk,WR,Out,Injured reserve
-16,MIA,Ronnie Harrison,LB,Out,Injured reserve
-16,BAL,Lamar Jackson,QB,Out,Injured reserve
-16,BAL,Durham Smythe,TE,Out,Injured reserve
-16,PIT,Sebastian Joseph-Day,DL,Out,Injured reserve
-16,NWE,Harold Landry III,LB,Out,Injured reserve
-16,HOU,E.J. Speed,LB,Out,Injured reserve
-16,CHI,Stephen Carlson,TE,Out,Injured reserve
-16,IND,D.J. Montgomery,WR,Out,Injured reserve
-16,JAX,Sam Mustipher,OL,Out,Injured reserve
-16,LAC,Alec Ingold,RB,Out,Injured reserve
-16,HOU,Azeez Al-Shaair,LB,Out,Injured reserve
-16,ARI,Hjalte Froholdt,OL,Out,Injured reserve
-16,MIN,Andrew Van Ginkel,LB,Out,Injured reserve
-16,ARI,Gardner Minshew,QB,Out,Injured reserve
-16,CHI,Devin Bush,LB,Out,Injured reserve
-16,DET,Tom Kennedy,WR,Out,Injured reserve
-16,PIT,Travis Homer,RB,Out,Injured reserve
-16,ARI,L.J. Collier,DL,Out,Injured reserve
-16,NYG,Gunner Olszewski,WR,Out,Injured reserve
-16,WAS,Terry McLaurin,WR,Out,Injured reserve
-16,NWE,A.J. Brown,WR,Out,Injured reserve
-16,HOU,David Montgomery,RB,Out,Injured reserve
-16,DEN,Michael Deiter,OL,Out,Injured reserve
-16,SEA,Drew Lock,QB,Out,Injured reserve
-16,NYG,Brian Burns,LB,Out,Injured reserve
-16,DET,Joe Bachie,LB,Out,Injured reserve
-16,BAL,Tyler Huntley,QB,Out,Injured reserve
-16,LAR,Bill Murray,OL,Out,Injured reserve
-16,NWE,Mike Onwenu,OL,Out,Injured reserve
-16,BAL,Danny Pinter,OL,Out,Injured reserve
-16,PHI,Jonathan Greenard,LB,Out,Injured reserve
-16,SFO,Colton McKivitz,OL,Out,Injured reserve
-16,WAS,Javon Kinlaw,DL,Out,Injured reserve
-16,JAX,DaVon Hamilton,DL,Out,Injured reserve
-16,DET,Ben Bartch,OL,Out,Injured reserve
-16,CHI,Cole Kmet,TE,Out,Injured reserve
-16,DAL,Matt Hennessy,OL,Out,Injured reserve
-16,CAR,Isaiah Simmons,DB,Out,Injured reserve
-16,LAC,Tyler Biadasz,OL,Out,Injured reserve
-16,PHI,Jalen Hurts,QB,Out,Injured reserve
-16,PIT,Jack Driscoll,OL,Out,Injured reserve
-16,TAM,Tristan Wirfs,OL,Out,Injured reserve
-16,PHI,Zack Baun,LB,Out,Injured reserve
-16,CHI,Dayo Odeyingbo,DL,Out,Injured reserve
-16,BAL,Rashod Bateman,WR,Out,Exempt list
-16,NYJ,Jordan Meredith,OL,Out,Injured reserve
-16,NOR,Dillon Radunz,OL,Out,Injured reserve
-16,WAS,Dyami Brown,WR,Out,Injured reserve
-16,CHI,Tony Fields II,LB,Out,Injured reserve
-16,SFO,Darrick Forrest,DB,Out,Injured reserve
-16,JAX,Cole Van Lanen,OL,Out,Injured reserve
-16,CAR,Feleipe Franks,TE,Out,Injured reserve
-16,PIT,Ben Skowronek,WR,Out,Injured reserve
-16,DET,Penei Sewell,OL,Out,Injured reserve
-16,CLE,Jeremiah Owusu-Koramoah,LB,Out,Injured reserve
-16,TAM,Kenny Gainwell,RB,Out,Injured reserve
-16,CLE,Teven Jenkins,OL,Out,Injured reserve
-16,CAR,Brady Christensen,OL,Out,Injured reserve
-16,JAX,Walker Little,OL,Out,Injured reserve
-16,NYG,Chauncey Golston,DL,Out,Injured reserve
-16,ATL,Trey Sermon,RB,Out,Injured reserve
-16,BUF,Josh Palmer,WR,Out,Injured reserve
-16,ATL,Divine Deablo,LB,Out,Injured reserve
-16,NYG,Greg Newsome II,DB,Out,Injured reserve
-16,LAC,Rashawn Slater,OL,Out,Injured reserve
-16,LAC,Trey Lance,QB,Out,Injured reserve
-16,CHI,Nikola Kalinic,TE,Out,Injured reserve
-16,BUF,Dee Alford,DB,Out,Injured reserve
-16,MIA,Cole Turner,TE,Out,Injured reserve
-16,CHI,Braxton Jones,OL,Out,Injured reserve
-16,HOU,Dominique Robinson,DL,Out,Injured reserve
-16,SFO,Jake Tonges,TE,Out,Injured reserve
-16,CHI,Josh Blackwell,DB,Out,Injured reserve
-16,ARI,Joey Blount,DB,Out,Injured reserve
-16,IND,Sauce Gardner,DB,Out,Injured reserve
-16,LAR,Jaylen Watson,DB,Out,Injured reserve
-16,DET,Aidan Hutchinson,DL,Out,Injured reserve
-16,LAC,Trevor Penning,OL,Out,Injured reserve
-16,CLE,Alex Wright,DL,Out,Injured reserve
-16,ATL,Delarrin Turner-Yell,DB,Out,Injured reserve
-16,KAN,Matt Waletzko,OL,Out,Injured reserve
-16,DAL,DaRon Bland,DB,Out,Injured reserve
-16,NOR,Ty Chandler,RB,Out,Injured reserve
-16,ARI,Teagan Quitoriano,TE,Out,Injured reserve
-16,DET,Damone Clark,LB,Out,Injured reserve
-16,DET,Malcolm Rodriguez,LB,Out,Injured reserve
-16,DET,Cade Mays,OL,Out,Injured reserve
-16,DEN,Matt Henningsen,DL,Out,Injured reserve
-16,CIN,Ja'Sir Taylor,DB,Out,Injured reserve
-16,LAC,Deane Leonard,DB,Out,Injured reserve
-16,BAL,Skylar Thompson,QB,Out,Injured reserve
-16,CHI,Brittain Brown,RB,Out,Injured reserve
-16,CHI,Dallis Flowers,DB,Out,Injured reserve
-16,NYJ,Kingsley Jonathan,DL,Out,Injured reserve
-16,CHI,Nephi Sewell,LB,Out,Injured reserve
-16,DAL,Malik Davis,RB,Out,Injured reserve
-16,SFO,Sam Okuayinonu,DL,Out,Injured reserve
-16,HOU,Jacob Hummel,LB,Out,Injured reserve
-16,IND,Alec Pierce,WR,Out,Injured reserve
-16,ATL,DeAngelo Malone,LB,Out,Injured reserve
-16,GNB,Zach Bako-Bewele,OL,Out,Injured reserve
-16,WAS,Leo Chenal,LB,Out,Injured reserve
-16,SFO,Nick Zakelj,OL,Out,Injured reserve
-16,CLE,Kalia Davis,DL,Out,Injured reserve
-16,NYG,Calvin Austin III,WR,Out,Injured reserve
-16,DAL,Jake Ferguson,TE,Out,Injured reserve
-16,CAR,Akayleb Evans,DB,Out,Injured reserve
-16,KAN,Tyquan Thornton,WR,Out,Injured reserve
-16,CLE,Damarri Mathis,DB,Out,Injured reserve
-16,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
-16,TEN,Alontae Taylor,DB,Out,Injured reserve
-16,MIA,Malik Willis,QB,Out,Injured reserve
-16,PHI,Dontayvion Wicks,WR,Out,Injured reserve
-16,IND,Will Mallory,TE,Out,Injured reserve
-16,GNB,Karl Brooks,DL,Out,Injured reserve
-16,NYG,Jarrick Bernard-Converse,DB,Out,Injured reserve
-16,KAN,Ben VanSumeren,RB,Out,Injured reserve
-16,BAL,Tavius Robinson,LB,Out,Injured reserve
-16,ARI,Paris Johnson Jr.,OL,Out,Injured reserve
-16,ARI,Michael Wilson,WR,Out,Injured reserve
-16,NOR,Nick Saldiveri,OL,Out,Injured reserve
-16,GNB,Josh Whyle,TE,Out,Injured reserve
-16,BAL,Jovaughn Gwyn,OL,Out,Injured reserve
-16,ARI,Jalen Brooks,WR,Out,Injured reserve
-16,TEN,Kendell Brooks,DB,Out,Injured reserve
-16,NWE,Julian Hill,TE,Out,Injured reserve
-16,HOU,Ali Gaye,DL,Out,Injured reserve
-16,DAL,TJ Bass,OL,Out,Injured reserve
-16,DAL,Princeton Fant,TE,Out,Injured reserve
-16,SEA,Jake Bobo,WR,Out,Injured reserve
-16,SEA,Chris Stoll,LS,Out,Injured reserve
-16,NOR,Rejzohn Wright,DB,Out,Injured reserve
-16,SFO,Andrew Farmer II,LB,Out,Injured reserve
-16,LAR,Blake Grupe,K,Out,Injured reserve
-16,JAX,Anton Harrison,OL,Out,Injured reserve
-16,NOR,Bryan Bresee,DL,Out,Injured reserve
-16,GNB,Tucker Kraft,TE,Out,Injured reserve
-16,HOU,Dylan Horton,DL,Out,Injured reserve
-16,DET,Jack Campbell,LB,Out,Injured reserve
-16,SEA,Anthony Bradford,OL,Out,Injured reserve
-16,TEN,Tyjae Spears,RB,Out,Injured reserve
-16,MIA,De'Von Achane,RB,Out,Injured reserve
-16,LAR,Ethan Evans,P,Out,Injured reserve
-16,LAR,Davis Allen,TE,Out,Injured reserve
-16,LAR,Puka Nacua,WR,Out,Injured reserve
-16,LAR,Warren McClendon Jr.,OL,Out,Injured reserve
-16,PIT,Keeanu Benton,DL,Out,Injured reserve
-16,GNB,Luke Musgrave,TE,Out,Injured reserve
-16,GNB,Jayden Reed,WR,Out,Injured reserve
-16,NYJ,Blake Freeland,OL,Out,Injured reserve
-16,MIA,Chukwuebuka Godrick,OL,Out,Injured reserve
-16,PHI,Johnny Wilson,WR,Out,Injured reserve
-16,MIN,Nick Samac,OL,Out,Injured reserve
-16,PHI,Andre' Sam,DB,Out,Injured reserve
-16,NYJ,Braiden McGregor,LB,Out,Injured reserve
-16,SEA,George Holani,RB,Out,Injured reserve
-16,CAR,Xavier Legette,WR,Out,Injured reserve
-16,JAX,Jarrian Jones,DB,Out,Injured reserve
-16,WAS,Luke McCaffrey,WR,Out,Injured reserve
-16,SFO,Malik Mustapha,DB,Out,Injured reserve
-16,ATL,JD Bertrand,LB,Out,Injured reserve
-16,IND,Jaylon Carlies,LB,Out,Injured reserve
-16,MIA,Jaylin Simpson,DB,Out,Injured reserve
-16,PIT,Logan Lee,DL,Out,Injured reserve
-16,WAS,Javontae Jean-Baptiste,LB,Out,Injured reserve
-16,HOU,Solomon Byrd,DL,Out,Injured reserve
-16,TEN,Jaylen Harrell,LB,Out,Injured reserve
-16,DEN,Nick Gargiulo,OL,Out,Injured reserve
-16,NYG,Bryan Hudson,OL,Out,Injured reserve
-16,DEN,Levelle Bailey,LB,Out,Injured reserve
-16,DEN,Frank Crum,OL,Out,Injured reserve
-16,TAM,Kameron Johnson,WR,Out,Injured reserve
-16,HOU,British Brooks,RB,Out,Injured reserve
-16,NYG,Rico Payton,DB,Out,Injured reserve
-16,NOR,Mason Tipton,WR,Out,Injured reserve
-16,PIT,Cole Burgess,WR,Out,Injured reserve
-16,TEN,David Martin-Robinson,TE,Out,Injured reserve
-16,LVR,Chigozie Anusiem,DB,Out,Injured reserve
-16,MIN,Bo Richter,LB,Out,Injured reserve
-16,LVR,Jackson Powers-Johnson,OL,Out,Injured reserve
-16,ARI,Tip Reiman,TE,Out,Injured reserve
-16,PHI,Jalyx Hunt,LB,Out,Injured reserve
-16,LAR,Jordan Whittington,WR,Out,Injured reserve
-16,BAL,Devontez Walker,WR,Out,Injured reserve
-16,DEN,Jonah Elliss,LB,Out,Injured reserve
-16,CIN,Erick All,TE,Out,Injured reserve
-16,KAN,Jared Wiley,TE,Out,Injured reserve
-16,PHI,Jeremiah Trotter Jr.,LB,Out,Injured reserve
-16,LAR,Dylan McMahon,OL,Out,Injured reserve
-16,LVR,Brennan Jackson,LB,Out,Injured reserve
-16,ATL,Michael Jerrell,OL,Out,Injured reserve
-16,GNB,Edgerrin Cooper,LB,Out,Injured reserve
-16,HOU,Blake Fisher,OL,Out,Injured reserve
-16,CLE,Edefuan Ulofoshio,LB,Out,Injured reserve
-16,MIA,Malik Washington,WR,Out,Injured reserve
-16,PIT,Daequan Hardy,DB,Out,Injured reserve
-16,SEA,Terrion Arnold,DB,Out,Exempt list
-16,SFO,Ricky Pearsall,WR,Out,Injured reserve
-16,ATL,Michael Penix Jr.,QB,Out,Injured reserve
-16,ARI,Trey Benson,RB,Out,Injured reserve
-16,GNB,Thomas Yassmin,TE,Out,Injured reserve
-16,GNB,Johnathan Baldwin,DB,Out,Injured reserve
-16,KAN,Brashard Smith,RB,Out,Injured reserve
-16,KAN,Melvin Smith Jr.,DB,Out,Injured reserve
-16,KAN,Josh Simmons,OL,Out,Injured reserve
-16,KAN,Jimmy Holiday,WR,Out,Injured reserve
-16,HOU,Jayden Higgins,WR,Out,Injured reserve
-16,SFO,Nick Martin,LB,Out,Injured reserve
-16,ARI,Jordan Burch,LB,Out,Injured reserve
-16,HOU,Jaylin Noel,WR,Out,Injured reserve
-16,DEN,Sai'vion Jones,DL,Out,Injured reserve
-16,WAS,Jaylin Lane,WR,Out,Injured reserve
-16,CHI,Ruben Hyppolite II,LB,Out,Injured reserve
-16,CAR,Cam Jackson,DL,Out,Injured reserve
-16,MIA,Jordan Phillips,DL,Out,Injured reserve
-16,NYJ,Francisco Mauigoa,LB,Out,Injured reserve
-16,TEN,Jackson Slater,OL,Out,Injured reserve
-16,BUF,Dorian Strong,DB,Out,Injured reserve
-16,HOU,Graham Mertz,QB,Out,Injured reserve
-16,LAC,Branson Taylor,OL,Out,Injured reserve
-16,MIN,Gavin Bartholomew,TE,Out,Injured reserve
-16,DEN,Caleb Lohner,TE,Out,Injured reserve
-16,NOR,Moliki Matavao,TE,Out,Injured reserve
-16,MIA,Zeek Biggers,DL,Out,Injured reserve
-16,ARI,Jared Harrison-Hunte,DL,Out,Injured reserve
-16,WAS,Ale Kaho,LB,Out,Injured reserve
-16,KAN,Ethan Downs,LB,Out,Injured reserve
-16,JAX,BJ Green II,DL,Out,Injured reserve
-16,JAX,Jared Bartlett,LB,Out,Injured reserve
-16,HOU,K.C. Ossai,LB,Out,Injured reserve
-16,MIN,Tyler Batty,LB,Out,Injured reserve
-16,ATL,Jalon Walker,LB,Out,Injured reserve
-16,CLE,Carson Schwesinger,LB,Out,Injured reserve
-16,NYJ,Arian Smith,WR,Out,Injured reserve
-16,KAN,Jalen Royals,WR,Out,Injured reserve
-16,SEA,Robbie Ouzts,RB,Out,Injured reserve
-16,SEA,Mason Richman,OL,Out,Injured reserve
-16,MIN,Donovan Jackson,OL,Out,Injured reserve
-16,PIT,Derrick Harmon,DL,Out,Injured reserve
-16,NYG,Jaxson Dart,QB,Out,Injured reserve
-16,TEN,Chimere Dike,WR,Out,Injured reserve
-16,SFO,C.J. West,DL,Out,Injured reserve
-16,SFO,Alfred Collins,DL,Out,Injured reserve
-16,LAR,Terrance Ferguson,TE,Out,Injured reserve
-16,SEA,Elijah Arroyo,TE,Out,Injured reserve
-16,CHI,Ozzy Trapilo,OL,Out,Injured reserve
-16,CAR,Nic Scourton,LB,Out,Injured reserve
-16,TAM,Benjamin Morrison,DB,Out,Injured reserve
-16,ARI,Will Johnson,DB,Out,Injured reserve
-16,IND,Carson Towt,TE,Out,Injured reserve
-16,DAL,LT Overton,DL,Out,Injured reserve
-16,TEN,Jaren Kanak,TE,Out,Injured reserve
-16,PHI,Tucker Large,DB,Out,Injured reserve
-16,DAL,Kelvin Gilliam,DL,Out,Injured reserve
-16,KAN,Jeff Caldwell,WR,Out,Injured reserve
-16,KAN,John Michael Gyllenborg,TE,Out,Injured reserve
-16,BAL,Jahquez Robinson,DB,Out,Injured reserve
-16,LVR,Justin Pickett,OL,Out,Injured reserve
-16,SFO,De'Zhaun Stribling,WR,Out,Injured reserve
-16,IND,CJ Allen,LB,Out,Injured reserve
-16,CAR,Chris Brazzell II,WR,Out,Injured reserve
-16,CLE,Joe Royer,TE,Out,Injured reserve
-16,MIN,Demond Claiborne,RB,Out,Injured reserve
-16,IND,Caden Curry,DL,Out,Injured reserve
-16,ARI,Jayden Williams,OL,Out,Injured reserve
-16,JAX,Parker Hughes,LB,Out,Injured reserve
-16,BUF,Ar'maj Reed-Adams,OL,Out,Injured reserve
-16,MIA,Rene Konga,DL,Out,Injured reserve
-16,NYG,Thaddeus Dixon,DB,Out,Injured reserve
-16,MIA,Rodney McGraw,DL,Out,Injured reserve
-16,WAS,Drew Stevens,K,Out,Injured reserve
-16,JAX,Garrett DiGiorgio,OL,Out,Injured reserve
-16,NYJ,Chip Trayanum,RB,Out,Injured reserve
-16,HOU,Sam Hagen,OL,Out,Injured reserve
-16,NWE,Khalil Jacobs,LB,Out,Injured reserve
-16,NWE,Myles Montgomery,RB,Out,Injured reserve
-16,NOR,CJ Donaldson,RB,Out,Injured reserve
-16,SFO,Mikail Kamara,DL,Out,Injured reserve
-16,LAC,Rodney Shelley,DB,Out,Injured reserve
-16,NOR,Christen Miller,DL,Out,Injured reserve
-16,NWE,Quintayvious Hutchins,LB,Out,Injured reserve
-16,LAR,Matthew Caldwell,QB,Out,Injured reserve
-16,LAR,Dean Connors,RB,Out,Injured reserve
-16,LAR,Eddie Walls III,LB,Out,Injured reserve
-16,DET,Jimmy Rolder,LB,Out,Injured reserve
-16,DET,Kendrick Law,WR,Out,Injured reserve
-16,DET,Skyler Gill-Howard,DL,Out,Injured reserve
-16,SEA,Bud Clark,DB,Out,Injured reserve
-16,ARI,Chase Bisontis,OL,Out,Injured reserve
-16,ATL,Anterio Thompson,DL,Out,Injured reserve
-16,SEA,Jadarian Price,RB,Out,Injured reserve
-16,MIA,Chris Johnson,DB,Out,Injured reserve
-16,LVR,Tim Keenan III,DL,Out,Injured reserve
-16,NWE,Caleb Lomu,OL,Out,Injured reserve
-16,CIN,Cashius Howell,DL,Out,Injured reserve
-16,LAC,Brenen Thompson,WR,Out,Injured reserve
-16,LVR,Keyron Crawford,LB,Out,Injured reserve
-16,ARI,Kaleb Proctor,DL,Out,Injured reserve
-16,SFO,Gracen Halton,DL,Out,Injured reserve
-16,MIA,Seydou Traore,TE,Out,Injured reserve
-16,LAR,Daniel Rickert,LB,Out,Injured reserve
+17,BAL,Ronnie Stanley,T,Out,Ankle
+17,BAL,Marlon Humphrey,CB,Out,Stinger
+17,BAL,Chidobe Awuzie,CB,Out,Neck
+17,BAL,Kyle Hamilton,S,Out,Groin
+17,CIN,Dalton Risner,G,Out,Illness
+17,CIN,Daxton Hill,CB,Out,Concussion
+17,CIN,Swayze Bozeman,LB,Out,Neck
+17,CIN,Cedric Johnson,DE,Out,Shoulder
+17,CIN,Shemar Stewart,DE,Out,Knee
+17,BAL,John Jenkins,DL,Out,Injured reserve
+17,LAR,Davante Adams,WR,Out,Injured reserve
+17,CLE,Michael Burton,RB,Out,Injured reserve
+17,MIA,Bradley Pinion,P,Out,Injured reserve
+17,LAC,Denzel Perryman,LB,Out,Injured reserve
+17,HOU,Mario Edwards,DL,Out,Injured reserve
+17,WAS,Laremy Tunsil,OL,Out,Injured reserve
+17,NYG,Roy Robertson-Harris,DL,Out,Injured reserve
+17,JAX,Eric Murray,DB,Out,Injured reserve
+17,GNB,Javon Hargrave,DL,Out,Injured reserve
+17,CLE,Maliek Collins,DL,Out,Injured reserve
+17,IND,Mo Alie-Cox,TE,Out,Injured reserve
+17,CAR,Taylor Moton,OL,Out,Injured reserve
+17,ARI,Kendrick Bourne,WR,Out,Injured reserve
+17,CLE,Deshaun Watson,QB,Out,Injured reserve
+17,ARI,James Conner,RB,Out,Injured reserve
+17,ATL,Storm Norton,OL,Out,Injured reserve
+17,MIN,Jamal Adams,LB,Out,Injured reserve
+17,BAL,Ethan Pocic,OL,Out,Injured reserve
+17,BAL,Trey Hendrickson,LB,Out,Injured reserve
+17,WAS,Deatrich Wise,DL,Out,Injured reserve
+17,IND,Grover Stewart,DL,Out,Injured reserve
+17,WAS,Jeremy McNichols,RB,Out,Injured reserve
+17,LAR,Poona Ford,DL,Out,Injured reserve
+17,PIT,DeShon Elliott,DB,Out,Injured reserve
+17,MIA,Zach Sieler,DL,Out,Injured reserve
+17,CHI,Kentavius Street,DL,Out,Injured reserve
+17,WAS,Daron Payne,DL,Out,Injured reserve
+17,ATL,Da'Shawn Hand,DL,Out,Injured reserve
+17,DET,Avonte Maddox,DB,Out,Injured reserve
+17,NYG,Braxton Berrios,WR,Out,Injured reserve
+17,JAX,Dennis Gardeck,LB,Out,Injured reserve
+17,CIN,Tanner Hudson,TE,Out,Injured reserve
+17,JAX,Matt Dickerson,DL,Out,Injured reserve
+17,NYG,Tremaine Edmunds,LB,Out,Injured reserve
+17,TAM,Vita Vea,DL,Out,Injured reserve
+17,SFO,Christian Kirk,WR,Out,Injured reserve
+17,MIA,Ronnie Harrison,LB,Out,Injured reserve
+17,BAL,Lamar Jackson,QB,Out,Injured reserve
+17,BAL,Durham Smythe,TE,Out,Injured reserve
+17,PIT,Sebastian Joseph-Day,DL,Out,Injured reserve
+17,NWE,Harold Landry III,LB,Out,Injured reserve
+17,PHI,Saquon Barkley,RB,Out,Injured reserve
+17,HOU,E.J. Speed,LB,Out,Injured reserve
+17,CHI,Stephen Carlson,TE,Out,Injured reserve
+17,IND,D.J. Montgomery,WR,Out,Injured reserve
+17,JAX,Sam Mustipher,OL,Out,Injured reserve
+17,LAC,Alec Ingold,RB,Out,Injured reserve
+17,HOU,Azeez Al-Shaair,LB,Out,Injured reserve
+17,PIT,Sean Murphy-Bunting,DB,Out,Injured reserve
+17,MIN,Josh Oliver,TE,Out,Injured reserve
+17,ARI,Hjalte Froholdt,OL,Out,Injured reserve
+17,MIN,Andrew Van Ginkel,LB,Out,Injured reserve
+17,ARI,Gardner Minshew,QB,Out,Injured reserve
+17,CHI,Devin Bush,LB,Out,Injured reserve
+17,DET,Tom Kennedy,WR,Out,Injured reserve
+17,PIT,Travis Homer,RB,Out,Injured reserve
+17,ARI,L.J. Collier,DL,Out,Injured reserve
+17,NYG,Gunner Olszewski,WR,Out,Injured reserve
+17,WAS,Terry McLaurin,WR,Out,Injured reserve
+17,BUF,Greg Gaines,DL,Out,Injured reserve
+17,NWE,A.J. Brown,WR,Out,Injured reserve
+17,HOU,David Montgomery,RB,Out,Injured reserve
+17,DEN,Michael Deiter,OL,Out,Injured reserve
+17,SEA,Drew Lock,QB,Out,Injured reserve
+17,NYG,Brian Burns,LB,Out,Injured reserve
+17,TEN,Tommy Townsend,P,Out,Injured reserve
+17,DET,Joe Bachie,LB,Out,Injured reserve
+17,BAL,Tyler Huntley,QB,Out,Injured reserve
+17,LAR,Bill Murray,OL,Out,Injured reserve
+17,LAC,Teair Tart,DL,Out,Injured reserve
+17,NWE,Reggie Gilliam,RB,Out,Injured reserve
+17,NWE,Mike Onwenu,OL,Out,Injured reserve
+17,BAL,Danny Pinter,OL,Out,Injured reserve
+17,PHI,Jonathan Greenard,LB,Out,Injured reserve
+17,CIN,Kyle Dugger,DB,Out,Injured reserve
+17,SFO,Colton McKivitz,OL,Out,Injured reserve
+17,WAS,Javon Kinlaw,DL,Out,Injured reserve
+17,JAX,DaVon Hamilton,DL,Out,Injured reserve
+17,DET,Ben Bartch,OL,Out,Injured reserve
+17,CHI,Cole Kmet,TE,Out,Injured reserve
+17,DAL,Matt Hennessy,OL,Out,Injured reserve
+17,BAL,Jaylinn Hawkins,DB,Out,Injured reserve
+17,CAR,Isaiah Simmons,DB,Out,Injured reserve
+17,LAC,Tyler Biadasz,OL,Out,Injured reserve
+17,PHI,Jalen Hurts,QB,Out,Injured reserve
+17,PIT,Jack Driscoll,OL,Out,Injured reserve
+17,TAM,Tristan Wirfs,OL,Out,Injured reserve
+17,TAM,Antoine Winfield Jr.,DB,Out,Injured reserve
+17,PHI,Zack Baun,LB,Out,Injured reserve
+17,CHI,Dayo Odeyingbo,DL,Out,Injured reserve
+17,BAL,Rashod Bateman,WR,Out,Exempt list
+17,GNB,Aaron Banks,OL,Out,Injured reserve
+17,NYJ,Jordan Meredith,OL,Out,Injured reserve
+17,NOR,Dillon Radunz,OL,Out,Injured reserve
+17,WAS,Dyami Brown,WR,Out,Injured reserve
+17,CHI,Tony Fields II,LB,Out,Injured reserve
+17,SFO,Darrick Forrest,DB,Out,Injured reserve
+17,JAX,Cole Van Lanen,OL,Out,Injured reserve
+17,CAR,Feleipe Franks,TE,Out,Injured reserve
+17,PIT,Ben Skowronek,WR,Out,Injured reserve
+17,DET,Penei Sewell,OL,Out,Injured reserve
+17,CLE,Jeremiah Owusu-Koramoah,LB,Out,Injured reserve
+17,TAM,Kenny Gainwell,RB,Out,Injured reserve
+17,CAR,Jaycee Horn,DB,Out,Injured reserve
+17,CLE,Teven Jenkins,OL,Out,Injured reserve
+17,CAR,Brady Christensen,OL,Out,Injured reserve
+17,JAX,Walker Little,OL,Out,Injured reserve
+17,NYG,Chauncey Golston,DL,Out,Injured reserve
+17,ATL,Trey Sermon,RB,Out,Injured reserve
+17,BUF,Josh Palmer,WR,Out,Injured reserve
+17,ATL,Divine Deablo,LB,Out,Injured reserve
+17,NYG,Greg Newsome II,DB,Out,Injured reserve
+17,LAC,Rashawn Slater,OL,Out,Injured reserve
+17,LAC,Trey Lance,QB,Out,Injured reserve
+17,CHI,Nikola Kalinic,TE,Out,Injured reserve
+17,BUF,Dee Alford,DB,Out,Injured reserve
+17,MIA,Cole Turner,TE,Out,Injured reserve
+17,CHI,Braxton Jones,OL,Out,Injured reserve
+17,HOU,Dominique Robinson,DL,Out,Injured reserve
+17,CHI,Elijah Hicks,DB,Out,Injured reserve
+17,SFO,Jake Tonges,TE,Out,Injured reserve
+17,CHI,Josh Blackwell,DB,Out,Injured reserve
+17,ARI,Joey Blount,DB,Out,Injured reserve
+17,IND,Sauce Gardner,DB,Out,Injured reserve
+17,LAR,Jaylen Watson,DB,Out,Injured reserve
+17,DET,Aidan Hutchinson,DL,Out,Injured reserve
+17,LAC,Trevor Penning,OL,Out,Injured reserve
+17,NOR,Martin Emerson,DB,Out,Injured reserve
+17,CLE,Alex Wright,DL,Out,Injured reserve
+17,ATL,Delarrin Turner-Yell,DB,Out,Injured reserve
+17,KAN,Matt Waletzko,OL,Out,Injured reserve
+17,DAL,DaRon Bland,DB,Out,Injured reserve
+17,NOR,Ty Chandler,RB,Out,Injured reserve
+17,ARI,Teagan Quitoriano,TE,Out,Injured reserve
+17,DET,Damone Clark,LB,Out,Injured reserve
+17,DET,Malcolm Rodriguez,LB,Out,Injured reserve
+17,DET,Cade Mays,OL,Out,Injured reserve
+17,DEN,Matt Henningsen,DL,Out,Injured reserve
+17,CIN,Ja'Sir Taylor,DB,Out,Injured reserve
+17,LAC,Deane Leonard,DB,Out,Injured reserve
+17,BAL,Skylar Thompson,QB,Out,Injured reserve
+17,CHI,Brittain Brown,RB,Out,Injured reserve
+17,CHI,Dallis Flowers,DB,Out,Injured reserve
+17,NYJ,Kingsley Jonathan,DL,Out,Injured reserve
+17,CHI,Nephi Sewell,LB,Out,Injured reserve
+17,DAL,Malik Davis,RB,Out,Injured reserve
+17,SFO,Sam Okuayinonu,DL,Out,Injured reserve
+17,HOU,Jacob Hummel,LB,Out,Injured reserve
+17,IND,Alec Pierce,WR,Out,Injured reserve
+17,ATL,DeAngelo Malone,LB,Out,Injured reserve
+17,GNB,Zach Bako-Bewele,OL,Out,Injured reserve
+17,WAS,Leo Chenal,LB,Out,Injured reserve
+17,LVR,Tyler Linderbaum,OL,Out,Injured reserve
+17,SFO,Nick Zakelj,OL,Out,Injured reserve
+17,CLE,Kalia Davis,DL,Out,Injured reserve
+17,NYG,Calvin Austin III,WR,Out,Injured reserve
+17,DAL,Jake Ferguson,TE,Out,Injured reserve
+17,CAR,Akayleb Evans,DB,Out,Injured reserve
+17,KAN,Tyquan Thornton,WR,Out,Injured reserve
+17,CLE,Damarri Mathis,DB,Out,Injured reserve
+17,TEN,Wan'Dale Robinson,WR,Out,Injured reserve
+17,TEN,Alontae Taylor,DB,Out,Injured reserve
+17,MIA,Malik Willis,QB,Out,Injured reserve
+17,CHI,Coby Bryant,DB,Out,Injured reserve
+17,PHI,Dontayvion Wicks,WR,Out,Injured reserve
+17,IND,Will Mallory,TE,Out,Injured reserve
+17,GNB,Karl Brooks,DL,Out,Injured reserve
+17,NYG,Jarrick Bernard-Converse,DB,Out,Injured reserve
+17,CHI,Zavier Scott,RB,Out,Injured reserve
+17,KAN,Ben VanSumeren,RB,Out,Injured reserve
+17,BAL,Tavius Robinson,LB,Out,Injured reserve
+17,ARI,Paris Johnson Jr.,OL,Out,Injured reserve
+17,ARI,Michael Wilson,WR,Out,Injured reserve
+17,NOR,Nick Saldiveri,OL,Out,Injured reserve
+17,ARI,Jon Gaines II,OL,Out,Injured reserve
+17,GNB,Josh Whyle,TE,Out,Injured reserve
+17,BAL,Jovaughn Gwyn,OL,Out,Injured reserve
+17,ARI,Jalen Brooks,WR,Out,Injured reserve
+17,TEN,Kendell Brooks,DB,Out,Injured reserve
+17,NWE,Julian Hill,TE,Out,Injured reserve
+17,HOU,Ali Gaye,DL,Out,Injured reserve
+17,DAL,TJ Bass,OL,Out,Injured reserve
+17,DAL,Princeton Fant,TE,Out,Injured reserve
+17,SEA,Jake Bobo,WR,Out,Injured reserve
+17,SEA,Chris Stoll,LS,Out,Injured reserve
+17,NOR,Rejzohn Wright,DB,Out,Injured reserve
+17,SFO,Andrew Farmer II,LB,Out,Injured reserve
+17,LAR,Blake Grupe,K,Out,Injured reserve
+17,JAX,Anton Harrison,OL,Out,Injured reserve
+17,PHI,Byron Young,DL,Out,Injured reserve
+17,NOR,Bryan Bresee,DL,Out,Injured reserve
+17,GNB,Tucker Kraft,TE,Out,Injured reserve
+17,HOU,Dylan Horton,DL,Out,Injured reserve
+17,DET,Jack Campbell,LB,Out,Injured reserve
+17,SEA,Anthony Bradford,OL,Out,Injured reserve
+17,TEN,Tyjae Spears,RB,Out,Injured reserve
+17,MIA,De'Von Achane,RB,Out,Injured reserve
+17,LAR,Ethan Evans,P,Out,Injured reserve
+17,LVR,Michael Mayer,TE,Out,Injured reserve
+17,LAR,Davis Allen,TE,Out,Injured reserve
+17,LAR,Puka Nacua,WR,Out,Injured reserve
+17,LAR,Warren McClendon Jr.,OL,Out,Injured reserve
+17,LAR,Stetson Bennett,QB,Out,Injured reserve
+17,PIT,Keeanu Benton,DL,Out,Injured reserve
+17,GNB,Luke Musgrave,TE,Out,Injured reserve
+17,GNB,Jayden Reed,WR,Out,Injured reserve
+17,NYJ,Blake Freeland,OL,Out,Injured reserve
+17,MIA,Chukwuebuka Godrick,OL,Out,Injured reserve
+17,PHI,Johnny Wilson,WR,Out,Injured reserve
+17,MIN,Nick Samac,OL,Out,Injured reserve
+17,PHI,Andre' Sam,DB,Out,Injured reserve
+17,NYJ,Braiden McGregor,LB,Out,Injured reserve
+17,SEA,George Holani,RB,Out,Injured reserve
+17,CAR,Xavier Legette,WR,Out,Injured reserve
+17,JAX,Jarrian Jones,DB,Out,Injured reserve
+17,WAS,Luke McCaffrey,WR,Out,Injured reserve
+17,PIT,Mason McCormick,OL,Out,Injured reserve
+17,SFO,Malik Mustapha,DB,Out,Injured reserve
+17,DET,Giovanni Manu,OL,Out,Injured reserve
+17,SFO,Isaac Guerendo,RB,Out,Injured reserve
+17,ATL,JD Bertrand,LB,Out,Injured reserve
+17,IND,Jaylon Carlies,LB,Out,Injured reserve
+17,MIA,Jaylin Simpson,DB,Out,Injured reserve
+17,PIT,Logan Lee,DL,Out,Injured reserve
+17,PHI,Joe Milton III,QB,Out,Injured reserve
+17,WAS,Javontae Jean-Baptiste,LB,Out,Injured reserve
+17,HOU,Solomon Byrd,DL,Out,Injured reserve
+17,TEN,James Williams,LB,Out,Injured reserve
+17,TEN,Jaylen Harrell,LB,Out,Injured reserve
+17,DEN,Nick Gargiulo,OL,Out,Injured reserve
+17,NYG,Bryan Hudson,OL,Out,Injured reserve
+17,DEN,Levelle Bailey,LB,Out,Injured reserve
+17,DEN,Frank Crum,OL,Out,Injured reserve
+17,TAM,Kameron Johnson,WR,Out,Injured reserve
+17,HOU,British Brooks,RB,Out,Injured reserve
+17,NYG,Rico Payton,DB,Out,Injured reserve
+17,NOR,Mason Tipton,WR,Out,Injured reserve
+17,PIT,Cole Burgess,WR,Out,Injured reserve
+17,TEN,David Martin-Robinson,TE,Out,Injured reserve
+17,DET,Thomas Harper,DB,Out,Injured reserve
+17,LVR,Chigozie Anusiem,DB,Out,Injured reserve
+17,MIN,Bo Richter,LB,Out,Injured reserve
+17,LVR,Jackson Powers-Johnson,OL,Out,Injured reserve
+17,ARI,Tip Reiman,TE,Out,Injured reserve
+17,PHI,Jalyx Hunt,LB,Out,Injured reserve
+17,LAR,Jordan Whittington,WR,Out,Injured reserve
+17,BAL,Devontez Walker,WR,Out,Injured reserve
+17,DEN,Jonah Elliss,LB,Out,Injured reserve
+17,CIN,Erick All,TE,Out,Injured reserve
+17,KAN,Jared Wiley,TE,Out,Injured reserve
+17,PHI,Jeremiah Trotter Jr.,LB,Out,Injured reserve
+17,LAR,Dylan McMahon,OL,Out,Injured reserve
+17,LVR,Brennan Jackson,LB,Out,Injured reserve
+17,ATL,Michael Jerrell,OL,Out,Injured reserve
+17,GNB,Edgerrin Cooper,LB,Out,Injured reserve
+17,HOU,Blake Fisher,OL,Out,Injured reserve
+17,CLE,Edefuan Ulofoshio,LB,Out,Injured reserve
+17,MIA,Malik Washington,WR,Out,Injured reserve
+17,PIT,Daequan Hardy,DB,Out,Injured reserve
+17,SEA,Terrion Arnold,DB,Out,Exempt list
+17,SFO,Ricky Pearsall,WR,Out,Injured reserve
+17,ATL,Michael Penix Jr.,QB,Out,Injured reserve
+17,ARI,Trey Benson,RB,Out,Injured reserve
+17,GNB,Thomas Yassmin,TE,Out,Injured reserve
+17,GNB,Johnathan Baldwin,DB,Out,Injured reserve
+17,KAN,Brashard Smith,RB,Out,Injured reserve
+17,KAN,Melvin Smith Jr.,DB,Out,Injured reserve
+17,KAN,Josh Simmons,OL,Out,Injured reserve
+17,KAN,Jimmy Holiday,WR,Out,Injured reserve
+17,HOU,Jayden Higgins,WR,Out,Injured reserve
+17,SFO,Nick Martin,LB,Out,Injured reserve
+17,ARI,Jordan Burch,LB,Out,Injured reserve
+17,HOU,Jaylin Noel,WR,Out,Injured reserve
+17,DEN,Sai'vion Jones,DL,Out,Injured reserve
+17,ATL,Billy Bowman Jr.,DB,Out,Injured reserve
+17,WAS,Jaylin Lane,WR,Out,Injured reserve
+17,CHI,Ruben Hyppolite II,LB,Out,Injured reserve
+17,CAR,Cam Jackson,DL,Out,Injured reserve
+17,MIA,Jordan Phillips,DL,Out,Injured reserve
+17,NYJ,Francisco Mauigoa,LB,Out,Injured reserve
+17,TEN,Jackson Slater,OL,Out,Injured reserve
+17,NYJ,Tyler Baron,LB,Out,Injured reserve
+17,BUF,Dorian Strong,DB,Out,Injured reserve
+17,HOU,Graham Mertz,QB,Out,Injured reserve
+17,LAC,Branson Taylor,OL,Out,Injured reserve
+17,MIN,Gavin Bartholomew,TE,Out,Injured reserve
+17,PIT,Donte Kent,DB,Out,Injured reserve
+17,DEN,Caleb Lohner,TE,Out,Injured reserve
+17,NOR,Moliki Matavao,TE,Out,Injured reserve
+17,MIA,Zeek Biggers,DL,Out,Injured reserve
+17,ARI,Jared Harrison-Hunte,DL,Out,Injured reserve
+17,WAS,Ale Kaho,LB,Out,Injured reserve
+17,KAN,Ethan Downs,LB,Out,Injured reserve
+17,JAX,BJ Green II,DL,Out,Injured reserve
+17,JAX,Jared Bartlett,LB,Out,Injured reserve
+17,HOU,K.C. Ossai,LB,Out,Injured reserve
+17,MIN,Tyler Batty,LB,Out,Injured reserve
+17,ATL,Jalon Walker,LB,Out,Injured reserve
+17,CLE,Carson Schwesinger,LB,Out,Injured reserve
+17,NYJ,Arian Smith,WR,Out,Injured reserve
+17,KAN,Jalen Royals,WR,Out,Injured reserve
+17,SEA,Robbie Ouzts,RB,Out,Injured reserve
+17,SEA,Mason Richman,OL,Out,Injured reserve
+17,MIN,Donovan Jackson,OL,Out,Injured reserve
+17,PIT,Derrick Harmon,DL,Out,Injured reserve
+17,NYG,Jaxson Dart,QB,Out,Injured reserve
+17,TEN,Chimere Dike,WR,Out,Injured reserve
+17,SFO,C.J. West,DL,Out,Injured reserve
+17,SFO,Alfred Collins,DL,Out,Injured reserve
+17,BAL,Mike Green,LB,Out,Injured reserve
+17,NWE,TreVeyon Henderson,RB,Out,Injured reserve
+17,LAR,Terrance Ferguson,TE,Out,Injured reserve
+17,SEA,Elijah Arroyo,TE,Out,Injured reserve
+17,CHI,Ozzy Trapilo,OL,Out,Injured reserve
+17,NOR,Tyler Shough,QB,Out,Injured reserve
+17,CAR,Nic Scourton,LB,Out,Injured reserve
+17,TAM,Benjamin Morrison,DB,Out,Injured reserve
+17,ARI,Will Johnson,DB,Out,Injured reserve
+17,IND,Carson Towt,TE,Out,Injured reserve
+17,SEA,Julian Neal,DB,Out,Injured reserve
+17,DAL,LT Overton,DL,Out,Injured reserve
+17,TEN,Jaren Kanak,TE,Out,Injured reserve
+17,PHI,Tucker Large,DB,Out,Injured reserve
+17,DAL,Camden Brown,WR,Out,Injured reserve
+17,DAL,Kelvin Gilliam,DL,Out,Injured reserve
+17,KAN,Jeff Caldwell,WR,Out,Injured reserve
+17,KAN,John Michael Gyllenborg,TE,Out,Injured reserve
+17,BAL,Jahquez Robinson,DB,Out,Injured reserve
+17,LVR,Justin Pickett,OL,Out,Injured reserve
+17,SFO,De'Zhaun Stribling,WR,Out,Injured reserve
+17,IND,CJ Allen,LB,Out,Injured reserve
+17,CAR,Chris Brazzell II,WR,Out,Injured reserve
+17,CLE,Joe Royer,TE,Out,Injured reserve
+17,BUF,Zane Durant,DL,Out,Injured reserve
+17,MIN,Demond Claiborne,RB,Out,Injured reserve
+17,IND,Caden Curry,DL,Out,Injured reserve
+17,ARI,Jayden Williams,OL,Out,Injured reserve
+17,JAX,Zach Durfee,DL,Out,Injured reserve
+17,JAX,Parker Hughes,LB,Out,Injured reserve
+17,BUF,Ar'maj Reed-Adams,OL,Out,Injured reserve
+17,MIA,Rene Konga,DL,Out,Injured reserve
+17,NYG,Thaddeus Dixon,DB,Out,Injured reserve
+17,MIA,Rodney McGraw,DL,Out,Injured reserve
+17,WAS,Drew Stevens,K,Out,Injured reserve
+17,JAX,Garrett DiGiorgio,OL,Out,Injured reserve
+17,NYJ,Chip Trayanum,RB,Out,Injured reserve
+17,HOU,Sam Hagen,OL,Out,Injured reserve
+17,NWE,Khalil Jacobs,LB,Out,Injured reserve
+17,NWE,Myles Montgomery,RB,Out,Injured reserve
+17,NOR,CJ Donaldson,RB,Out,Injured reserve
+17,SFO,Mikail Kamara,DL,Out,Injured reserve
+17,LAC,Rodney Shelley,DB,Out,Injured reserve
+17,LAC,Isaiah World,OL,Out,Injured reserve
+17,NOR,Christen Miller,DL,Out,Injured reserve
+17,NWE,Quintayvious Hutchins,LB,Out,Injured reserve
+17,LAR,Matthew Caldwell,QB,Out,Injured reserve
+17,LAR,Dean Connors,RB,Out,Injured reserve
+17,LAR,Eddie Walls III,LB,Out,Injured reserve
+17,DET,Jimmy Rolder,LB,Out,Injured reserve
+17,DET,Kendrick Law,WR,Out,Injured reserve
+17,DET,Skyler Gill-Howard,DL,Out,Injured reserve
+17,SEA,Bud Clark,DB,Out,Injured reserve
+17,ARI,Chase Bisontis,OL,Out,Injured reserve
+17,ATL,Anterio Thompson,DL,Out,Injured reserve
+17,TAM,Josiah Trotter,LB,Out,Injured reserve
+17,SEA,Jadarian Price,RB,Out,Injured reserve
+17,MIA,Chris Johnson,DB,Out,Injured reserve
+17,LVR,Tim Keenan III,DL,Out,Injured reserve
+17,NWE,Caleb Lomu,OL,Out,Injured reserve
+17,CIN,Cashius Howell,DL,Out,Injured reserve
+17,LAC,Brenen Thompson,WR,Out,Injured reserve
+17,LVR,Keyron Crawford,LB,Out,Injured reserve
+17,ARI,Kaleb Proctor,DL,Out,Injured reserve
+17,SFO,Romello Height,DL,Out,Injured reserve
+17,SFO,Gracen Halton,DL,Out,Injured reserve
+17,MIA,Seydou Traore,TE,Out,Injured reserve
+17,LAR,Daniel Rickert,LB,Out,Injured reserve
