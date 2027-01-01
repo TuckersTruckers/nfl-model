@@ -6620,6 +6620,73 @@ season,week,event,home_code,away_code,player,stat,line,over_odds,under_odds,book
 2026,17.0,be268ce293cf4fad1c0c867a3ca4c257,CIN,BAL,Zay Flowers,any_td,0.5,200,,DraftKings,
 2026,17.0,be268ce293cf4fad1c0c867a3ca4c257,CIN,BAL,Zay Flowers,rec,5.5,-125,107.0,BetRivers,DraftKings
 2026,17.0,be268ce293cf4fad1c0c867a3ca4c257,CIN,BAL,Zay Flowers,rec_yds,76.5,-110,-114.0,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Ameer Abdullah,any_td,0.5,1600,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Antonio Williams,any_td,0.5,265,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Antonio Williams,rec,4.5,100,-110,BetRivers,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Antonio Williams,rec_yds,53.5,-110,-114,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Austin Ekeler,any_td,0.5,650,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Austin Ekeler,rec,1.5,-114,-105,FanDuel,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Austin Ekeler,rec_yds,11.5,-114,-110,FanDuel,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Austin Ekeler,rush_yds,13.5,-114,-110,FanDuel,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Ben Sinnott,any_td,0.5,1200,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Ben Sinnott,rec,1.5,183,-235,DraftKings,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Ben Sinnott,rec_yds,7.5,-112,-105,BetOnline.ag,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Bhayshul Tuten,any_td,0.5,-110,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Bhayshul Tuten,rec,1.5,-130,107,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Bhayshul Tuten,rec_yds,12.5,-114,-108,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Bhayshul Tuten,rush_yds,50.5,-109,-114,DraftKings,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Brenton Strange,any_td,0.5,260,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Brenton Strange,rec,3.5,134,-169,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Brenton Strange,rec_yds,33.5,-111,-111,DraftKings,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,CJ Williams,any_td,0.5,1400,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Chig Okonkwo,any_td,0.5,390,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Chig Okonkwo,rec,3.5,110,-136,BetOnline.ag,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Chig Okonkwo,rec_yds,29.5,-114,-106,DraftKings,BetRivers
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Chris Rodriguez Jr.,any_td,0.5,850,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Colson Yankoff,any_td,0.5,2500,,BetRivers,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,J.K. Dobbins,any_td,0.5,310,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,J.K. Dobbins,rush_yds,37.5,-110,-114,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacksonville Jaguars D/ST,any_td,0.5,525,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacksonville Jaguars Defense,any_td,0.5,800,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacory Croskey-Merritt,any_td,0.5,130,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacory Croskey-Merritt,rec,0.5,-148,140,FanDuel,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacory Croskey-Merritt,rec_yds,3.5,-110,-110,DraftKings,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jacory Croskey-Merritt,rush_yds,45.5,-109,-114,DraftKings,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jaden Bradley,any_td,0.5,2000,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jakobi Meyers,any_td,0.5,200,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jakobi Meyers,rec,4.5,148,-164,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jakobi Meyers,rec_yds,46.5,-112,-112,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jayden Daniels,any_td,0.5,450,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jayden Daniels,pass_td,0.5,-245,200,DraftKings,BetMGM
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jayden Daniels,pass_yds,205.5,-114,-114,FanDuel,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Jayden Daniels,rush_yds,29.5,-113,-111,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,John Bates,any_td,0.5,3000,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Josh Cameron,any_td,0.5,380,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Josh Cameron,rec,2.5,118,-147,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Josh Cameron,rec_yds,23.5,-114,-109,FanDuel,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,LeQuint Allen Jr.,any_td,0.5,2000,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Nate Boerkircher,any_td,0.5,750,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Nate Boerkircher,rec,0.5,-200,182,BetMGM,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Nate Boerkircher,rec_yds,7.5,-108,-116,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Parker Washington,any_td,0.5,160,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Parker Washington,rec,4.5,-144,120,FanDuel,Bovada
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Parker Washington,rec_yds,72.5,-110,-114,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Quintin Morris,any_td,0.5,2500,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Rachaad White,any_td,0.5,1200,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Rachaad White,rec,0.5,-170,152,Bovada,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Rachaad White,rec_yds,4.5,-108,-120,FanDuel,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Stefon Diggs,any_td,0.5,310,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Stefon Diggs,rec,4.5,117,-120,BetRivers,FanDuel
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Stefon Diggs,rec_yds,43.5,-111,-113,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Tanner Koziol,any_td,0.5,2500,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Travis Hunter,any_td,0.5,950,,FanDuel,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Trevor Lawrence,any_td,0.5,750,,DraftKings,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Trevor Lawrence,pass_td,1.5,-110,-112,DraftKings,BetRivers
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Trevor Lawrence,pass_yds,231.5,-112,-112,DraftKings,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Trevor Lawrence,rush_yds,11.5,-113,-106,BetRivers,DraftKings
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Van Jefferson,any_td,0.5,1250,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Washington Commanders D/ST,any_td,0.5,650,,BetMGM,
+2026,17.0,c96a3e9e40569b4ed5a546dff131c61d,JAX,WAS,Washington Commanders Defense,any_td,0.5,800,,FanDuel,
 2026,,01548e41e7ba5318bb25c9bc2a32f73d,NWE,MIN,Aaron Jones,any_td,0.5,145,,DraftKings,
 2026,,01548e41e7ba5318bb25c9bc2a32f73d,NWE,MIN,Aaron Jones,rec,1.5,-133,112.0,DraftKings,FanDuel
 2026,,01548e41e7ba5318bb25c9bc2a32f73d,NWE,MIN,Aaron Jones,rec_yds,9.5,-107,-108.0,BetRivers,DraftKings

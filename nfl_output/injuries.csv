@@ -8,6 +8,30 @@ week,team,player,pos,status,injury
 17,CIN,Swayze Bozeman,LB,Out,Neck
 17,CIN,Cedric Johnson,DE,Out,Shoulder
 17,CIN,Shemar Stewart,DE,Out,Knee
+17,JAX,Jessie Bates,S,Questionable,Concussion
+17,JAX,Ventrell Miller,LB,Questionable,Knee
+17,JAX,Brian Thomas Jr.,WR,Out,Hamstring
+17,JAX,Wyatt Milum,G,Out,Ankle
+17,JAX,LeQuint Allen Jr.,RB,Questionable,Shoulder
+17,JAX,Travis Hunter,CB,Questionable,Thumb
+17,JAX,Zach Durfee,DE,Out,Oblique
+17,KAN,L'Jarius Sneed,CB,Questionable,Knee
+17,KAN,Felix Anudike-Uzomah,DE,Out,Elbow
+17,KAN,Xavier Worthy,WR,Out,Shoulder
+17,KAN,Omarr Norman-Lott,DT,Out,Knee
+17,KAN,Jadon Canady,CB,Out,Shoulder
+17,KAN,R Mason Thomas,DE,Questionable,Ankle
+17,LAC,Deane Leonard,CB,Questionable,Groin
+17,LAC,Daiyan Henley,LB,Out,Knee
+17,LAC,Tre Harris,WR,Questionable,Back
+17,LAC,Isaiah World,T,Out,Knee
+17,WAS,Stefon Diggs,WR,Questionable,Illness
+17,WAS,Lucas Patrick,C,Questionable,Elbow
+17,WAS,Charles Omenihu,DE,Questionable,Calf
+17,WAS,Treylon Burks,WR,Out,Quadricep
+17,WAS,Percy Butler,S,Out,Hamstring
+17,WAS,Quan Martin,S,Out,Groin
+17,WAS,Brandon Coleman,T,Questionable,Knee
 17,BAL,John Jenkins,DL,Out,Injured reserve
 17,LAR,Davante Adams,WR,Out,Injured reserve
 17,CLE,Michael Burton,RB,Out,Injured reserve
@@ -52,6 +76,7 @@ week,team,player,pos,status,injury
 17,NWE,Harold Landry III,LB,Out,Injured reserve
 17,PHI,Saquon Barkley,RB,Out,Injured reserve
 17,HOU,E.J. Speed,LB,Out,Injured reserve
+17,PHI,Marcus Epps,DB,Out,Injured reserve
 17,CHI,Stephen Carlson,TE,Out,Injured reserve
 17,IND,D.J. Montgomery,WR,Out,Injured reserve
 17,JAX,Sam Mustipher,OL,Out,Injured reserve
@@ -148,7 +173,6 @@ week,team,player,pos,status,injury
 17,DET,Cade Mays,OL,Out,Injured reserve
 17,DEN,Matt Henningsen,DL,Out,Injured reserve
 17,CIN,Ja'Sir Taylor,DB,Out,Injured reserve
-17,LAC,Deane Leonard,DB,Out,Injured reserve
 17,BAL,Skylar Thompson,QB,Out,Injured reserve
 17,CHI,Brittain Brown,RB,Out,Injured reserve
 17,CHI,Dallis Flowers,DB,Out,Injured reserve
@@ -158,6 +182,7 @@ week,team,player,pos,status,injury
 17,SFO,Sam Okuayinonu,DL,Out,Injured reserve
 17,HOU,Jacob Hummel,LB,Out,Injured reserve
 17,IND,Alec Pierce,WR,Out,Injured reserve
+17,IND,Bernhard Raimann,OL,Out,Injured reserve
 17,ATL,DeAngelo Malone,LB,Out,Injured reserve
 17,GNB,Zach Bako-Bewele,OL,Out,Injured reserve
 17,WAS,Leo Chenal,LB,Out,Injured reserve
@@ -181,6 +206,7 @@ week,team,player,pos,status,injury
 17,KAN,Ben VanSumeren,RB,Out,Injured reserve
 17,BAL,Tavius Robinson,LB,Out,Injured reserve
 17,ARI,Paris Johnson Jr.,OL,Out,Injured reserve
+17,DAL,Luke Schoonmaker,TE,Out,Injured reserve
 17,ARI,Michael Wilson,WR,Out,Injured reserve
 17,NOR,Nick Saldiveri,OL,Out,Injured reserve
 17,ARI,Jon Gaines II,OL,Out,Injured reserve
@@ -207,6 +233,7 @@ week,team,player,pos,status,injury
 17,TEN,Tyjae Spears,RB,Out,Injured reserve
 17,MIA,De'Von Achane,RB,Out,Injured reserve
 17,LAR,Ethan Evans,P,Out,Injured reserve
+17,DAL,Jonathan Mingo,WR,Out,Injured reserve
 17,LVR,Michael Mayer,TE,Out,Injured reserve
 17,LAR,Davis Allen,TE,Out,Injured reserve
 17,LAR,Puka Nacua,WR,Out,Injured reserve
@@ -273,6 +300,7 @@ week,team,player,pos,status,injury
 17,ATL,Michael Penix Jr.,QB,Out,Injured reserve
 17,ARI,Trey Benson,RB,Out,Injured reserve
 17,GNB,Thomas Yassmin,TE,Out,Injured reserve
+17,DAL,Shavon Revel Jr.,DB,Out,Injured reserve
 17,GNB,Johnathan Baldwin,DB,Out,Injured reserve
 17,KAN,Brashard Smith,RB,Out,Injured reserve
 17,KAN,Melvin Smith Jr.,DB,Out,Injured reserve
@@ -346,7 +374,6 @@ week,team,player,pos,status,injury
 17,MIN,Demond Claiborne,RB,Out,Injured reserve
 17,IND,Caden Curry,DL,Out,Injured reserve
 17,ARI,Jayden Williams,OL,Out,Injured reserve
-17,JAX,Zach Durfee,DL,Out,Injured reserve
 17,JAX,Parker Hughes,LB,Out,Injured reserve
 17,BUF,Ar'maj Reed-Adams,OL,Out,Injured reserve
 17,MIA,Rene Konga,DL,Out,Injured reserve
@@ -361,7 +388,6 @@ week,team,player,pos,status,injury
 17,NOR,CJ Donaldson,RB,Out,Injured reserve
 17,SFO,Mikail Kamara,DL,Out,Injured reserve
 17,LAC,Rodney Shelley,DB,Out,Injured reserve
-17,LAC,Isaiah World,OL,Out,Injured reserve
 17,NOR,Christen Miller,DL,Out,Injured reserve
 17,NWE,Quintayvious Hutchins,LB,Out,Injured reserve
 17,LAR,Matthew Caldwell,QB,Out,Injured reserve
